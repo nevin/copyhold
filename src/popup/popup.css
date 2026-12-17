@@ -649,9 +649,9 @@ textarea { resize: vertical; }
 .image-size { color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
 .compact .image-preview img { max-block-size: 22px; max-inline-size: 40px; border-radius: 4px; }
 .clip-preview-image { display: block; max-inline-size: 100%; max-block-size: min(46vh, 360px); margin: 8px auto; border-radius: 6px; }
-.lock-setting { display: grid; gap: 6px; margin: 0; padding: 10px 0 0; border: 0; border-block-start: 1px solid var(--line); min-inline-size: 0; }
-.lock-setting legend { float: left; padding: 0; font-weight: 600; }
-.lock-setting legend + * { clear: both; }
+.lock-setting, .sync-setting { display: grid; gap: 6px; margin: 0; padding: 10px 0 0; border: 0; border-block-start: 1px solid var(--line); min-inline-size: 0; }
+.lock-setting legend, .sync-setting legend { float: left; padding: 0; font-weight: 600; }
+.lock-setting legend + *, .sync-setting legend + * { clear: both; }
 .lock-options { display: grid; gap: 6px; }
 .lock-screen { display: grid; justify-items: center; gap: 8px; padding: 36px 24px 40px; text-align: center; }
 .lock-icon { inline-size: 36px; block-size: 36px; padding: 8px; border-radius: 12px; background: var(--tint); color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; box-sizing: content-box; }
@@ -855,6 +855,16 @@ textarea { resize: vertical; }
 .storage-bar { inline-size: 100%; block-size: 6px; border-radius: 999px; background: var(--subtle); overflow: hidden; }
 .storage-bar span { display: block; block-size: 100%; inline-size: 0; background: var(--accent); }
 .storage-bar.is-full span { background: var(--danger); }
+.cleanup-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.cleanup-actions:not(:has(button:not([hidden]))) { display: none; }
+.cleanup-old { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cleanup-old select { inline-size: auto; }
+
+.queue-bar { display: flex; align-items: center; gap: 8px; margin-block: 4px 6px; padding: 6px 8px 6px 10px;
+  border-radius: 10px; background: var(--tint); color: var(--text); }
+.queue-bar .action-icon { flex: none; color: var(--accent); }
+.queue-bar p { flex: 1; margin: 0; font-size: .86rem; min-inline-size: 0; }
+.queue-bar button { flex: none; }
 
 .organize-form, .rule-form { display: grid; gap: 6px; }
 .rule-form { margin-block-start: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--subtle); }

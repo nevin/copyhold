@@ -6,7 +6,7 @@ Run through this with the built packages before each store submission. Use a fre
 
 - [ ] Bump `version` in `src/manifest.json` and add a section for it to `CHANGELOG.md`.
 - [ ] Run `npm run check` (lint, types, unit tests) and `npm run test:e2e` (Chrome and Firefox).
-- [ ] Run `npm run package` and confirm `dist/copyhold-<version>-chromium.zip`, `dist/copyhold-<version>-firefox.zip`, and `dist/copyhold-chromium.zip` exist.
+- [ ] Run `npm run package` and confirm `dist/copyhold-<version>-chromium.zip`, `dist/copyhold-<version>-edge.zip`, `dist/copyhold-<version>-firefox.zip`, and `dist/copyhold-chromium.zip` exist.
 - [ ] Unzip each package and check it contains only the extension files: no SVG sources, docs, or `.DS_Store`.
 
 ## Chrome and Edge (`dist/chromium`)
@@ -72,6 +72,22 @@ Load it with **Load unpacked** on `chrome://extensions` and `edge://extensions`.
 - [ ] Copy formatted text from a web page and save it; pasting the clip into a document keeps the formatting; **Copy without formatting** doesn't.
 - [ ] Press `?` for the shortcuts; the what's-new tip disappears after **Got it**.
 
+**Paste menu, right-click pasting, and the paste queue**
+- [ ] Click in a text field on a web page and press Alt+Shift+V: the paste menu opens below the field. Type to search, press Enter: the clip goes in at the caret. Escape closes it without pasting.
+- [ ] Press Alt+Shift+V with no field selected: the menu says choosing copies, and Enter copies the clip.
+- [ ] Press Alt+Shift+V on `chrome://settings`: the toolbar icon shows ! and its tooltip explains.
+- [ ] Right-click a text field: **Paste from Copyhold** lists pinned clips, then recent ones, then **Search all clips…**. Choosing one pastes it. With the lock on and locked, it shows no clips.
+- [ ] Select three clips, choose **Queue**: the bar says 3 clips and names the next. Press Alt+Shift+N in three fields in turn: each gets the next clip, the toolbar badge counts down, and the bar disappears.
+- [ ] Choose **Collect copies to paste in order** from the ⋯ menu, copy two things, and press Alt+Shift+N twice: they paste in the order copied. **Stop collecting** ends it.
+
+**Similar copies, clean-up, and sync**
+- [ ] Copy "Hello World", then "hello   world": one clip remains, with the newer text. Turn off **Treat copies that differ only in spaces or capitals as one clip**: both are kept.
+- [ ] In Settings → Storage, **Remove duplicates**, **Delete images over 1 MB**, and **Move to the Trash** for old clips show counts and act; Undo brings clips back.
+- [ ] Turn on sync in two browser profiles signed in to the same account: a clip pinned in one appears pinned in the other within a minute or two; unpinning or deleting it there follows. With the lock on, Settings says sync is paused.
+
+**Languages**
+- [ ] Set the browser language to Spanish, French, German, Portuguese (Brazil), and Hindi in turn: the popup, menus, and Settings are translated, and nothing overflows.
+
 **Popup**
 - [ ] Open with Alt+Shift+Y (Option+Shift+Y on macOS). Search is focused.
 - [ ] Type to filter, use Up and Down, press Enter: the clip is copied and the popup closes.
@@ -122,5 +138,5 @@ Load `dist/firefox/manifest.json` from `about:debugging#/runtime/this-firefox`.
 
 ## GitHub release
 
-- [ ] Commit, tag `v<version>`, and push the tag. The Release workflow checks the tag matches the manifest, runs the checks, and publishes the release with all three zips and the changelog section as notes.
+- [ ] Commit, tag `v<version>`, and push the tag. The Release workflow checks the tag matches the manifest, runs the checks, and publishes the release with all four zips and the changelog section as notes.
 - [ ] Run `npm run screenshots` if the popup changed, and commit the new `site/screenshots`. The website's download button always serves the latest release's `copyhold-chromium.zip`.

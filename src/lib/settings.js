@@ -11,6 +11,12 @@ export const defaultSettings = {
   pasteIntoPage: true,
   // Typing a clip's abbreviation in a web page expands it. Needs site access, asked for when turned on.
   expandAbbreviations: false,
+  // Text that differs only in spacing or capitals from a saved clip replaces it instead of adding another.
+  mergeSimilar: true,
+  // Each automatically saved copy joins the end of the paste queue.
+  collectToQueue: false,
+  // Pinned clips and snippets are shared through the browser's sync, while the lock is off.
+  syncClips: false,
   // The version whose "what's new" tip was dismissed.
   tipsSeen: "",
   // 0 keeps every clip.

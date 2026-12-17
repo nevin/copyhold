@@ -6,6 +6,7 @@ import { byId, iconPaths, run, status } from "./dom.js";
 import { confirmAction } from "./editor.js";
 import { clipList, refresh, renderList, setCategoryColors, setPinnedCollapsed, setSortOrder } from "./list.js";
 import { state } from "./state.js";
+import { relativeTime } from "../../lib/format.js";
 import { t, tn } from "../../lib/i18n.js";
 
 const settings = byId("settings");
@@ -19,6 +20,8 @@ const sensitiveClips = byId("sensitive-clips");
 const captureImages = byId("capture-images");
 const pasteIntoPageInput = byId("paste-into-page");
 const expandInput = byId("expand-abbreviations");
+const mergeSimilarInput = byId("merge-similar");
+const syncInput = byId("sync-clips");
 const siteAccess = { origins: ["<all_urls>"] };
 let savedHistoryLimit = 0;
 
@@ -90,7 +93,8 @@ run(async () => {
     input.disabled = false;
   }
   savedHistoryLimit = saved.historyLimit;
-  for (const [input, key] of [[closeAfterCopyInput, "closeAfterCopy"], [captureImages, "captureImages"], [pasteIntoPageInput, "pasteIntoPage"]]) {
+  for (const [input, key] of [[closeAfterCopyInput, "closeAfterCopy"], [captureImages, "captureImages"], [pasteIntoPageInput, "pasteIntoPage"],
+    [mergeSimilarInput, "mergeSimilar"], [syncInput, "syncClips"]]) {
     input.checked = saved[key];
     input.disabled = false;
   }
@@ -102,6 +106,11 @@ onSettingsChange((changes) => {
   if ("retentionDays" in changes) retentionDays.value = String(changes.retentionDays);
   if ("sensitiveClips" in changes) sensitiveClips.value = changes.sensitiveClips;
   if ("captureImages" in changes) captureImages.checked = changes.captureImages;
+  if ("mergeSimilar" in changes) mergeSimilarInput.checked = changes.mergeSimilar;
+  if ("syncClips" in changes) {
+    syncInput.checked = changes.syncClips;
+    run(showSyncStatus);
+  }
   if ("expandAbbreviations" in changes) expandInput.checked = changes.expandAbbreviations;
   if ("pasteIntoPage" in changes) pasteIntoPageInput.checked = state.pasteIntoPage = changes.pasteIntoPage;
   if ("closeAfterCopy" in changes) closeAfterCopyInput.checked = state.closeAfterCopy = changes.closeAfterCopy;
@@ -134,6 +143,28 @@ pasteIntoPageInput.addEventListener("change", () => run(async () => {
   await updateSettings({ pasteIntoPage: state.pasteIntoPage });
 }));
 captureImages.addEventListener("change", () => run(() => updateSettings({ captureImages: captureImages.checked })));
+mergeSimilarInput.addEventListener("change", () => run(() => updateSettings({ mergeSimilar: mergeSimilarInput.checked })));
+syncInput.addEventListener("change", () => run(async () => {
+  await updateSettings({ syncClips: syncInput.checked });
+  status(syncInput.checked ? t("syncOn") : t("syncOff"));
+}));
+
+// What sync last did, from the background's record of it.
+async function showSyncStatus() {
+  const { syncStatus, lock } = await store.getMeta(["syncStatus", "lock"]);
+  const text = !syncInput.checked ? ""
+    : lock ? t("syncPausedLocked")
+    : !syncStatus ? t("syncStarting")
+    : syncStatus.error ? t("syncError")
+    : [tn("syncCount", syncStatus.count ?? 0), syncStatus.skipped ? tn("syncSkipped", syncStatus.skipped) : "",
+      t("syncLast", relativeTime(new Date(syncStatus.at).toISOString()))].filter(Boolean).join(" ");
+  byId("sync-status").textContent = text;
+  byId("sync-status").hidden = !text;
+}
+new BroadcastChannel("copyhold-sync").addEventListener("message", () => run(showSyncStatus));
+settings.addEventListener("toggle", () => {
+  if (settings.open) run(showSyncStatus);
+});
 closeAfterCopyInput.addEventListener("change", () => run(async () => {
   state.closeAfterCopy = closeAfterCopyInput.checked;
   await updateSettings({ closeAfterCopy: state.closeAfterCopy });

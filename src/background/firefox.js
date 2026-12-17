@@ -2,6 +2,8 @@
 import "./expiry.js";
 import "./lock-timer.js";
 import "./expander.js";
+import "./paste.js";
+import "./sync.js";
 import { describeSave, readClipboard, saveContent, withClipboardLock } from "../lib/clipboard.js";
 import { createPoller } from "../lib/poller.js";
 import { getSettings, onSettingsChange } from "../lib/settings.js";

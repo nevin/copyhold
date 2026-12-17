@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.5.0
+
+**Paste without opening Copyhold**
+- **Paste menu in any page.** Press Alt+Shift+V while typing in a text field to search your clips right there and paste one at the caret. With no field selected, choosing a clip copies it. The menu can't be read by the page, and fetches a clip's text only when you choose it.
+- **Paste from Copyhold** in the right-click menu of text fields lists your pinned clips, your five most recent, and **Search all clips…**.
+- **Paste queue.** Queue clips from a selection or a clip's menu (Q), or turn on **Collect copies to paste in order** in the ⋯ menu, then press Alt+Shift+N in each field to paste the next one. The toolbar badge counts what's waiting.
+
+**Tidier history**
+- **Similar copies merge.** Copying text that differs from a saved clip only in spacing or capitals updates that clip, keeping its category and tags. Pinned clips, snippets, and templates are never changed. You can turn this off in Settings.
+- **One-click clean-ups** in Settings → Storage: remove duplicates, move clips you haven't used in 3 months, 6 months, or a year to the Trash, and delete images over 1 MB.
+
+**More places and languages**
+- **Sync pinned clips and snippets** between computers through your browser's own sync, when you turn it on. Masked, expiring, and image clips stay put, and sync pauses while the passphrase lock is on.
+- **Translated** into Spanish, French, German, Portuguese (Brazil), and Hindi. Copyhold follows the browser's language.
+- **Edge Add-ons package.** Each release includes `copyhold-<version>-edge.zip`, ready to upload to Partner Center.
+
 ## 1.4.1
 
 - **Fixed: automatic saving could miss copies.** The background monitor used to stop after a minute without keyboard or mouse input and wait for Chrome to report activity again, so copies made soon after a pause could be missed until Copyhold was opened. It now keeps running, checks every three seconds while nothing new is copied and every second once something is, and stops only while the screen is locked.

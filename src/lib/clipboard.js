@@ -3,6 +3,7 @@ import { autoCaptureMaxImageBytes, describeImage, maxImageBytes } from "./images
 import { fromBase64, toBase64 } from "./lock.js";
 import { applyRules } from "./rules.js";
 import { detectSensitive, sensitiveLabel } from "./sensitive.js";
+import { addToQueue } from "./queue.js";
 import { getSettings } from "./settings.js";
 import * as store from "./store.js";
 import { fillTemplate, transforms } from "./transforms.js";
@@ -41,7 +42,7 @@ async function fingerprint(content, lock) {
  * @param {Content} content
  * @param {"automatic" | "manual" | "selection"} mode Selections don't come from the clipboard, so they
  *   leave its fingerprint alone.
- * @returns {Promise<{ added?: boolean, existing?: boolean, skipped?: "sensitive" | "large", sensitive?: string | null }>}
+ * @returns {Promise<{ added?: boolean, existing?: boolean, merged?: boolean, id?: string, skipped?: "sensitive" | "large", sensitive?: string | null }>}
  */
 export async function saveContent(content, mode) {
   const automatic = mode === "automatic";
@@ -85,7 +86,17 @@ export async function saveContent(content, mode) {
     if (existing) {
       await store.update(existing.id, { lastUsedAt: new Date().toISOString() });
       await record();
-      return { existing: true };
+      await queueCopy(existing.id, automatic, settings);
+      return { existing: true, id: existing.id };
+    }
+    // Text that differs only in spacing or capitals replaces the older copy, which keeps its category and tags.
+    const similar = !image && !sensitive && settings.mergeSimilar
+      ? await store.findSimilar(await store.similarDigest(content.text)) : undefined;
+    if (similar && canMerge(similar)) {
+      await store.update(similar.id, { text: content.text, html: content.html, lastUsedAt: new Date().toISOString() });
+      await record();
+      await queueCopy(similar.id, automatic, settings);
+      return { existing: true, merged: true, id: similar.id };
     }
   }
 
@@ -105,7 +116,18 @@ export async function saveContent(content, mode) {
   await store.add([withDefaultRetention(entry, settings.retentionDays)]);
   await record();
   await store.trimHistory(settings.historyLimit);
-  return { added: true, sensitive: mask ? sensitive : null };
+  await queueCopy(entry.id, automatic, settings);
+  return { added: true, id: entry.id, sensitive: mask ? sensitive : null };
+}
+
+// Clips someone set up by hand, such as pinned clips, snippets, and templates, keep their exact text.
+function canMerge(clip) {
+  return clip.kind !== "image" && !clip.pinned && !clip.template && !clip.abbreviation && clip.visibility === "visible";
+}
+
+// While the paste queue collects copies, each automatically saved copy joins the end of it.
+async function queueCopy(id, automatic, settings) {
+  if (automatic && settings.collectToQueue) await addToQueue([id]);
 }
 
 /** A sentence describing what saveContent did, for manual saves. */

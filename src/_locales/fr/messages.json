@@ -1,0 +1,1757 @@
+{
+  "extDescription": {
+    "message": "Enregistrez, organisez et réutilisez le texte et les images de votre presse-papiers."
+  },
+  "commandSaveClipboard": {
+    "message": "Enregistrer le presse-papiers dans Copyhold"
+  },
+  "newClip": {
+    "message": "Nouvel extrait"
+  },
+  "openInNewTab": {
+    "message": "Ouvrir dans un nouvel onglet"
+  },
+  "lockCopyhold": {
+    "message": "Verrouiller Copyhold"
+  },
+  "settingsAndBackups": {
+    "message": "Paramètres et sauvegardes"
+  },
+  "automaticallySaveCopiedText": {
+    "message": "Enregistrer automatiquement le texte copié"
+  },
+  "passphrase": {
+    "message": "Phrase secrète"
+  },
+  "savedClips": {
+    "message": "Extraits enregistrés"
+  },
+  "searchClips": {
+    "message": "Rechercher des extraits"
+  },
+  "clearSearch": {
+    "message": "Effacer la recherche"
+  },
+  "hideClipPreviews": {
+    "message": "Masquer les aperçus"
+  },
+  "selectClips": {
+    "message": "Sélectionner des extraits"
+  },
+  "selectAllShown": {
+    "message": "Tout sélectionner"
+  },
+  "deleteSelectedClips": {
+    "message": "Supprimer les extraits sélectionnés"
+  },
+  "quickExpiry": {
+    "message": "Expiration rapide"
+  },
+  "previewInClipList": {
+    "message": "Aperçu dans la liste"
+  },
+  "clipText": {
+    "message": "Texte de l'extrait"
+  },
+  "saveClipboard": {
+    "message": "Enregistrer le presse-papiers"
+  },
+  "done": {
+    "message": "OK"
+  },
+  "appearance": {
+    "message": "Apparence"
+  },
+  "light": {
+    "message": "Clair"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "system": {
+    "message": "Système"
+  },
+  "listDensity": {
+    "message": "Densité de la liste"
+  },
+  "comfortable": {
+    "message": "Confortable"
+  },
+  "compact": {
+    "message": "Compacte"
+  },
+  "savesTextInThisBrowser": {
+    "message": "Enregistre le texte dans ce profil de navigateur, même quand la fenêtre de Copyhold est fermée."
+  },
+  "theFullTabViewStays": {
+    "message": "La vue en onglet reste ouverte."
+  },
+  "passwordsKeysAndCardNumbers": {
+    "message": "Mots de passe, clés et numéros de carte"
+  },
+  "saveThemMasked": {
+    "message": "Les enregistrer masqués"
+  },
+  "donTSaveThemAutomatically": {
+    "message": "Ne pas les enregistrer automatiquement"
+  },
+  "saveThemLikeOtherText": {
+    "message": "Les enregistrer comme le reste du texte"
+  },
+  "copyholdRecognizesCommonSecretsOn": {
+    "message": "Copyhold reconnaît les secrets courants sur cet appareil. Il peut en manquer, alors masquez vous-même les autres extraits sensibles."
+  },
+  "usesMoreMemoryAndBattery": {
+    "message": "Utilise plus de mémoire et de batterie. Enregistrer le presse-papiers enregistre une image chaque fois que le presse-papiers ne contient pas de texte."
+  },
+  "defaultClipRetention": {
+    "message": "Conservation par défaut"
+  },
+  "keepUntilDeleted": {
+    "message": "Conserver jusqu'à suppression"
+  },
+  "1Day": {
+    "message": "1 jour"
+  },
+  "7Days": {
+    "message": "7 jours"
+  },
+  "30Days": {
+    "message": "30 jours"
+  },
+  "90Days": {
+    "message": "90 jours"
+  },
+  "appliesToNewUnpinnedClips": {
+    "message": "S'applique aux nouveaux extraits non épinglés. Épingler retire l'expiration par défaut. Les dates définies à la main restent valables."
+  },
+  "historySize": {
+    "message": "Taille de l'historique"
+  },
+  "keepAllClips": {
+    "message": "Conserver tous les extraits"
+  },
+  "last100Clips": {
+    "message": "100 derniers extraits"
+  },
+  "last500Clips": {
+    "message": "500 derniers extraits"
+  },
+  "last1000Clips": {
+    "message": "1 000 derniers extraits"
+  },
+  "last5000Clips": {
+    "message": "5 000 derniers extraits"
+  },
+  "whenTheHistoryIsFull": {
+    "message": "Quand l'historique est plein, les extraits utilisés il y a le plus longtemps sont supprimés. Les extraits épinglés sont toujours conservés."
+  },
+  "passphraseLock": {
+    "message": "Verrouillage par phrase secrète"
+  },
+  "lockAgainAfter": {
+    "message": "Reverrouiller après"
+  },
+  "5MinutesWithoutUse": {
+    "message": "5 minutes d'inactivité"
+  },
+  "15MinutesWithoutUse": {
+    "message": "15 minutes d'inactivité"
+  },
+  "1HourWithoutUse": {
+    "message": "1 heure d'inactivité"
+  },
+  "theBrowserCloses": {
+    "message": "La fermeture du navigateur"
+  },
+  "setUpLock": {
+    "message": "Configurer le verrouillage"
+  },
+  "changePassphrase": {
+    "message": "Changer la phrase secrète"
+  },
+  "turnOffLock": {
+    "message": "Désactiver le verrouillage"
+  },
+  "importBackup": {
+    "message": "Importer une sauvegarde"
+  },
+  "exportBackup": {
+    "message": "Exporter une sauvegarde"
+  },
+  "retryCapture": {
+    "message": "Relancer la capture"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "saveCopiedTextAutomatically": {
+    "message": "Enregistrer automatiquement le texte copié ?"
+  },
+  "copyholdCanSaveTextYou": {
+    "message": "Copyhold peut enregistrer le texte que vous copiez partout dans ce navigateur, même quand cette fenêtre est fermée. Le texte qui ressemble à un mot de passe, une clé ou un numéro de carte est masqué. Les extraits restent sur cet appareil et ne sont jamais envoyés nulle part."
+  },
+  "youCanPauseOrTurn": {
+    "message": "Vous pouvez le mettre en pause ou le désactiver à tout moment."
+  },
+  "turnOn": {
+    "message": "Activer"
+  },
+  "notNow": {
+    "message": "Plus tard"
+  },
+  "copyholdIsLocked": {
+    "message": "Copyhold est verrouillé"
+  },
+  "enterYourPassphraseToSee": {
+    "message": "Saisissez votre phrase secrète pour voir vos extraits. Copyhold continue d'enregistrer pendant qu'il est verrouillé."
+  },
+  "unlock": {
+    "message": "Déverrouiller"
+  },
+  "forgotYourPassphrase": {
+    "message": "Phrase secrète oubliée ?"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "selectAllShownClips": {
+    "message": "Sélectionner tous les extraits affichés"
+  },
+  "filterSavedClips": {
+    "message": "Filtrer les extraits enregistrés"
+  },
+  "allClips": {
+    "message": "Tous"
+  },
+  "pinned": {
+    "message": "Épinglés"
+  },
+  "pin": {
+    "message": "Épingler"
+  },
+  "recent": {
+    "message": "Récents"
+  },
+  "noSavedClips": {
+    "message": "Aucun extrait enregistré"
+  },
+  "showAllClips": {
+    "message": "Afficher tous les extraits"
+  },
+  "undo": {
+    "message": "Annuler"
+  },
+  "clipboardText": {
+    "message": "Texte du presse-papiers"
+  },
+  "optional": {
+    "message": "Facultatif"
+  },
+  "deleteAutomatically": {
+    "message": "Supprimer automatiquement"
+  },
+  "1Hour": {
+    "message": "1 heure"
+  },
+  "1Week": {
+    "message": "1 semaine"
+  },
+  "never": {
+    "message": "Jamais"
+  },
+  "usesLocalTimeNewClips": {
+    "message": "Heure locale. Les nouveaux extraits sans date suivent votre conservation par défaut."
+  },
+  "clipPreview": {
+    "message": "Aperçu de l'extrait"
+  },
+  "show": {
+    "message": "Afficher"
+  },
+  "mask": {
+    "message": "Masquer"
+  },
+  "hide": {
+    "message": "Cacher"
+  },
+  "showsTheClipText": {
+    "message": "Affiche le texte de l'extrait."
+  },
+  "showsUpToThreeCharacters": {
+    "message": "Affiche jusqu'à trois caractères, puis **."
+  },
+  "showsOnlyHiddenAndThe": {
+    "message": "Affiche seulement « Caché » et la longueur du texte."
+  },
+  "copyAndExportAlwaysUse": {
+    "message": "La copie et l'export utilisent toujours le texte d'origine."
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "reveal": {
+    "message": "Révéler"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "setUpAPassphraseLock": {
+    "message": "Configurer un verrouillage par phrase secrète"
+  },
+  "atLeast8CharactersA": {
+    "message": "Au moins 8 caractères. Quelques mots sans rapport sont faciles à retenir et difficiles à deviner."
+  },
+  "confirmPassphrase": {
+    "message": "Confirmer la phrase secrète"
+  },
+  "turnOnLock": {
+    "message": "Activer le verrouillage"
+  },
+  "closeThePopupAfterCopying": {
+    "message": "Fermer la fenêtre après la copie"
+  },
+  "automaticallySaveCopiedImages": {
+    "message": "Enregistrer automatiquement les images copiées"
+  },
+  "allShown": {
+    "message": "Tous les affichés"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "title": {
+    "message": "Titre"
+  },
+  "description": {
+    "message": "Description"
+  },
+  "expiryAndPrivacy": {
+    "message": "Expiration et confidentialité"
+  },
+  "errorInvalidJson": {
+    "message": "Ce fichier ne contient pas de JSON valide."
+  },
+  "errorNotBackup": {
+    "message": "Choisissez une sauvegarde JSON de Copyhold."
+  },
+  "errorInvalidEntry": {
+    "message": "L'entrée $1 n'est pas valide. Aucune entrée n'a été importée."
+  },
+  "errorImageTooLarge": {
+    "message": "Cette image est trop grande pour être enregistrée."
+  },
+  "saveExisting": {
+    "message": "Déjà enregistré. Remonté en haut."
+  },
+  "saveMasked": {
+    "message": "Enregistré et masqué, car cela ressemble à $1."
+  },
+  "saveDone": {
+    "message": "Enregistré."
+  },
+  "errorReadClipboard": {
+    "message": "Impossible de lire le presse-papiers."
+  },
+  "clipboardEmpty": {
+    "message": "Le presse-papiers est vide."
+  },
+  "errorWriteClipboard": {
+    "message": "Impossible d'écrire dans le presse-papiers."
+  },
+  "errorRecordClipboard": {
+    "message": "Copié, mais la capture automatique n'a pas pu noter le changement du presse-papiers."
+  },
+  "sensitive_privateKey": {
+    "message": "une clé privée"
+  },
+  "sensitive_apiKey": {
+    "message": "une clé d'API"
+  },
+  "sensitive_accessToken": {
+    "message": "un jeton d'accès"
+  },
+  "sensitive_cardNumber": {
+    "message": "un numéro de carte"
+  },
+  "sensitive_password": {
+    "message": "un mot de passe"
+  },
+  "errorPassphrase": {
+    "message": "Cette phrase secrète est incorrecte."
+  },
+  "errorClipRemoved": {
+    "message": "Cet extrait a été supprimé dans une autre vue."
+  },
+  "hiddenPreview_one": {
+    "message": "Caché · $1 caractère"
+  },
+  "hiddenPreview_other": {
+    "message": "Caché · $1 caractères"
+  },
+  "spacesOnly": {
+    "message": "(espaces uniquement)"
+  },
+  "ageNow": {
+    "message": "maintenant"
+  },
+  "ageMinutes": {
+    "message": "$1 min"
+  },
+  "ageHours": {
+    "message": "$1 h"
+  },
+  "ageDays": {
+    "message": "$1 j"
+  },
+  "ageWeeks": {
+    "message": "$1 sem."
+  },
+  "justNow": {
+    "message": "à l'instant"
+  },
+  "inUnderAMinute": {
+    "message": "dans moins d'une minute"
+  },
+  "menuSaveSelection": {
+    "message": "Enregistrer la sélection dans Copyhold"
+  },
+  "errorSaveSelection": {
+    "message": "Impossible d'enregistrer la sélection."
+  },
+  "errorSaveClipboard": {
+    "message": "Impossible d'enregistrer le presse-papiers."
+  },
+  "errorUpdateCapture": {
+    "message": "Impossible de mettre à jour la capture automatique."
+  },
+  "clipExpired": {
+    "message": "Cet extrait a expiré."
+  },
+  "errorLastUsed": {
+    "message": "Copié, mais l'heure de dernière utilisation n'a pas pu être enregistrée."
+  },
+  "clipUnpinned": {
+    "message": "Extrait désépinglé."
+  },
+  "clipPinned": {
+    "message": "Extrait épinglé."
+  },
+  "clipMasked": {
+    "message": "Extrait masqué."
+  },
+  "clipShown": {
+    "message": "Extrait affiché."
+  },
+  "hiddenImage": {
+    "message": "Image cachée · $1 × $2"
+  },
+  "conceal": {
+    "message": "Cacher"
+  },
+  "autoSaveOff": {
+    "message": "Enregistrement auto désactivé"
+  },
+  "autoSavePaused": {
+    "message": "Enregistrement auto en pause"
+  },
+  "autoSaveOn": {
+    "message": "Enregistrement auto activé"
+  },
+  "autoSaveIssue": {
+    "message": "L'enregistrement auto demande votre attention"
+  },
+  "autoSavePausedUntil": {
+    "message": "Enregistrement auto en pause jusqu'à $1"
+  },
+  "autoSaveActive": {
+    "message": "Enregistrement automatique du texte copié"
+  },
+  "captureIssue": {
+    "message": "La capture demande votre attention"
+  },
+  "resume": {
+    "message": "Reprendre"
+  },
+  "resumeTitle": {
+    "message": "Reprendre l'enregistrement auto"
+  },
+  "pauseTitle": {
+    "message": "Mettre l'enregistrement auto en pause 15 minutes"
+  },
+  "retryTitle": {
+    "message": "La capture est peut-être indisponible. Relancez la capture automatique."
+  },
+  "errorReachMonitor": {
+    "message": "Impossible de joindre le moniteur du presse-papiers."
+  },
+  "captureOn": {
+    "message": "La capture automatique est activée."
+  },
+  "captureOff": {
+    "message": "La capture automatique est désactivée."
+  },
+  "skippedLarge": {
+    "message": "Copyhold n'a pas enregistré automatiquement un élément très volumineux que vous avez copié. Choisissez Enregistrer le presse-papiers pour le garder."
+  },
+  "importHintTab": {
+    "message": "Vous pouvez aussi déposer un fichier de sauvegarde sur cette page."
+  },
+  "importHintPopup": {
+    "message": "L'import ouvre Copyhold dans un onglet pour que le sélecteur de fichiers reste ouvert."
+  },
+  "imported_one": {
+    "message": "$1 extrait importé."
+  },
+  "imported_other": {
+    "message": "$1 extraits importés."
+  },
+  "exportTitle": {
+    "message": "Exporter les extraits"
+  },
+  "exportMessage": {
+    "message": "La sauvegarde contient tous les extraits enregistrés en clair, y compris ceux masqués, cachés et verrouillés. Conservez-la en lieu sûr."
+  },
+  "export": {
+    "message": "Exporter"
+  },
+  "exportStarted": {
+    "message": "Export lancé."
+  },
+  "importPrompt": {
+    "message": "Choisissez Importer une sauvegarde pour sélectionner une sauvegarde de Copyhold."
+  },
+  "somethingWentWrong": {
+    "message": "Un problème est survenu."
+  },
+  "image": {
+    "message": "Image"
+  },
+  "editorEmptyPreview": {
+    "message": "Saisissez du texte pour voir un aperçu."
+  },
+  "noExpiry": {
+    "message": "Pas d'expiration"
+  },
+  "expiresIn": {
+    "message": "Expire $1"
+  },
+  "expiryInPast": {
+    "message": "L'expiration est passée"
+  },
+  "visibilityShown": {
+    "message": "Affiché"
+  },
+  "visibilityMasked": {
+    "message": "Masqué"
+  },
+  "visibilityHidden": {
+    "message": "Caché"
+  },
+  "editImageClip": {
+    "message": "Modifier l'extrait image"
+  },
+  "editClip": {
+    "message": "Modifier l'extrait"
+  },
+  "errorExpiryPast": {
+    "message": "Choisissez une date et une heure d'expiration futures."
+  },
+  "errorSaveClip": {
+    "message": "Impossible d'enregistrer l'extrait."
+  },
+  "clipUpdated": {
+    "message": "Extrait mis à jour."
+  },
+  "clipAdded": {
+    "message": "Extrait ajouté."
+  },
+  "lockSummaryOn": {
+    "message": "Activé. Le texte et les images des extraits sont chiffrés avec votre phrase secrète."
+  },
+  "lockSummaryOff": {
+    "message": "Désactivé. Les extraits sont stockés en clair dans ce profil de navigateur."
+  },
+  "unlocking": {
+    "message": "Déverrouillage…"
+  },
+  "forgotTitle": {
+    "message": "Supprimer tous les extraits et retirer le verrouillage ?"
+  },
+  "forgotMessage": {
+    "message": "Sans la phrase secrète, personne ne peut déchiffrer les extraits verrouillés, pas même Copyhold. Cette action supprime tous les extraits pour repartir de zéro. Elle est irréversible."
+  },
+  "deleteAllClips": {
+    "message": "Supprimer tous les extraits"
+  },
+  "forgotDone": {
+    "message": "Tous les extraits ont été supprimés. Le verrouillage est désactivé."
+  },
+  "lockSetupTitle": {
+    "message": "Configurer un verrouillage par phrase secrète"
+  },
+  "lockSetupMessage": {
+    "message": "Copyhold chiffre le texte et les images de chaque extrait. L'enregistrement continue pendant le verrouillage. Si vous oubliez la phrase secrète, vos extraits seront irrécupérables."
+  },
+  "lockChangeMessage": {
+    "message": "Vos extraits restent chiffrés avec la même clé ; seule la phrase secrète qui la déverrouille change."
+  },
+  "passphraseTooShort": {
+    "message": "Utilisez au moins 8 caractères."
+  },
+  "passphraseMismatch": {
+    "message": "Les phrases secrètes ne correspondent pas."
+  },
+  "encrypting": {
+    "message": "Chiffrement de vos extraits…"
+  },
+  "saving": {
+    "message": "Enregistrement…"
+  },
+  "lockOn": {
+    "message": "Le verrouillage est activé. Vos extraits sont chiffrés."
+  },
+  "passphraseChanged": {
+    "message": "Phrase secrète modifiée."
+  },
+  "errorSaveLock": {
+    "message": "Impossible d'enregistrer le verrouillage."
+  },
+  "lockRemoveTitle": {
+    "message": "Désactiver le verrouillage ?"
+  },
+  "lockRemoveMessage": {
+    "message": "Copyhold va déchiffrer tous les extraits et les stocker en clair dans ce profil de navigateur."
+  },
+  "decrypting": {
+    "message": "Déchiffrement de vos extraits…"
+  },
+  "lockOff": {
+    "message": "Le verrouillage est désactivé."
+  },
+  "preview": {
+    "message": "Aperçu"
+  },
+  "openLink": {
+    "message": "Ouvrir le lien"
+  },
+  "unpin": {
+    "message": "Désépingler"
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "select": {
+    "message": "Sélectionner"
+  },
+  "actionsFor": {
+    "message": "Actions pour $1"
+  },
+  "copiedClips_one": {
+    "message": "$1 extrait copié."
+  },
+  "copiedClips_other": {
+    "message": "$1 extraits copiés."
+  },
+  "copiedLines_one": {
+    "message": "$1 extrait copié, un par ligne."
+  },
+  "copiedLines_other": {
+    "message": "$1 extraits copiés, un par ligne."
+  },
+  "imagesOneAtATime": {
+    "message": "Les images ne peuvent être copiées qu'une à la fois."
+  },
+  "pinnedClips_one": {
+    "message": "$1 extrait épinglé."
+  },
+  "pinnedClips_other": {
+    "message": "$1 extraits épinglés."
+  },
+  "unpinnedClips_one": {
+    "message": "$1 extrait désépinglé."
+  },
+  "unpinnedClips_other": {
+    "message": "$1 extraits désépinglés."
+  },
+  "deleteClipsTitle_one": {
+    "message": "Supprimer $1 extrait ?"
+  },
+  "deleteClipsTitle_other": {
+    "message": "Supprimer $1 extraits ?"
+  },
+  "deleteSelectedMessage": {
+    "message": "Les extraits sélectionnés seront supprimés définitivement."
+  },
+  "deletionUndone": {
+    "message": "Suppression annulée."
+  },
+  "expiredNotRestored": {
+    "message": "Les extraits expirés n'ont pas pu être restaurés."
+  },
+  "clipsDeleted_one": {
+    "message": "Extrait placé dans la corbeille"
+  },
+  "clipsDeleted_other": {
+    "message": "$1 extraits placés dans la corbeille"
+  },
+  "untitledClip": {
+    "message": "Extrait sans titre"
+  },
+  "copiedToClipboard": {
+    "message": "Copié dans le presse-papiers"
+  },
+  "copiedAnnouncement": {
+    "message": "Copié dans le presse-papiers."
+  },
+  "imageLabel": {
+    "message": "Image de $1 × $2"
+  },
+  "characters_one": {
+    "message": "$1 caractère"
+  },
+  "characters_other": {
+    "message": "$1 caractères"
+  },
+  "imageShort": {
+    "message": "img"
+  },
+  "metaCopied": {
+    "message": "Copié $1"
+  },
+  "metaSaved": {
+    "message": "Enregistré $1"
+  },
+  "metaExpires": {
+    "message": "Expire $1"
+  },
+  "maskedAutomatically": {
+    "message": "Masqué automatiquement : ressemble à $1"
+  },
+  "moreActions": {
+    "message": "Plus d'actions"
+  },
+  "tryDifferentSearchOrAll": {
+    "message": "Essayez une autre recherche ou affichez tous les extraits."
+  },
+  "tryDifferentSearch": {
+    "message": "Essayez une autre recherche."
+  },
+  "searchLimitations": {
+    "message": "Les extraits masqués, cachés et les images sont recherchés par titre, description, catégorie et étiquettes. Tapez #étiquette, cat:, type:link, is:pinned, before: ou after: pour affiner la recherche."
+  },
+  "noMatchingClips": {
+    "message": "Aucun extrait correspondant"
+  },
+  "noPinnedClips": {
+    "message": "Aucun extrait épinglé"
+  },
+  "noPinnedHint": {
+    "message": "Choisissez Épingler dans le menu Plus d'actions d'un extrait pour le garder ici."
+  },
+  "emptyAutoHint": {
+    "message": "Le texte que vous copiez est enregistré ici automatiquement."
+  },
+  "emptyManualHint": {
+    "message": "Copiez du texte, puis choisissez Enregistrer le presse-papiers. Vous pouvez activer l'enregistrement automatique dans les Paramètres."
+  },
+  "emptyOpenShortcut": {
+    "message": "Ouvrez Copyhold à tout moment avec $1."
+  },
+  "emptySaveShortcut": {
+    "message": "Enregistrez le presse-papiers sans ouvrir Copyhold avec $1."
+  },
+  "emptyPrivacy": {
+    "message": "Les extraits restent dans ce profil de navigateur et ne sont jamais envoyés nulle part."
+  },
+  "welcome": {
+    "message": "Bienvenue dans Copyhold"
+  },
+  "selectedCount": {
+    "message": "$1 sélectionné(s)"
+  },
+  "searchHintSelect": {
+    "message": "Utilisez Haut et Bas pour choisir un extrait. Entrée le sélectionne ou le désélectionne."
+  },
+  "searchHintCopy": {
+    "message": "Utilisez Haut et Bas pour choisir un extrait. Entrée le copie. Maj+Entrée ouvre d'autres actions."
+  },
+  "showMore": {
+    "message": "Afficher $1 de plus sur $2"
+  },
+  "clipCount_one": {
+    "message": "$1 extrait"
+  },
+  "clipCount_other": {
+    "message": "$1 extraits"
+  },
+  "clipCountFiltered": {
+    "message": "$1 sur $2 extraits"
+  },
+  "clipsFound": {
+    "message": "$1 trouvé(s)."
+  },
+  "clipsShown": {
+    "message": "$1 affiché(s)."
+  },
+  "showClipPreviews": {
+    "message": "Afficher les aperçus"
+  },
+  "clipPreviewsHidden": {
+    "message": "Aperçus masqués."
+  },
+  "clipPreviewsShown": {
+    "message": "Aperçus affichés."
+  },
+  "trimTitle_one": {
+    "message": "Supprimer $1 ancien extrait ?"
+  },
+  "trimTitle_other": {
+    "message": "Supprimer $1 anciens extraits ?"
+  },
+  "trimMessage": {
+    "message": "Garder les $1 derniers extraits supprime maintenant les extraits non épinglés utilisés il y a le plus longtemps. Les extraits épinglés sont conservés. Action irréversible."
+  },
+  "deleteClips": {
+    "message": "Supprimer les extraits"
+  },
+  "trimmed_one": {
+    "message": "$1 ancien extrait supprimé."
+  },
+  "trimmed_other": {
+    "message": "$1 anciens extraits supprimés."
+  },
+  "historySaved": {
+    "message": "Taille de l'historique enregistrée."
+  },
+  "category": {
+    "message": "Catégorie"
+  },
+  "subcategory": {
+    "message": "Sous-catégorie"
+  },
+  "tags": {
+    "message": "Étiquettes"
+  },
+  "addTag": {
+    "message": "Ajouter une étiquette"
+  },
+  "tagHint": {
+    "message": "Appuyez sur Entrée ou une virgule pour ajouter une étiquette."
+  },
+  "filter": {
+    "message": "Filtrer"
+  },
+  "activeFilters": {
+    "message": "Filtres actifs"
+  },
+  "filterClips": {
+    "message": "Filtrer les extraits"
+  },
+  "autoSaveHint": {
+    "message": "Les modifications sont enregistrées automatiquement. $1 pour fermer."
+  },
+  "unsavedChanges": {
+    "message": "Modification…"
+  },
+  "savedState": {
+    "message": "Enregistré"
+  },
+  "removeTag": {
+    "message": "Retirer l'étiquette $1"
+  },
+  "filterByTag": {
+    "message": "Afficher les extraits avec l'étiquette $1"
+  },
+  "filterEmptyHint": {
+    "message": "Aucun extrait ne correspond aux filtres choisis."
+  },
+  "allCategories": {
+    "message": "Toutes les catégories"
+  },
+  "noCategoriesYet": {
+    "message": "Pas encore de catégorie. Donnez une catégorie à un extrait dans son éditeur."
+  },
+  "tagsAllMatch": {
+    "message": "Étiquettes (les extraits doivent toutes les avoir)"
+  },
+  "noTagsYet": {
+    "message": "Pas encore d'étiquette. Ajoutez-en à un extrait dans son éditeur."
+  },
+  "clearFilters": {
+    "message": "Effacer les filtres"
+  },
+  "removeFilter": {
+    "message": "Retirer le filtre $1"
+  },
+  "categoriesAndTags": {
+    "message": "Catégories et étiquettes"
+  },
+  "manageHint": {
+    "message": "Renommez, fusionnez ou supprimez-les dans tous les extraits."
+  },
+  "manageCategoriesAndTags": {
+    "message": "Gérer les catégories et étiquettes"
+  },
+  "manageDialogHint": {
+    "message": "Renommer avec un nom existant fusionne les deux. Supprimer le retire de ses extraits ; les extraits restent."
+  },
+  "categories": {
+    "message": "Catégories"
+  },
+  "renamedInClips_one": {
+    "message": "Renommé dans $1 extrait."
+  },
+  "renamedInClips_other": {
+    "message": "Renommé dans $1 extraits."
+  },
+  "removedFromClips_one": {
+    "message": "Retiré de $1 extrait."
+  },
+  "removedFromClips_other": {
+    "message": "Retiré de $1 extraits."
+  },
+  "renameItem": {
+    "message": "Renommer $1"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "rename": {
+    "message": "Renommer"
+  },
+  "deleteCategoryTitle": {
+    "message": "Supprimer la catégorie $1 ?"
+  },
+  "deleteCategoryMessage_one": {
+    "message": "$1 extrait perd cette catégorie et sa sous-catégorie. L'extrait n'est pas supprimé."
+  },
+  "deleteCategoryMessage_other": {
+    "message": "$1 extraits perdent cette catégorie et leurs sous-catégories. Les extraits ne sont pas supprimés."
+  },
+  "deleteSubcategoryTitle": {
+    "message": "Supprimer la sous-catégorie $1 ?"
+  },
+  "deleteSubcategoryMessage_one": {
+    "message": "$1 extrait garde sa catégorie mais perd cette sous-catégorie."
+  },
+  "deleteSubcategoryMessage_other": {
+    "message": "$1 extraits gardent leur catégorie mais perdent cette sous-catégorie."
+  },
+  "deleteTagTitle": {
+    "message": "Supprimer l'étiquette $1 ?"
+  },
+  "deleteTagMessage_one": {
+    "message": "L'étiquette est retirée de $1 extrait. L'extrait n'est pas supprimé."
+  },
+  "deleteTagMessage_other": {
+    "message": "L'étiquette est retirée de $1 extraits. Les extraits ne sont pas supprimés."
+  },
+  "expandPinned": {
+    "message": "Afficher les extraits épinglés"
+  },
+  "collapsePinned": {
+    "message": "Masquer les extraits épinglés"
+  },
+  "sortClips": {
+    "message": "Trier les extraits"
+  },
+  "sortRecent": {
+    "message": "Récents"
+  },
+  "sortUsed": {
+    "message": "Les plus utilisés"
+  },
+  "sortOldest": {
+    "message": "Les plus anciens"
+  },
+  "sortName": {
+    "message": "A–Z"
+  },
+  "organize": {
+    "message": "Organiser"
+  },
+  "organizeClips": {
+    "message": "Organiser les extraits"
+  },
+  "organizeCount_one": {
+    "message": "Organiser $1 extrait"
+  },
+  "organizeCount_other": {
+    "message": "Organiser $1 extraits"
+  },
+  "organizeHint": {
+    "message": "Les champs vides laissent chaque extrait tel quel."
+  },
+  "removeCategory": {
+    "message": "Retirer la catégorie"
+  },
+  "addTags": {
+    "message": "Ajouter des étiquettes"
+  },
+  "removeTags": {
+    "message": "Retirer des étiquettes"
+  },
+  "tagsPlaceholder": {
+    "message": "travail, urgent"
+  },
+  "apply": {
+    "message": "Appliquer"
+  },
+  "organizeNothing": {
+    "message": "Choisissez une catégorie ou des étiquettes à modifier."
+  },
+  "organized_one": {
+    "message": "$1 extrait organisé."
+  },
+  "organized_other": {
+    "message": "$1 extraits organisés."
+  },
+  "templateLabel": {
+    "message": "Modèle"
+  },
+  "templateHint": {
+    "message": "À la copie, remplit {date}, {isodate}, {time}, {datetime}, {weekday} et {clipboard}."
+  },
+  "autoTagRules": {
+    "message": "Règles d'étiquetage"
+  },
+  "rulesHint": {
+    "message": "Quand Copyhold enregistre du nouveau texte, les règles correspondantes lui donnent leur catégorie s'il n'en a pas et ajoutent leurs étiquettes."
+  },
+  "newRule": {
+    "message": "Nouvelle règle"
+  },
+  "editRule": {
+    "message": "Modifier la règle"
+  },
+  "ruleWhen": {
+    "message": "Quand le texte"
+  },
+  "ruleContains": {
+    "message": "contient"
+  },
+  "ruleDomain": {
+    "message": "renvoie vers le site"
+  },
+  "rulePattern": {
+    "message": "correspond au motif"
+  },
+  "ruleValue": {
+    "message": "Mots, site ou motif"
+  },
+  "setCategory": {
+    "message": "Définir la catégorie"
+  },
+  "cancelEdit": {
+    "message": "Annuler la modification"
+  },
+  "addRule": {
+    "message": "Ajouter la règle"
+  },
+  "saveRule": {
+    "message": "Enregistrer la règle"
+  },
+  "applyRulesToExisting": {
+    "message": "Appliquer aux extraits existants"
+  },
+  "noRulesYet": {
+    "message": "Pas encore de règle. Ajoutez-en une ci-dessous."
+  },
+  "deleteRuleTitle": {
+    "message": "Supprimer cette règle ?"
+  },
+  "ruleSaved": {
+    "message": "Règle enregistrée. Elle s'applique aux extraits enregistrés à partir de maintenant."
+  },
+  "rulesApplied_one": {
+    "message": "Les règles ont modifié $1 extrait."
+  },
+  "rulesApplied_other": {
+    "message": "Les règles ont modifié $1 extraits."
+  },
+  "ruleSummary_contains": {
+    "message": "Le texte contient « $1 »"
+  },
+  "ruleSummary_domain": {
+    "message": "Renvoie vers $1"
+  },
+  "ruleSummary_pattern": {
+    "message": "Correspond à /$1/"
+  },
+  "ruleNeedsValue": {
+    "message": "Saisissez les mots, le site ou le motif à rechercher."
+  },
+  "ruleBadPattern": {
+    "message": "Ce motif n'est pas une expression régulière valide."
+  },
+  "ruleNeedsAction": {
+    "message": "Choisissez une catégorie ou au moins une étiquette."
+  },
+  "storage": {
+    "message": "Stockage"
+  },
+  "sizeKilobytes": {
+    "message": "$1 Ko"
+  },
+  "sizeGigabytes": {
+    "message": "$1 Go"
+  },
+  "imageCount_one": {
+    "message": "$1 image"
+  },
+  "imageCount_other": {
+    "message": "$1 images"
+  },
+  "storageUsage": {
+    "message": "$1 utilisés sur $2 disponibles"
+  },
+  "deleteImageClips": {
+    "message": "Supprimer les extraits image"
+  },
+  "deleteImageCount_one": {
+    "message": "Supprimer $1 extrait image"
+  },
+  "deleteImageCount_other": {
+    "message": "Supprimer les $1 extraits image"
+  },
+  "deleteImagesTitle_one": {
+    "message": "Supprimer $1 extrait image ?"
+  },
+  "deleteImagesTitle_other": {
+    "message": "Supprimer $1 extraits image ?"
+  },
+  "deleteImagesMessage": {
+    "message": "Cela libère environ $1. Vous pouvez annuler juste après."
+  },
+  "storageAlmostFull": {
+    "message": "Le stockage de Copyhold est presque plein. Supprimez des extraits image ou réduisez la taille de l'historique dans les Paramètres."
+  },
+  "chooseColor": {
+    "message": "Couleur de $1"
+  },
+  "noColor": {
+    "message": "Aucune couleur"
+  },
+  "color_purple": {
+    "message": "Violet"
+  },
+  "color_blue": {
+    "message": "Bleu"
+  },
+  "color_teal": {
+    "message": "Bleu-vert"
+  },
+  "color_green": {
+    "message": "Vert"
+  },
+  "color_amber": {
+    "message": "Ambre"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_red": {
+    "message": "Rouge"
+  },
+  "color_pink": {
+    "message": "Rose"
+  },
+  "color_gray": {
+    "message": "Gris"
+  },
+  "copyAs": {
+    "message": "Copier comme…"
+  },
+  "openSource": {
+    "message": "Ouvrir la page source"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "copiedAs": {
+    "message": "Copié en $1."
+  },
+  "fromSite": {
+    "message": "de $1"
+  },
+  "transform_trim": {
+    "message": "Sans espaces superflus"
+  },
+  "transform_singleLine": {
+    "message": "Sur une ligne"
+  },
+  "transform_upper": {
+    "message": "MAJUSCULES"
+  },
+  "transform_lower": {
+    "message": "minuscules"
+  },
+  "transform_title": {
+    "message": "Majuscule À Chaque Mot"
+  },
+  "transform_jsonPretty": {
+    "message": "JSON mis en forme"
+  },
+  "transform_jsonMinify": {
+    "message": "JSON compact"
+  },
+  "transform_urlEncode": {
+    "message": "Encodé pour URL"
+  },
+  "transform_urlDecode": {
+    "message": "Décodé d'URL"
+  },
+  "commands": {
+    "message": "Commandes"
+  },
+  "paletteHint": {
+    "message": "Tapez une commande, une catégorie ou une étiquette"
+  },
+  "paletteActions": {
+    "message": "Action"
+  },
+  "paletteView": {
+    "message": "Affichage"
+  },
+  "paletteFilter": {
+    "message": "Filtre"
+  },
+  "noCommands": {
+    "message": "Aucune commande correspondante"
+  },
+  "selectClipsCommand": {
+    "message": "Sélectionner des extraits"
+  },
+  "turnOnAutoSave": {
+    "message": "Activer l'enregistrement automatique"
+  },
+  "turnOffAutoSave": {
+    "message": "Désactiver l'enregistrement automatique"
+  },
+  "showPinnedOnly": {
+    "message": "Afficher seulement les extraits épinglés"
+  },
+  "densityCommand": {
+    "message": "Densité : $1"
+  },
+  "themeCommand": {
+    "message": "Thème : $1"
+  },
+  "sortCommand": {
+    "message": "Trier par $1"
+  },
+  "filterCategoryCommand": {
+    "message": "Filtrer par catégorie $1"
+  },
+  "filterTagCommand": {
+    "message": "Filtrer par étiquette #$1"
+  },
+  "categoryDescription": {
+    "message": "Catégorie : $1"
+  },
+  "tagsDescription": {
+    "message": "Étiquettes : $1"
+  },
+  "more": {
+    "message": "Plus"
+  },
+  "all": {
+    "message": "Tous"
+  },
+  "import": {
+    "message": "Importer"
+  },
+  "expiresAt": {
+    "message": "Expire $1 ($2)"
+  },
+  "detailNone": {
+    "message": "Aucune"
+  },
+  "detailExpires": {
+    "message": "Expire"
+  },
+  "detailDefaultExpiry": {
+    "message": "selon votre conservation par défaut"
+  },
+  "detailSaved": {
+    "message": "Enregistré"
+  },
+  "detailLastCopied": {
+    "message": "Dernière copie"
+  },
+  "detailNeverCopied": {
+    "message": "Jamais copié depuis Copyhold"
+  },
+  "timesCopied_one": {
+    "message": "$1 fois"
+  },
+  "timesCopied_other": {
+    "message": "$1 fois"
+  },
+  "detailLength": {
+    "message": "Longueur"
+  },
+  "detailSize": {
+    "message": "Taille"
+  },
+  "detailTemplate": {
+    "message": "Remplit les champs à la copie"
+  },
+  "detailSource": {
+    "message": "Enregistré depuis"
+  },
+  "detailVisibility": {
+    "message": "Affiché comme"
+  },
+  "rulePatternTooLong": {
+    "message": "Utilisez un motif de 200 caractères maximum."
+  },
+  "exportProtect": {
+    "message": "Protéger la sauvegarde par une phrase secrète"
+  },
+  "exportPassphraseHint": {
+    "message": "Elle sera nécessaire pour importer la sauvegarde. Elle est irrécupérable."
+  },
+  "exportUnprotected": {
+    "message": "Exporter sans protection"
+  },
+  "encryptingBackup": {
+    "message": "Chiffrement de la sauvegarde…"
+  },
+  "exportStartedProtected": {
+    "message": "Export lancé. La sauvegarde est protégée par votre phrase secrète."
+  },
+  "importPassphraseTitle": {
+    "message": "Saisissez la phrase secrète de la sauvegarde"
+  },
+  "importPassphraseHint": {
+    "message": "Cette sauvegarde est protégée par une phrase secrète."
+  },
+  "errorBackupPassphrase": {
+    "message": "Cette phrase secrète n'ouvre pas cette sauvegarde."
+  },
+  "type": {
+    "message": "Type"
+  },
+  "type_text": {
+    "message": "Texte"
+  },
+  "type_link": {
+    "message": "Liens"
+  },
+  "type_email": {
+    "message": "E-mails"
+  },
+  "type_code": {
+    "message": "Code"
+  },
+  "type_color": {
+    "message": "Couleurs"
+  },
+  "type_image": {
+    "message": "Images"
+  },
+  "pasteIntoPageSetting": {
+    "message": "Coller dans la page en choisissant un extrait"
+  },
+  "pasteIntoPageHint": {
+    "message": "Insère l'extrait dans le champ de texte où vous tapiez, et le copie aussi. Sur les pages que Copyhold ne peut pas atteindre, il le copie seulement."
+  },
+  "pastedIntoPage": {
+    "message": "Collé dans la page."
+  },
+  "copiedPlain": {
+    "message": "Copié sans mise en forme."
+  },
+  "trash": {
+    "message": "Corbeille"
+  },
+  "trashHint": {
+    "message": "Les extraits supprimés restent ici 30 jours, puis sont effacés définitivement."
+  },
+  "emptyTrash": {
+    "message": "Vider la corbeille"
+  },
+  "trashEmpty": {
+    "message": "La corbeille est vide."
+  },
+  "deletedAgo": {
+    "message": "Supprimé $1"
+  },
+  "restore": {
+    "message": "Restaurer"
+  },
+  "restored": {
+    "message": "Restauré."
+  },
+  "deleteForever": {
+    "message": "Supprimer définitivement"
+  },
+  "emptyTrashTitle_one": {
+    "message": "Supprimer définitivement $1 extrait ?"
+  },
+  "emptyTrashTitle_other": {
+    "message": "Supprimer définitivement $1 extraits ?"
+  },
+  "emptyTrashMessage": {
+    "message": "Les extraits de la corbeille seront effacés définitivement. Action irréversible."
+  },
+  "combine": {
+    "message": "Combiner"
+  },
+  "combineClips": {
+    "message": "Combiner des extraits"
+  },
+  "combineSeparator": {
+    "message": "Insérer entre les extraits"
+  },
+  "separatorLine": {
+    "message": "Retour à la ligne"
+  },
+  "separatorBlank": {
+    "message": "Ligne vide"
+  },
+  "separatorComma": {
+    "message": "Virgule"
+  },
+  "separatorSpace": {
+    "message": "Espace"
+  },
+  "combineRemove": {
+    "message": "Placer les extraits d'origine dans la corbeille"
+  },
+  "combineSkipsImages_one": {
+    "message": "$1 extrait image est ignoré ; seul le texte peut être combiné."
+  },
+  "combineSkipsImages_other": {
+    "message": "$1 extraits image sont ignorés ; seul le texte peut être combiné."
+  },
+  "combinedTitle": {
+    "message": "Combinaison de $1 extraits"
+  },
+  "combined_one": {
+    "message": "$1 extrait combiné."
+  },
+  "combined_other": {
+    "message": "$1 extraits combinés."
+  },
+  "copyPlainMenu": {
+    "message": "Copier sans mise en forme"
+  },
+  "detailFormatting": {
+    "message": "Mise en forme"
+  },
+  "detailFormattingKept": {
+    "message": "Conservée ; copié avec la mise en forme"
+  },
+  "abbreviation": {
+    "message": "Abréviation"
+  },
+  "openInSidePanel": {
+    "message": "Ouvrir dans le panneau latéral"
+  },
+  "abbreviationHint": {
+    "message": "Tapez-la dans n'importe quel champ de texte pour y insérer cet extrait. Activez le développement des abréviations dans les Paramètres."
+  },
+  "abbreviationTaken": {
+    "message": "Un autre extrait a déjà cette abréviation ; un seul des deux sera développé."
+  },
+  "abbreviationLabel": {
+    "message": "Abréviation $1"
+  },
+  "expandAbbreviationsSetting": {
+    "message": "Développer les abréviations pendant la saisie"
+  },
+  "expandAbbreviationsHint": {
+    "message": "Taper l'abréviation d'un extrait, comme ;adr, dans une page web y insère l'extrait. Le navigateur demande d'autoriser Copyhold à lire et modifier les pages ; il ne cherche que vos abréviations pendant la saisie."
+  },
+  "expandNeedsAccess": {
+    "message": "Le développement des abréviations a besoin d'accéder aux pages où vous tapez."
+  },
+  "expandOn": {
+    "message": "Le développement des abréviations est activé."
+  },
+  "expandOff": {
+    "message": "Le développement des abréviations est désactivé."
+  },
+  "keyboardShortcuts": {
+    "message": "Raccourcis clavier"
+  },
+  "gotIt": {
+    "message": "J'ai compris"
+  },
+  "shortcutsList": {
+    "message": "Partout"
+  },
+  "shortcutOpen": {
+    "message": "Ouvrir Copyhold"
+  },
+  "shortcutSave": {
+    "message": "Enregistrer le presse-papiers sans ouvrir Copyhold"
+  },
+  "shortcutChoose": {
+    "message": "Choisir un extrait"
+  },
+  "shortcutEnter": {
+    "message": "Coller l'extrait choisi dans la page, ou le copier"
+  },
+  "shortcutMenu": {
+    "message": "Actions pour l'extrait choisi"
+  },
+  "shortcutSlots": {
+    "message": "Copier un extrait numéroté ; les épinglés d'abord"
+  },
+  "shortcutPalette": {
+    "message": "Trouver une commande, une catégorie ou une étiquette"
+  },
+  "shortcutSelect": {
+    "message": "Sélectionner plusieurs extraits"
+  },
+  "shortcutEscape": {
+    "message": "Fermer ce qui est ouvert, puis la fenêtre"
+  },
+  "shortcutHelp": {
+    "message": "Afficher ces raccourcis"
+  },
+  "shortcutsMenu": {
+    "message": "Dans le menu d'actions d'un extrait"
+  },
+  "shortcutMenuCopy": {
+    "message": "Aperçu, copier comme, copier sans mise en forme, ouvrir le lien, ouvrir la page source"
+  },
+  "shortcutMenuEdit": {
+    "message": "Masquer, épingler, modifier, sélectionner, supprimer"
+  },
+  "shortcutsEditor": {
+    "message": "Dans l'éditeur"
+  },
+  "shortcutEditorDone": {
+    "message": "Fermer ; les modifications sont déjà enregistrées"
+  },
+  "shortcutsSearch": {
+    "message": "Dans la recherche"
+  },
+  "shortcutSearchLabels": {
+    "message": "Extraits avec une étiquette, une catégorie ou une sous-catégorie"
+  },
+  "shortcutSearchType": {
+    "message": "Seulement les liens, images, code, texte, e-mails ou couleurs"
+  },
+  "shortcutSearchIs": {
+    "message": "Extraits épinglés, modèles, qui expirent, masqués, cachés, mis en forme ou abréviations"
+  },
+  "shortcutSearchDates": {
+    "message": "Extraits enregistrés avant ou après une date"
+  },
+  "tipNew": {
+    "message": "Nouveau : appuyez sur $1 dans n'importe quelle page web pour rechercher vos extraits et en coller un, faites un clic droit dans un champ de texte pour Coller depuis Copyhold, et rassemblez des copies à coller dans l'ordre depuis le menu ⋯. Appuyez sur ? pour voir tous les raccourcis."
+  },
+  "autoSaveActiveLastSaved": {
+    "message": "Enregistrement automatique du texte copié. Dernier enregistrement : $1."
+  },
+  "commandPasteMenu": {
+    "message": "Ouvrir le menu de collage dans la page"
+  },
+  "commandPasteNext": {
+    "message": "Coller l'extrait suivant de la file de collage"
+  },
+  "menuPasteFromCopyhold": {
+    "message": "Coller depuis Copyhold"
+  },
+  "menuPasteNext": {
+    "message": "Coller le suivant de la file ($1 en attente)"
+  },
+  "menuUnlockToPaste": {
+    "message": "Ouvrez Copyhold et déverrouillez-le pour voir les extraits"
+  },
+  "menuNoClips": {
+    "message": "Pas encore d'extrait"
+  },
+  "menuSearchClips": {
+    "message": "Rechercher dans tous les extraits…"
+  },
+  "pasteMenuSearch": {
+    "message": "Rechercher des extraits"
+  },
+  "pasteMenuEmpty": {
+    "message": "Aucun extrait ne correspond."
+  },
+  "pasteMenuLocked": {
+    "message": "Copyhold est verrouillé. Ouvrez-le et déverrouillez-le pour voir vos extraits."
+  },
+  "pasteMenuCopyOnly": {
+    "message": "Aucun champ de texte n'est sélectionné : choisir un extrait le copie."
+  },
+  "pinnedShort": {
+    "message": "Épinglé"
+  },
+  "errorLockedPaste": {
+    "message": "Copyhold est verrouillé. Ouvrez-le et déverrouillez-le pour coller."
+  },
+  "errorNoTextField": {
+    "message": "Cliquez d'abord dans un champ de texte, puis réessayez."
+  },
+  "errorPasteMenuPage": {
+    "message": "Copyhold ne peut pas ouvrir son menu de collage sur cette page."
+  },
+  "queueEmpty": {
+    "message": "La file de collage est vide."
+  },
+  "queueFinished": {
+    "message": "Le dernier extrait de la file a été collé."
+  },
+  "badgeQueueTitle": {
+    "message": "Copyhold : $1 dans la file de collage"
+  },
+  "mergeSimilarSetting": {
+    "message": "Traiter comme un seul extrait les copies qui ne diffèrent que par les espaces ou les majuscules"
+  },
+  "mergeSimilarHint": {
+    "message": "La copie la plus récente remplace l'ancienne et garde sa catégorie et ses étiquettes. Les extraits épinglés, abréviations et modèles ne sont jamais modifiés."
+  },
+  "syncHeading": {
+    "message": "Synchronisation"
+  },
+  "syncSetting": {
+    "message": "Synchroniser les extraits épinglés et les abréviations entre ordinateurs"
+  },
+  "syncHint": {
+    "message": "Utilise la synchronisation de votre navigateur : activez-la dans Copyhold sur chaque ordinateur. Les extraits masqués, qui expirent et les images restent sur cet ordinateur, et la synchronisation se met en pause quand le verrouillage par phrase secrète est activé."
+  },
+  "syncOn": {
+    "message": "La synchronisation est activée. Activez-la aussi dans Copyhold sur vos autres ordinateurs."
+  },
+  "syncOff": {
+    "message": "La synchronisation est désactivée. Les extraits déjà partagés restent sur vos autres ordinateurs."
+  },
+  "syncPausedLocked": {
+    "message": "En pause tant que le verrouillage par phrase secrète est activé."
+  },
+  "syncStarting": {
+    "message": "Synchronisation…"
+  },
+  "syncError": {
+    "message": "La dernière synchronisation n'a pas abouti. Copyhold réessaiera dans une minute."
+  },
+  "syncCount_one": {
+    "message": "$1 extrait partagé."
+  },
+  "syncCount_other": {
+    "message": "$1 extraits partagés."
+  },
+  "syncSkipped_one": {
+    "message": "$1 ne tenait pas dans l'espace de synchronisation du navigateur."
+  },
+  "syncSkipped_other": {
+    "message": "$1 ne tenaient pas dans l'espace de synchronisation du navigateur."
+  },
+  "syncLast": {
+    "message": "Dernière synchronisation $1."
+  },
+  "removeDuplicates_one": {
+    "message": "Retirer $1 doublon"
+  },
+  "removeDuplicates_other": {
+    "message": "Retirer $1 doublons"
+  },
+  "duplicatesRemoved_one": {
+    "message": "$1 doublon placé dans la corbeille."
+  },
+  "duplicatesRemoved_other": {
+    "message": "$1 doublons placés dans la corbeille."
+  },
+  "deleteLargeImages_one": {
+    "message": "Supprimer $1 image de plus de 1 Mo"
+  },
+  "deleteLargeImages_other": {
+    "message": "Supprimer $1 images de plus de 1 Mo"
+  },
+  "oldClipsLabel": {
+    "message": "Extraits inutilisés depuis"
+  },
+  "age3Months": {
+    "message": "3 mois"
+  },
+  "age6Months": {
+    "message": "6 mois"
+  },
+  "age1Year": {
+    "message": "1 an"
+  },
+  "trashOldClips_one": {
+    "message": "Placer $1 dans la corbeille"
+  },
+  "trashOldClips_other": {
+    "message": "Placer $1 dans la corbeille"
+  },
+  "noOldClips": {
+    "message": "Rien à déplacer"
+  },
+  "oldClipsTrashed_one": {
+    "message": "$1 ancien extrait placé dans la corbeille."
+  },
+  "oldClipsTrashed_other": {
+    "message": "$1 anciens extraits placés dans la corbeille."
+  },
+  "cleanupHint": {
+    "message": "Les doublons et les anciens extraits vont dans la corbeille ; les extraits épinglés, abréviations et modèles sont conservés. Supprimer des images libère de l'espace immédiatement."
+  },
+  "queueStopCollecting": {
+    "message": "Arrêter de rassembler"
+  },
+  "queueClear": {
+    "message": "Vider la file"
+  },
+  "queueAdd": {
+    "message": "File"
+  },
+  "queueAddMenu": {
+    "message": "Ajouter à la file de collage"
+  },
+  "queueCollectMenu": {
+    "message": "Rassembler les copies pour les coller dans l'ordre"
+  },
+  "queueCount_one": {
+    "message": "File de collage : $1 extrait."
+  },
+  "queueCount_other": {
+    "message": "File de collage : $1 extraits."
+  },
+  "queueEmptyCollecting": {
+    "message": "File de collage : vide."
+  },
+  "queueNext": {
+    "message": "Suivant : $1. $2 le colle."
+  },
+  "queueCollecting": {
+    "message": "Les nouvelles copies rejoignent la file."
+  },
+  "queuedClips_one": {
+    "message": "$1 extrait ajouté à la file de collage. $2 colle le suivant."
+  },
+  "queuedClips_other": {
+    "message": "$1 extraits ajoutés à la file de collage. $2 colle le suivant."
+  },
+  "queueCollectOn": {
+    "message": "Les copies rejoignent maintenant la file de collage. $1 les colle dans l'ordre."
+  },
+  "queueCollectOff": {
+    "message": "Les copies ne sont plus rassemblées."
+  },
+  "queueCleared": {
+    "message": "File de collage vidée."
+  },
+  "pasteNextUnset": {
+    "message": "Le raccourci Coller le suivant"
+  },
+  "shortcutPasteMenu": {
+    "message": "Ouvrir le menu de collage dans une page web"
+  },
+  "shortcutPasteNext": {
+    "message": "Coller l'extrait suivant de la file de collage"
+  },
+  "shortcutMenuQueue": {
+    "message": "Ajouter l'extrait à la file de collage"
+  }
+}

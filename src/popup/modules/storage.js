@@ -3,10 +3,12 @@ import { t, tn } from "../../lib/i18n.js";
 import * as store from "../../lib/store.js";
 import { byId, run, status } from "./dom.js";
 import { confirmAction } from "./editor.js";
-import { refresh } from "./list.js";
+import { findDuplicates, findOldClips } from "../../lib/cleanup.js";
+import { loaders, refresh } from "./list.js";
 import { offerUndo } from "./undo.js";
 
 const warnAt = 0.8;
+const largeImage = 1_000_000;
 const sizeFormat = new Intl.NumberFormat(undefined, { style: "unit", unit: "megabyte", maximumFractionDigits: 1 });
 
 export function formatSize(bytes) {
@@ -34,7 +36,28 @@ async function measure() {
   };
 }
 
+async function openedClips() {
+  return loaders.prepare(await store.list());
+}
+
+async function showCleanups() {
+  const clips = await openedClips();
+  const duplicates = findDuplicates(clips);
+  const removeDuplicates = byId("remove-duplicates");
+  removeDuplicates.hidden = !duplicates.length;
+  removeDuplicates.textContent = tn("removeDuplicates", duplicates.length);
+  const large = clips.filter((clip) => clip.kind === "image" && imageBytes(clip) > largeImage);
+  const deleteLarge = byId("delete-large-images");
+  deleteLarge.hidden = !large.length;
+  deleteLarge.textContent = tn("deleteLargeImages", large.length);
+  const old = findOldClips(clips, Number(byId("old-clips-age").value));
+  const trashOld = byId("trash-old-clips");
+  trashOld.disabled = !old.length;
+  trashOld.textContent = old.length ? tn("trashOldClips", old.length) : t("noOldClips");
+}
+
 async function showStorage() {
+  run(showCleanups);
   const { clips, images, imageBytes: bytes, usage, quota } = await measure();
   const parts = [tn("clipCount", clips)];
   if (images.length) parts.push(t("imagesUsing", tn("imageCount", images.length), formatSize(bytes)));
@@ -65,6 +88,38 @@ byId("delete-images").addEventListener("click", () => run(async () => {
   // Freeing space deletes for good, so the trash doesn't keep the images.
   offerUndo(await store.removeMany(images.map(({ id }) => id), { permanent: true }));
   await refresh();
+  await showStorage();
+}));
+
+byId("old-clips-age").addEventListener("change", () => run(showCleanups));
+
+byId("remove-duplicates").addEventListener("click", () => run(async () => {
+  const duplicates = findDuplicates(await openedClips());
+  if (!duplicates.length) return;
+  offerUndo(await store.removeMany(duplicates.map(({ id }) => id)));
+  await refresh(tn("duplicatesRemoved", duplicates.length));
+  await showStorage();
+}));
+
+byId("delete-large-images").addEventListener("click", () => run(async () => {
+  const large = (await store.list()).filter((record) => record.kind === "image" && imageBytes(record) > largeImage);
+  if (!large.length) return;
+  if (!await confirmAction(
+    tn("deleteImagesTitle", large.length),
+    t("deleteImagesMessage", formatSize(large.reduce((total, record) => total + imageBytes(record), 0))),
+    t("delete"),
+    true,
+  )) return;
+  offerUndo(await store.removeMany(large.map(({ id }) => id), { permanent: true }));
+  await refresh();
+  await showStorage();
+}));
+
+byId("trash-old-clips").addEventListener("click", () => run(async () => {
+  const old = findOldClips(await openedClips(), Number(byId("old-clips-age").value));
+  if (!old.length) return;
+  offerUndo(await store.removeMany(old.map(({ id }) => id)));
+  await refresh(tn("oldClipsTrashed", old.length));
   await showStorage();
 }));
 

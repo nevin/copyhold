@@ -2,6 +2,8 @@
 import "./expiry.js";
 import "./lock-timer.js";
 import "./expander.js";
+import "./paste.js";
+import "./sync.js";
 import { setUpMonitor } from "./monitor.js";
 import { setUpShortcuts } from "./shortcuts.js";
 import { t } from "../lib/i18n.js";

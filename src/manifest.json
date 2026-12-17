@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "__MSG_extName__",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "__MSG_extDescription__",
   "permissions": [
     "clipboardRead",
@@ -39,6 +39,18 @@
         "default": "Alt+Shift+S"
       },
       "description": "__MSG_commandSaveClipboard__"
+    },
+    "paste-menu": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "__MSG_commandPasteMenu__"
+    },
+    "paste-next": {
+      "suggested_key": {
+        "default": "Alt+Shift+N"
+      },
+      "description": "__MSG_commandPasteNext__"
     }
   },
   "icons": {

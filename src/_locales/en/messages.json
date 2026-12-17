@@ -1609,9 +1609,219 @@
     "message": "Clips saved before or after a date"
   },
   "tipNew": {
-    "message": "New: choosing a clip pastes it into the page you were on, search ranks the best matches first, and deleted clips go to the Trash. Press ? for every shortcut, or $1 for commands."
+    "message": "New: press $1 in any web page to search your clips and paste one, right-click a text field for Paste from Copyhold, and collect copies to paste in order from the ⋯ menu. Press ? for every shortcut."
   },
   "autoSaveActiveLastSaved": {
     "message": "Saving copied text automatically. Last saved $1."
+  },
+  "commandPasteMenu": {
+    "message": "Open the paste menu in the page"
+  },
+  "commandPasteNext": {
+    "message": "Paste the next clip in the paste queue"
+  },
+  "menuPasteFromCopyhold": {
+    "message": "Paste from Copyhold"
+  },
+  "menuPasteNext": {
+    "message": "Paste next in queue ($1 waiting)"
+  },
+  "menuUnlockToPaste": {
+    "message": "Open Copyhold and unlock it to see clips"
+  },
+  "menuNoClips": {
+    "message": "No clips yet"
+  },
+  "menuSearchClips": {
+    "message": "Search all clips…"
+  },
+  "pasteMenuTitle": {
+    "message": "Copyhold"
+  },
+  "pasteMenuSearch": {
+    "message": "Search clips"
+  },
+  "pasteMenuEmpty": {
+    "message": "No clips match."
+  },
+  "pasteMenuLocked": {
+    "message": "Copyhold is locked. Open it and unlock to see your clips."
+  },
+  "pasteMenuCopyOnly": {
+    "message": "No text field is selected, so choosing a clip copies it."
+  },
+  "pinnedShort": {
+    "message": "Pinned"
+  },
+  "errorLockedPaste": {
+    "message": "Copyhold is locked. Open it and unlock to paste."
+  },
+  "errorNoTextField": {
+    "message": "Click in a text field first, then try again."
+  },
+  "errorPasteMenuPage": {
+    "message": "Copyhold can't open its paste menu on this page."
+  },
+  "queueEmpty": {
+    "message": "The paste queue is empty."
+  },
+  "queueFinished": {
+    "message": "Pasted the last clip in the queue."
+  },
+  "badgeQueueTitle": {
+    "message": "Copyhold: $1 in the paste queue"
+  },
+  "mergeSimilarSetting": {
+    "message": "Treat copies that differ only in spaces or capitals as one clip"
+  },
+  "mergeSimilarHint": {
+    "message": "The newest copy replaces the older one and keeps its category and tags. Pinned clips, snippets, and templates are never changed."
+  },
+  "syncHeading": {
+    "message": "Sync"
+  },
+  "syncSetting": {
+    "message": "Sync pinned clips and snippets between computers"
+  },
+  "syncHint": {
+    "message": "Uses your browser's sync, so turn this on in Copyhold on each computer. Masked, expiring, and image clips stay on this computer, and sync pauses while the passphrase lock is on."
+  },
+  "syncOn": {
+    "message": "Sync is on. Turn it on in Copyhold on your other computers too."
+  },
+  "syncOff": {
+    "message": "Sync is off. Clips already shared stay on your other computers."
+  },
+  "syncPausedLocked": {
+    "message": "Paused while the passphrase lock is on."
+  },
+  "syncStarting": {
+    "message": "Syncing…"
+  },
+  "syncError": {
+    "message": "The last sync didn't finish. Copyhold will try again in a minute."
+  },
+  "syncCount_one": {
+    "message": "$1 clip shared."
+  },
+  "syncCount_other": {
+    "message": "$1 clips shared."
+  },
+  "syncSkipped_one": {
+    "message": "$1 didn't fit in the browser's sync space."
+  },
+  "syncSkipped_other": {
+    "message": "$1 didn't fit in the browser's sync space."
+  },
+  "syncLast": {
+    "message": "Last synced $1."
+  },
+  "removeDuplicates_one": {
+    "message": "Remove $1 duplicate"
+  },
+  "removeDuplicates_other": {
+    "message": "Remove $1 duplicates"
+  },
+  "duplicatesRemoved_one": {
+    "message": "Moved $1 duplicate to the Trash."
+  },
+  "duplicatesRemoved_other": {
+    "message": "Moved $1 duplicates to the Trash."
+  },
+  "deleteLargeImages_one": {
+    "message": "Delete $1 image over 1 MB"
+  },
+  "deleteLargeImages_other": {
+    "message": "Delete $1 images over 1 MB"
+  },
+  "oldClipsLabel": {
+    "message": "Clips not used for"
+  },
+  "age3Months": {
+    "message": "3 months"
+  },
+  "age6Months": {
+    "message": "6 months"
+  },
+  "age1Year": {
+    "message": "1 year"
+  },
+  "trashOldClips_one": {
+    "message": "Move $1 to the Trash"
+  },
+  "trashOldClips_other": {
+    "message": "Move $1 to the Trash"
+  },
+  "noOldClips": {
+    "message": "None to move"
+  },
+  "oldClipsTrashed_one": {
+    "message": "Moved $1 old clip to the Trash."
+  },
+  "oldClipsTrashed_other": {
+    "message": "Moved $1 old clips to the Trash."
+  },
+  "cleanupHint": {
+    "message": "Duplicates and old clips go to the Trash; pinned clips, snippets, and templates are kept. Deleting images frees space at once."
+  },
+  "queueStopCollecting": {
+    "message": "Stop collecting"
+  },
+  "queueClear": {
+    "message": "Clear queue"
+  },
+  "queueAdd": {
+    "message": "Queue"
+  },
+  "queueAddMenu": {
+    "message": "Add to paste queue"
+  },
+  "menuKeyQueue": {
+    "message": "Q"
+  },
+  "queueCollectMenu": {
+    "message": "Collect copies to paste in order"
+  },
+  "queueCount_one": {
+    "message": "Paste queue: $1 clip."
+  },
+  "queueCount_other": {
+    "message": "Paste queue: $1 clips."
+  },
+  "queueEmptyCollecting": {
+    "message": "Paste queue: empty."
+  },
+  "queueNext": {
+    "message": "Next: $1. $2 pastes it."
+  },
+  "queueCollecting": {
+    "message": "New copies join the queue."
+  },
+  "queuedClips_one": {
+    "message": "Added $1 clip to the paste queue. $2 pastes the next one."
+  },
+  "queuedClips_other": {
+    "message": "Added $1 clips to the paste queue. $2 pastes the next one."
+  },
+  "queueCollectOn": {
+    "message": "Copies now join the paste queue. $1 pastes them in order."
+  },
+  "queueCollectOff": {
+    "message": "Stopped collecting copies."
+  },
+  "queueCleared": {
+    "message": "Cleared the paste queue."
+  },
+  "pasteNextUnset": {
+    "message": "The Paste next shortcut"
+  },
+  "shortcutPasteMenu": {
+    "message": "Open the paste menu in a web page"
+  },
+  "shortcutPasteNext": {
+    "message": "Paste the next clip in the paste queue"
+  },
+  "shortcutMenuQueue": {
+    "message": "Add the clip to the paste queue"
   }
 }

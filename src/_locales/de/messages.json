@@ -1,0 +1,1754 @@
+{
+  "extDescription": {
+    "message": "Text und Bilder aus der Zwischenablage speichern, ordnen und wiederverwenden."
+  },
+  "commandSaveClipboard": {
+    "message": "Zwischenablage in Copyhold speichern"
+  },
+  "newClip": {
+    "message": "Neuer Clip"
+  },
+  "openInNewTab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "lockCopyhold": {
+    "message": "Copyhold sperren"
+  },
+  "settingsAndBackups": {
+    "message": "Einstellungen und Sicherungen"
+  },
+  "automaticallySaveCopiedText": {
+    "message": "Kopierten Text automatisch speichern"
+  },
+  "passphrase": {
+    "message": "Passphrase"
+  },
+  "savedClips": {
+    "message": "Gespeicherte Clips"
+  },
+  "searchClips": {
+    "message": "Clips durchsuchen"
+  },
+  "clearSearch": {
+    "message": "Suche löschen"
+  },
+  "hideClipPreviews": {
+    "message": "Clip-Vorschauen ausblenden"
+  },
+  "selectClips": {
+    "message": "Clips auswählen"
+  },
+  "selectAllShown": {
+    "message": "Alle angezeigten auswählen"
+  },
+  "deleteSelectedClips": {
+    "message": "Ausgewählte Clips löschen"
+  },
+  "quickExpiry": {
+    "message": "Schnellablauf"
+  },
+  "previewInClipList": {
+    "message": "Vorschau in der Liste"
+  },
+  "clipText": {
+    "message": "Clip-Text"
+  },
+  "saveClipboard": {
+    "message": "Zwischenablage speichern"
+  },
+  "done": {
+    "message": "Fertig"
+  },
+  "appearance": {
+    "message": "Darstellung"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "system": {
+    "message": "System"
+  },
+  "listDensity": {
+    "message": "Listendichte"
+  },
+  "comfortable": {
+    "message": "Großzügig"
+  },
+  "compact": {
+    "message": "Kompakt"
+  },
+  "savesTextInThisBrowser": {
+    "message": "Speichert Text in diesem Browserprofil, auch wenn das Copyhold-Fenster geschlossen ist."
+  },
+  "theFullTabViewStays": {
+    "message": "Die Tab-Ansicht bleibt geöffnet."
+  },
+  "passwordsKeysAndCardNumbers": {
+    "message": "Passwörter, Schlüssel und Kartennummern"
+  },
+  "saveThemMasked": {
+    "message": "Maskiert speichern"
+  },
+  "donTSaveThemAutomatically": {
+    "message": "Nicht automatisch speichern"
+  },
+  "saveThemLikeOtherText": {
+    "message": "Wie anderen Text speichern"
+  },
+  "copyholdRecognizesCommonSecretsOn": {
+    "message": "Copyhold erkennt gängige Geheimnisse auf diesem Gerät. Manche können übersehen werden, maskieren Sie andere vertrauliche Clips also selbst."
+  },
+  "usesMoreMemoryAndBattery": {
+    "message": "Braucht mehr Arbeitsspeicher und Akku. „Zwischenablage speichern“ speichert ein Bild, wenn die Zwischenablage keinen Text enthält."
+  },
+  "defaultClipRetention": {
+    "message": "Standard-Aufbewahrung"
+  },
+  "keepUntilDeleted": {
+    "message": "Behalten, bis gelöscht"
+  },
+  "1Day": {
+    "message": "1 Tag"
+  },
+  "7Days": {
+    "message": "7 Tage"
+  },
+  "30Days": {
+    "message": "30 Tage"
+  },
+  "90Days": {
+    "message": "90 Tage"
+  },
+  "appliesToNewUnpinnedClips": {
+    "message": "Gilt für neue, nicht angeheftete Clips. Anheften entfernt den Standardablauf. Von Hand gesetzte Daten gelten weiter."
+  },
+  "historySize": {
+    "message": "Verlaufsgröße"
+  },
+  "keepAllClips": {
+    "message": "Alle Clips behalten"
+  },
+  "last100Clips": {
+    "message": "Letzte 100 Clips"
+  },
+  "last500Clips": {
+    "message": "Letzte 500 Clips"
+  },
+  "last1000Clips": {
+    "message": "Letzte 1.000 Clips"
+  },
+  "last5000Clips": {
+    "message": "Letzte 5.000 Clips"
+  },
+  "whenTheHistoryIsFull": {
+    "message": "Ist der Verlauf voll, werden die am längsten nicht verwendeten Clips gelöscht. Angeheftete Clips bleiben immer erhalten."
+  },
+  "passphraseLock": {
+    "message": "Sperre mit Passphrase"
+  },
+  "lockAgainAfter": {
+    "message": "Wieder sperren nach"
+  },
+  "5MinutesWithoutUse": {
+    "message": "5 Minuten ohne Nutzung"
+  },
+  "15MinutesWithoutUse": {
+    "message": "15 Minuten ohne Nutzung"
+  },
+  "1HourWithoutUse": {
+    "message": "1 Stunde ohne Nutzung"
+  },
+  "theBrowserCloses": {
+    "message": "Schließen des Browsers"
+  },
+  "setUpLock": {
+    "message": "Sperre einrichten"
+  },
+  "changePassphrase": {
+    "message": "Passphrase ändern"
+  },
+  "turnOffLock": {
+    "message": "Sperre ausschalten"
+  },
+  "importBackup": {
+    "message": "Sicherung importieren"
+  },
+  "exportBackup": {
+    "message": "Sicherung exportieren"
+  },
+  "retryCapture": {
+    "message": "Erfassung neu starten"
+  },
+  "pause": {
+    "message": "Pausieren"
+  },
+  "saveCopiedTextAutomatically": {
+    "message": "Kopierten Text automatisch speichern?"
+  },
+  "copyholdCanSaveTextYou": {
+    "message": "Copyhold kann Text speichern, den Sie irgendwo in diesem Browser kopieren, auch wenn dieses Fenster geschlossen ist. Text, der wie ein Passwort, ein Schlüssel oder eine Kartennummer aussieht, wird maskiert. Clips bleiben auf diesem Gerät und werden nirgendwohin gesendet."
+  },
+  "youCanPauseOrTurn": {
+    "message": "Sie können das jederzeit pausieren oder ausschalten."
+  },
+  "turnOn": {
+    "message": "Einschalten"
+  },
+  "notNow": {
+    "message": "Nicht jetzt"
+  },
+  "copyholdIsLocked": {
+    "message": "Copyhold ist gesperrt"
+  },
+  "enterYourPassphraseToSee": {
+    "message": "Geben Sie Ihre Passphrase ein, um Ihre Clips zu sehen. Copyhold speichert weiter, während es gesperrt ist."
+  },
+  "unlock": {
+    "message": "Entsperren"
+  },
+  "forgotYourPassphrase": {
+    "message": "Passphrase vergessen?"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "selectAllShownClips": {
+    "message": "Alle angezeigten Clips auswählen"
+  },
+  "filterSavedClips": {
+    "message": "Gespeicherte Clips filtern"
+  },
+  "allClips": {
+    "message": "Alle"
+  },
+  "pinned": {
+    "message": "Angeheftet"
+  },
+  "pin": {
+    "message": "Anheften"
+  },
+  "recent": {
+    "message": "Neueste"
+  },
+  "noSavedClips": {
+    "message": "Keine gespeicherten Clips"
+  },
+  "showAllClips": {
+    "message": "Alle Clips anzeigen"
+  },
+  "undo": {
+    "message": "Rückgängig"
+  },
+  "clipboardText": {
+    "message": "Text der Zwischenablage"
+  },
+  "optional": {
+    "message": "Optional"
+  },
+  "deleteAutomatically": {
+    "message": "Automatisch löschen"
+  },
+  "1Hour": {
+    "message": "1 Stunde"
+  },
+  "1Week": {
+    "message": "1 Woche"
+  },
+  "never": {
+    "message": "Nie"
+  },
+  "usesLocalTimeNewClips": {
+    "message": "Ortszeit. Neue Clips ohne Datum folgen Ihrer Standard-Aufbewahrung."
+  },
+  "clipPreview": {
+    "message": "Clip-Vorschau"
+  },
+  "show": {
+    "message": "Anzeigen"
+  },
+  "mask": {
+    "message": "Maskieren"
+  },
+  "hide": {
+    "message": "Verbergen"
+  },
+  "showsTheClipText": {
+    "message": "Zeigt den Text des Clips."
+  },
+  "showsUpToThreeCharacters": {
+    "message": "Zeigt bis zu drei Zeichen, dann **."
+  },
+  "showsOnlyHiddenAndThe": {
+    "message": "Zeigt nur „Verborgen“ und die Textlänge."
+  },
+  "copyAndExportAlwaysUse": {
+    "message": "Kopieren und Exportieren verwenden immer den Originaltext."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "reveal": {
+    "message": "Aufdecken"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "setUpAPassphraseLock": {
+    "message": "Sperre mit Passphrase einrichten"
+  },
+  "atLeast8CharactersA": {
+    "message": "Mindestens 8 Zeichen. Einige zusammenhanglose Wörter sind leicht zu merken und schwer zu erraten."
+  },
+  "confirmPassphrase": {
+    "message": "Passphrase bestätigen"
+  },
+  "turnOnLock": {
+    "message": "Sperre einschalten"
+  },
+  "closeThePopupAfterCopying": {
+    "message": "Fenster nach dem Kopieren schließen"
+  },
+  "automaticallySaveCopiedImages": {
+    "message": "Kopierte Bilder automatisch speichern"
+  },
+  "allShown": {
+    "message": "Alle angezeigten"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "title": {
+    "message": "Titel"
+  },
+  "description": {
+    "message": "Beschreibung"
+  },
+  "expiryAndPrivacy": {
+    "message": "Ablauf und Datenschutz"
+  },
+  "errorInvalidJson": {
+    "message": "Diese Datei enthält kein gültiges JSON."
+  },
+  "errorNotBackup": {
+    "message": "Wählen Sie eine JSON-Sicherung von Copyhold."
+  },
+  "errorInvalidEntry": {
+    "message": "Eintrag $1 ist ungültig. Es wurden keine Einträge importiert."
+  },
+  "errorImageTooLarge": {
+    "message": "Dieses Bild ist zu groß zum Speichern."
+  },
+  "saveExisting": {
+    "message": "Bereits gespeichert. Nach oben verschoben."
+  },
+  "saveMasked": {
+    "message": "Gespeichert und maskiert, weil es wie $1 aussieht."
+  },
+  "saveDone": {
+    "message": "Gespeichert."
+  },
+  "errorReadClipboard": {
+    "message": "Die Zwischenablage konnte nicht gelesen werden."
+  },
+  "clipboardEmpty": {
+    "message": "Die Zwischenablage ist leer."
+  },
+  "errorWriteClipboard": {
+    "message": "In die Zwischenablage konnte nicht geschrieben werden."
+  },
+  "errorRecordClipboard": {
+    "message": "Kopiert, aber die automatische Erfassung konnte die Änderung der Zwischenablage nicht vermerken."
+  },
+  "sensitive_privateKey": {
+    "message": "ein privater Schlüssel"
+  },
+  "sensitive_apiKey": {
+    "message": "ein API-Schlüssel"
+  },
+  "sensitive_accessToken": {
+    "message": "ein Zugriffstoken"
+  },
+  "sensitive_cardNumber": {
+    "message": "eine Kartennummer"
+  },
+  "sensitive_password": {
+    "message": "ein Passwort"
+  },
+  "errorPassphrase": {
+    "message": "Diese Passphrase ist nicht richtig."
+  },
+  "errorClipRemoved": {
+    "message": "Dieser Clip wurde in einer anderen Ansicht entfernt."
+  },
+  "hiddenPreview_one": {
+    "message": "Verborgen · $1 Zeichen"
+  },
+  "hiddenPreview_other": {
+    "message": "Verborgen · $1 Zeichen"
+  },
+  "spacesOnly": {
+    "message": "(nur Leerzeichen)"
+  },
+  "ageNow": {
+    "message": "jetzt"
+  },
+  "ageMinutes": {
+    "message": "$1 Min."
+  },
+  "ageHours": {
+    "message": "$1 Std."
+  },
+  "ageDays": {
+    "message": "$1 T."
+  },
+  "ageWeeks": {
+    "message": "$1 Wo."
+  },
+  "justNow": {
+    "message": "gerade eben"
+  },
+  "inUnderAMinute": {
+    "message": "in weniger als einer Minute"
+  },
+  "menuSaveSelection": {
+    "message": "Auswahl in Copyhold speichern"
+  },
+  "errorSaveSelection": {
+    "message": "Die Auswahl konnte nicht gespeichert werden."
+  },
+  "errorSaveClipboard": {
+    "message": "Die Zwischenablage konnte nicht gespeichert werden."
+  },
+  "errorUpdateCapture": {
+    "message": "Die automatische Erfassung konnte nicht aktualisiert werden."
+  },
+  "clipExpired": {
+    "message": "Dieser Clip ist abgelaufen."
+  },
+  "errorLastUsed": {
+    "message": "Kopiert, aber die Zeit der letzten Nutzung konnte nicht gespeichert werden."
+  },
+  "clipUnpinned": {
+    "message": "Clip losgelöst."
+  },
+  "clipPinned": {
+    "message": "Clip angeheftet."
+  },
+  "clipMasked": {
+    "message": "Clip maskiert."
+  },
+  "clipShown": {
+    "message": "Clip angezeigt."
+  },
+  "hiddenImage": {
+    "message": "Verborgenes Bild · $1 × $2"
+  },
+  "conceal": {
+    "message": "Verbergen"
+  },
+  "autoSaveOff": {
+    "message": "Automatisches Speichern aus"
+  },
+  "autoSavePaused": {
+    "message": "Automatisches Speichern pausiert"
+  },
+  "autoSaveOn": {
+    "message": "Automatisches Speichern an"
+  },
+  "autoSaveIssue": {
+    "message": "Automatisches Speichern braucht Aufmerksamkeit"
+  },
+  "autoSavePausedUntil": {
+    "message": "Automatisches Speichern pausiert bis $1"
+  },
+  "autoSaveActive": {
+    "message": "Kopierter Text wird automatisch gespeichert"
+  },
+  "captureIssue": {
+    "message": "Erfassung braucht Aufmerksamkeit"
+  },
+  "resume": {
+    "message": "Fortsetzen"
+  },
+  "resumeTitle": {
+    "message": "Automatisches Speichern fortsetzen"
+  },
+  "pauseTitle": {
+    "message": "Automatisches Speichern 15 Minuten pausieren"
+  },
+  "retryTitle": {
+    "message": "Die Erfassung ist möglicherweise nicht verfügbar. Starten Sie die automatische Erfassung neu."
+  },
+  "errorReachMonitor": {
+    "message": "Die Überwachung der Zwischenablage ist nicht erreichbar."
+  },
+  "captureOn": {
+    "message": "Die automatische Erfassung ist an."
+  },
+  "captureOff": {
+    "message": "Die automatische Erfassung ist aus."
+  },
+  "skippedLarge": {
+    "message": "Copyhold hat etwas sehr Großes, das Sie kopiert haben, nicht automatisch gespeichert. Wählen Sie „Zwischenablage speichern“, um es zu behalten."
+  },
+  "importHintTab": {
+    "message": "Sie können auch eine Sicherungsdatei auf diese Seite ziehen."
+  },
+  "importHintPopup": {
+    "message": "Der Import öffnet Copyhold in einem Tab, damit die Dateiauswahl offen bleibt."
+  },
+  "imported_one": {
+    "message": "$1 Clip importiert."
+  },
+  "imported_other": {
+    "message": "$1 Clips importiert."
+  },
+  "exportTitle": {
+    "message": "Clips exportieren"
+  },
+  "exportMessage": {
+    "message": "Die Sicherung enthält alle gespeicherten Clips unverschlüsselt, auch maskierte, verborgene und gesperrte. Bewahren Sie sie sicher auf."
+  },
+  "export": {
+    "message": "Exportieren"
+  },
+  "exportStarted": {
+    "message": "Export gestartet."
+  },
+  "importPrompt": {
+    "message": "Wählen Sie „Sicherung importieren“, um eine Copyhold-Sicherung auszuwählen."
+  },
+  "somethingWentWrong": {
+    "message": "Etwas ist schiefgelaufen."
+  },
+  "image": {
+    "message": "Bild"
+  },
+  "editorEmptyPreview": {
+    "message": "Geben Sie Text ein, um eine Vorschau zu sehen."
+  },
+  "noExpiry": {
+    "message": "Kein Ablauf"
+  },
+  "expiresIn": {
+    "message": "Läuft $1 ab"
+  },
+  "expiryInPast": {
+    "message": "Ablauf liegt in der Vergangenheit"
+  },
+  "visibilityShown": {
+    "message": "Angezeigt"
+  },
+  "visibilityMasked": {
+    "message": "Maskiert"
+  },
+  "visibilityHidden": {
+    "message": "Verborgen"
+  },
+  "editImageClip": {
+    "message": "Bild-Clip bearbeiten"
+  },
+  "editClip": {
+    "message": "Clip bearbeiten"
+  },
+  "saveShortcutOther": {
+    "message": "Strg+Eingabe"
+  },
+  "errorExpiryPast": {
+    "message": "Wählen Sie ein Ablaufdatum und eine Uhrzeit in der Zukunft."
+  },
+  "errorSaveClip": {
+    "message": "Der Clip konnte nicht gespeichert werden."
+  },
+  "clipUpdated": {
+    "message": "Clip aktualisiert."
+  },
+  "clipAdded": {
+    "message": "Clip hinzugefügt."
+  },
+  "lockSummaryOn": {
+    "message": "An. Text und Bilder der Clips sind mit Ihrer Passphrase verschlüsselt."
+  },
+  "lockSummaryOff": {
+    "message": "Aus. Clips werden unverschlüsselt in diesem Browserprofil gespeichert."
+  },
+  "unlocking": {
+    "message": "Wird entsperrt…"
+  },
+  "forgotTitle": {
+    "message": "Alle Clips löschen und Sperre entfernen?"
+  },
+  "forgotMessage": {
+    "message": "Ohne die Passphrase kann niemand gesperrte Clips entschlüsseln, auch Copyhold nicht. Dadurch werden alle Clips gelöscht, damit Sie neu beginnen können. Das lässt sich nicht rückgängig machen."
+  },
+  "deleteAllClips": {
+    "message": "Alle Clips löschen"
+  },
+  "forgotDone": {
+    "message": "Alle Clips gelöscht. Die Sperre ist aus."
+  },
+  "lockSetupTitle": {
+    "message": "Sperre mit Passphrase einrichten"
+  },
+  "lockSetupMessage": {
+    "message": "Copyhold verschlüsselt Text und Bilder jedes Clips. Das Speichern funktioniert auch im gesperrten Zustand. Wenn Sie die Passphrase vergessen, lassen sich Ihre Clips nicht wiederherstellen."
+  },
+  "lockChangeMessage": {
+    "message": "Ihre Clips bleiben mit demselben Schlüssel verschlüsselt; nur die Passphrase, die ihn entsperrt, ändert sich."
+  },
+  "passphraseTooShort": {
+    "message": "Verwenden Sie mindestens 8 Zeichen."
+  },
+  "passphraseMismatch": {
+    "message": "Die Passphrasen stimmen nicht überein."
+  },
+  "encrypting": {
+    "message": "Ihre Clips werden verschlüsselt…"
+  },
+  "saving": {
+    "message": "Wird gespeichert…"
+  },
+  "lockOn": {
+    "message": "Die Sperre ist an. Ihre Clips sind verschlüsselt."
+  },
+  "passphraseChanged": {
+    "message": "Passphrase geändert."
+  },
+  "errorSaveLock": {
+    "message": "Die Sperre konnte nicht gespeichert werden."
+  },
+  "lockRemoveTitle": {
+    "message": "Sperre ausschalten?"
+  },
+  "lockRemoveMessage": {
+    "message": "Copyhold entschlüsselt alle Clips und speichert sie unverschlüsselt in diesem Browserprofil."
+  },
+  "decrypting": {
+    "message": "Ihre Clips werden entschlüsselt…"
+  },
+  "lockOff": {
+    "message": "Die Sperre ist aus."
+  },
+  "preview": {
+    "message": "Vorschau"
+  },
+  "openLink": {
+    "message": "Link öffnen"
+  },
+  "unpin": {
+    "message": "Loslösen"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "select": {
+    "message": "Auswählen"
+  },
+  "actionsFor": {
+    "message": "Aktionen für $1"
+  },
+  "copiedClips_one": {
+    "message": "$1 Clip kopiert."
+  },
+  "copiedClips_other": {
+    "message": "$1 Clips kopiert."
+  },
+  "copiedLines_one": {
+    "message": "$1 Clip kopiert, einer pro Zeile."
+  },
+  "copiedLines_other": {
+    "message": "$1 Clips kopiert, einer pro Zeile."
+  },
+  "imagesOneAtATime": {
+    "message": "Bilder lassen sich nur einzeln kopieren."
+  },
+  "pinnedClips_one": {
+    "message": "$1 Clip angeheftet."
+  },
+  "pinnedClips_other": {
+    "message": "$1 Clips angeheftet."
+  },
+  "unpinnedClips_one": {
+    "message": "$1 Clip losgelöst."
+  },
+  "unpinnedClips_other": {
+    "message": "$1 Clips losgelöst."
+  },
+  "deleteClipsTitle_one": {
+    "message": "$1 Clip löschen?"
+  },
+  "deleteClipsTitle_other": {
+    "message": "$1 Clips löschen?"
+  },
+  "deleteSelectedMessage": {
+    "message": "Die ausgewählten Clips werden endgültig entfernt."
+  },
+  "deletionUndone": {
+    "message": "Löschen rückgängig gemacht."
+  },
+  "expiredNotRestored": {
+    "message": "Abgelaufene Clips konnten nicht wiederhergestellt werden."
+  },
+  "clipsDeleted_one": {
+    "message": "Clip in den Papierkorb verschoben"
+  },
+  "clipsDeleted_other": {
+    "message": "$1 Clips in den Papierkorb verschoben"
+  },
+  "untitledClip": {
+    "message": "Clip ohne Titel"
+  },
+  "copiedToClipboard": {
+    "message": "In die Zwischenablage kopiert"
+  },
+  "copiedAnnouncement": {
+    "message": "In die Zwischenablage kopiert."
+  },
+  "imageLabel": {
+    "message": "Bild, $1 × $2"
+  },
+  "characters_one": {
+    "message": "$1 Zeichen"
+  },
+  "characters_other": {
+    "message": "$1 Zeichen"
+  },
+  "imageShort": {
+    "message": "Bild"
+  },
+  "metaCopied": {
+    "message": "Kopiert $1"
+  },
+  "metaSaved": {
+    "message": "Gespeichert $1"
+  },
+  "metaExpires": {
+    "message": "Läuft $1 ab"
+  },
+  "maskedAutomatically": {
+    "message": "Automatisch maskiert: sieht aus wie $1"
+  },
+  "moreActions": {
+    "message": "Weitere Aktionen"
+  },
+  "tryDifferentSearchOrAll": {
+    "message": "Versuchen Sie eine andere Suche oder zeigen Sie alle Clips an."
+  },
+  "tryDifferentSearch": {
+    "message": "Versuchen Sie eine andere Suche."
+  },
+  "searchLimitations": {
+    "message": "Maskierte, verborgene und Bild-Clips werden nach Titel, Beschreibung, Kategorie und Tags durchsucht. Geben Sie #tag, cat:, type:link, is:pinned, before: oder after: ein, um die Suche einzugrenzen."
+  },
+  "noMatchingClips": {
+    "message": "Keine passenden Clips"
+  },
+  "noPinnedClips": {
+    "message": "Keine angehefteten Clips"
+  },
+  "noPinnedHint": {
+    "message": "Wählen Sie „Anheften“ im Menü „Weitere Aktionen“ eines Clips, um ihn hier zu behalten."
+  },
+  "emptyAutoHint": {
+    "message": "Text, den Sie kopieren, wird hier automatisch gespeichert."
+  },
+  "emptyManualHint": {
+    "message": "Kopieren Sie Text und wählen Sie dann „Zwischenablage speichern“. Automatisches Speichern können Sie in den Einstellungen einschalten."
+  },
+  "emptyOpenShortcut": {
+    "message": "Öffnen Sie Copyhold jederzeit mit $1."
+  },
+  "emptySaveShortcut": {
+    "message": "Speichern Sie die Zwischenablage ohne Copyhold zu öffnen mit $1."
+  },
+  "emptyPrivacy": {
+    "message": "Clips bleiben in diesem Browserprofil und werden nirgendwohin gesendet."
+  },
+  "welcome": {
+    "message": "Willkommen bei Copyhold"
+  },
+  "selectedCount": {
+    "message": "$1 ausgewählt"
+  },
+  "searchHintSelect": {
+    "message": "Wählen Sie mit Pfeil nach oben und unten einen Clip. Eingabe wählt ihn aus oder ab."
+  },
+  "searchHintCopy": {
+    "message": "Wählen Sie mit Pfeil nach oben und unten einen Clip. Eingabe kopiert ihn. Umschalt+Eingabe öffnet weitere Aktionen."
+  },
+  "showMore": {
+    "message": "$1 weitere von $2 anzeigen"
+  },
+  "clipCount_one": {
+    "message": "$1 Clip"
+  },
+  "clipCount_other": {
+    "message": "$1 Clips"
+  },
+  "clipCountFiltered": {
+    "message": "$1 von $2 Clips"
+  },
+  "clipsFound": {
+    "message": "$1 gefunden."
+  },
+  "clipsShown": {
+    "message": "$1 angezeigt."
+  },
+  "showClipPreviews": {
+    "message": "Clip-Vorschauen anzeigen"
+  },
+  "clipPreviewsHidden": {
+    "message": "Clip-Vorschauen ausgeblendet."
+  },
+  "clipPreviewsShown": {
+    "message": "Clip-Vorschauen angezeigt."
+  },
+  "trimTitle_one": {
+    "message": "$1 älteren Clip löschen?"
+  },
+  "trimTitle_other": {
+    "message": "$1 ältere Clips löschen?"
+  },
+  "trimMessage": {
+    "message": "Wenn nur die letzten $1 Clips behalten werden, werden jetzt die am längsten nicht verwendeten, nicht angehefteten Clips gelöscht. Angeheftete bleiben erhalten. Das lässt sich nicht rückgängig machen."
+  },
+  "deleteClips": {
+    "message": "Clips löschen"
+  },
+  "trimmed_one": {
+    "message": "$1 älterer Clip gelöscht."
+  },
+  "trimmed_other": {
+    "message": "$1 ältere Clips gelöscht."
+  },
+  "historySaved": {
+    "message": "Verlaufsgröße gespeichert."
+  },
+  "category": {
+    "message": "Kategorie"
+  },
+  "subcategory": {
+    "message": "Unterkategorie"
+  },
+  "tags": {
+    "message": "Tags"
+  },
+  "addTag": {
+    "message": "Tag hinzufügen"
+  },
+  "tagHint": {
+    "message": "Drücken Sie die Eingabetaste oder ein Komma, um ein Tag hinzuzufügen."
+  },
+  "filter": {
+    "message": "Filtern"
+  },
+  "activeFilters": {
+    "message": "Aktive Filter"
+  },
+  "filterClips": {
+    "message": "Clips filtern"
+  },
+  "autoSaveHint": {
+    "message": "Änderungen werden automatisch gespeichert. $1 zum Schließen."
+  },
+  "unsavedChanges": {
+    "message": "Wird bearbeitet…"
+  },
+  "savedState": {
+    "message": "Gespeichert"
+  },
+  "removeTag": {
+    "message": "Tag $1 entfernen"
+  },
+  "filterByTag": {
+    "message": "Clips mit dem Tag $1 anzeigen"
+  },
+  "filterEmptyHint": {
+    "message": "Keine Clips passen zu den gewählten Filtern."
+  },
+  "allCategories": {
+    "message": "Alle Kategorien"
+  },
+  "noCategoriesYet": {
+    "message": "Noch keine Kategorien. Geben Sie einem Clip im Editor eine Kategorie."
+  },
+  "tagsAllMatch": {
+    "message": "Tags (Clips müssen alle haben)"
+  },
+  "noTagsYet": {
+    "message": "Noch keine Tags. Fügen Sie einem Clip im Editor Tags hinzu."
+  },
+  "clearFilters": {
+    "message": "Filter löschen"
+  },
+  "removeFilter": {
+    "message": "Filter $1 entfernen"
+  },
+  "categoriesAndTags": {
+    "message": "Kategorien und Tags"
+  },
+  "manageHint": {
+    "message": "In allen Clips umbenennen, zusammenführen oder löschen."
+  },
+  "manageCategoriesAndTags": {
+    "message": "Kategorien und Tags verwalten"
+  },
+  "manageDialogHint": {
+    "message": "Umbenennen in einen vorhandenen Namen führt beide zusammen. Löschen entfernt den Namen aus seinen Clips; die Clips bleiben."
+  },
+  "categories": {
+    "message": "Kategorien"
+  },
+  "renamedInClips_one": {
+    "message": "In $1 Clip umbenannt."
+  },
+  "renamedInClips_other": {
+    "message": "In $1 Clips umbenannt."
+  },
+  "removedFromClips_one": {
+    "message": "Aus $1 Clip entfernt."
+  },
+  "removedFromClips_other": {
+    "message": "Aus $1 Clips entfernt."
+  },
+  "renameItem": {
+    "message": "$1 umbenennen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "rename": {
+    "message": "Umbenennen"
+  },
+  "deleteCategoryTitle": {
+    "message": "Kategorie $1 löschen?"
+  },
+  "deleteCategoryMessage_one": {
+    "message": "$1 Clip verliert diese Kategorie und seine Unterkategorie. Der Clip wird nicht gelöscht."
+  },
+  "deleteCategoryMessage_other": {
+    "message": "$1 Clips verlieren diese Kategorie und ihre Unterkategorien. Die Clips werden nicht gelöscht."
+  },
+  "deleteSubcategoryTitle": {
+    "message": "Unterkategorie $1 löschen?"
+  },
+  "deleteSubcategoryMessage_one": {
+    "message": "$1 Clip behält seine Kategorie, verliert aber diese Unterkategorie."
+  },
+  "deleteSubcategoryMessage_other": {
+    "message": "$1 Clips behalten ihre Kategorie, verlieren aber diese Unterkategorie."
+  },
+  "deleteTagTitle": {
+    "message": "Tag $1 löschen?"
+  },
+  "deleteTagMessage_one": {
+    "message": "Das Tag wird aus $1 Clip entfernt. Der Clip wird nicht gelöscht."
+  },
+  "deleteTagMessage_other": {
+    "message": "Das Tag wird aus $1 Clips entfernt. Die Clips werden nicht gelöscht."
+  },
+  "expandPinned": {
+    "message": "Angeheftete Clips anzeigen"
+  },
+  "collapsePinned": {
+    "message": "Angeheftete Clips ausblenden"
+  },
+  "sortClips": {
+    "message": "Clips sortieren"
+  },
+  "sortRecent": {
+    "message": "Neueste"
+  },
+  "sortUsed": {
+    "message": "Meistverwendet"
+  },
+  "sortOldest": {
+    "message": "Älteste"
+  },
+  "sortName": {
+    "message": "A–Z"
+  },
+  "organize": {
+    "message": "Ordnen"
+  },
+  "organizeClips": {
+    "message": "Clips ordnen"
+  },
+  "organizeCount_one": {
+    "message": "$1 Clip ordnen"
+  },
+  "organizeCount_other": {
+    "message": "$1 Clips ordnen"
+  },
+  "organizeHint": {
+    "message": "Leere Felder lassen jeden Clip unverändert."
+  },
+  "removeCategory": {
+    "message": "Kategorie entfernen"
+  },
+  "addTags": {
+    "message": "Tags hinzufügen"
+  },
+  "removeTags": {
+    "message": "Tags entfernen"
+  },
+  "tagsPlaceholder": {
+    "message": "arbeit, dringend"
+  },
+  "apply": {
+    "message": "Anwenden"
+  },
+  "organizeNothing": {
+    "message": "Wählen Sie eine Kategorie oder Tags zum Ändern."
+  },
+  "organized_one": {
+    "message": "$1 Clip geordnet."
+  },
+  "organized_other": {
+    "message": "$1 Clips geordnet."
+  },
+  "templateLabel": {
+    "message": "Vorlage"
+  },
+  "templateHint": {
+    "message": "Füllt beim Kopieren {date}, {isodate}, {time}, {datetime}, {weekday} und {clipboard} aus."
+  },
+  "autoTagRules": {
+    "message": "Regeln zum automatischen Taggen"
+  },
+  "rulesHint": {
+    "message": "Wenn Copyhold neuen Text speichert, setzen passende Regeln ihre Kategorie, falls er keine hat, und fügen ihre Tags hinzu."
+  },
+  "newRule": {
+    "message": "Neue Regel"
+  },
+  "editRule": {
+    "message": "Regel bearbeiten"
+  },
+  "ruleWhen": {
+    "message": "Wenn der Text"
+  },
+  "ruleContains": {
+    "message": "enthält"
+  },
+  "ruleDomain": {
+    "message": "auf die Website verlinkt"
+  },
+  "rulePattern": {
+    "message": "dem Muster entspricht"
+  },
+  "ruleValue": {
+    "message": "Wörter, Website oder Muster"
+  },
+  "setCategory": {
+    "message": "Kategorie festlegen"
+  },
+  "cancelEdit": {
+    "message": "Bearbeitung abbrechen"
+  },
+  "addRule": {
+    "message": "Regel hinzufügen"
+  },
+  "saveRule": {
+    "message": "Regel speichern"
+  },
+  "applyRulesToExisting": {
+    "message": "Auf vorhandene Clips anwenden"
+  },
+  "noRulesYet": {
+    "message": "Noch keine Regeln. Fügen Sie unten eine hinzu."
+  },
+  "deleteRuleTitle": {
+    "message": "Diese Regel löschen?"
+  },
+  "ruleSaved": {
+    "message": "Regel gespeichert. Sie gilt für Clips, die ab jetzt gespeichert werden."
+  },
+  "rulesApplied_one": {
+    "message": "Die Regeln haben $1 Clip aktualisiert."
+  },
+  "rulesApplied_other": {
+    "message": "Die Regeln haben $1 Clips aktualisiert."
+  },
+  "ruleSummary_contains": {
+    "message": "Text enthält „$1“"
+  },
+  "ruleSummary_domain": {
+    "message": "Verlinkt auf $1"
+  },
+  "ruleSummary_pattern": {
+    "message": "Entspricht /$1/"
+  },
+  "ruleNeedsValue": {
+    "message": "Geben Sie die Wörter, die Website oder das Muster ein, nach dem gesucht werden soll."
+  },
+  "ruleBadPattern": {
+    "message": "Dieses Muster ist kein gültiger regulärer Ausdruck."
+  },
+  "ruleNeedsAction": {
+    "message": "Wählen Sie eine Kategorie oder mindestens ein Tag."
+  },
+  "storage": {
+    "message": "Speicher"
+  },
+  "imageCount_one": {
+    "message": "$1 Bild"
+  },
+  "imageCount_other": {
+    "message": "$1 Bilder"
+  },
+  "storageUsage": {
+    "message": "$1 von $2 verfügbar belegt"
+  },
+  "deleteImageClips": {
+    "message": "Bild-Clips löschen"
+  },
+  "deleteImageCount_one": {
+    "message": "$1 Bild-Clip löschen"
+  },
+  "deleteImageCount_other": {
+    "message": "Alle $1 Bild-Clips löschen"
+  },
+  "deleteImagesTitle_one": {
+    "message": "$1 Bild-Clip löschen?"
+  },
+  "deleteImagesTitle_other": {
+    "message": "$1 Bild-Clips löschen?"
+  },
+  "deleteImagesMessage": {
+    "message": "Dadurch werden etwa $1 frei. Sie können es gleich danach rückgängig machen."
+  },
+  "storageAlmostFull": {
+    "message": "Der Speicher von Copyhold ist fast voll. Löschen Sie Bild-Clips oder verringern Sie die Verlaufsgröße in den Einstellungen."
+  },
+  "chooseColor": {
+    "message": "Farbe für $1"
+  },
+  "noColor": {
+    "message": "Keine Farbe"
+  },
+  "color_purple": {
+    "message": "Lila"
+  },
+  "color_blue": {
+    "message": "Blau"
+  },
+  "color_teal": {
+    "message": "Petrol"
+  },
+  "color_green": {
+    "message": "Grün"
+  },
+  "color_amber": {
+    "message": "Bernstein"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_red": {
+    "message": "Rot"
+  },
+  "color_pink": {
+    "message": "Rosa"
+  },
+  "color_gray": {
+    "message": "Grau"
+  },
+  "copyAs": {
+    "message": "Kopieren als…"
+  },
+  "openSource": {
+    "message": "Quellseite öffnen"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "copiedAs": {
+    "message": "Als $1 kopiert."
+  },
+  "fromSite": {
+    "message": "von $1"
+  },
+  "transform_trim": {
+    "message": "Ohne überflüssige Leerzeichen"
+  },
+  "transform_singleLine": {
+    "message": "Eine Zeile"
+  },
+  "transform_upper": {
+    "message": "GROSSBUCHSTABEN"
+  },
+  "transform_lower": {
+    "message": "kleinbuchstaben"
+  },
+  "transform_title": {
+    "message": "Jedes Wort Groß"
+  },
+  "transform_jsonPretty": {
+    "message": "Formatiertes JSON"
+  },
+  "transform_jsonMinify": {
+    "message": "Kompaktes JSON"
+  },
+  "transform_urlEncode": {
+    "message": "URL-codiert"
+  },
+  "transform_urlDecode": {
+    "message": "URL-decodiert"
+  },
+  "commands": {
+    "message": "Befehle"
+  },
+  "paletteHint": {
+    "message": "Befehl, Kategorie oder Tag eingeben"
+  },
+  "paletteActions": {
+    "message": "Aktion"
+  },
+  "paletteView": {
+    "message": "Ansicht"
+  },
+  "paletteFilter": {
+    "message": "Filter"
+  },
+  "noCommands": {
+    "message": "Keine passenden Befehle"
+  },
+  "selectClipsCommand": {
+    "message": "Clips auswählen"
+  },
+  "turnOnAutoSave": {
+    "message": "Automatisches Speichern einschalten"
+  },
+  "turnOffAutoSave": {
+    "message": "Automatisches Speichern ausschalten"
+  },
+  "showPinnedOnly": {
+    "message": "Nur angeheftete Clips anzeigen"
+  },
+  "densityCommand": {
+    "message": "Dichte: $1"
+  },
+  "themeCommand": {
+    "message": "Design: $1"
+  },
+  "sortCommand": {
+    "message": "Sortieren nach $1"
+  },
+  "filterCategoryCommand": {
+    "message": "Nach Kategorie $1 filtern"
+  },
+  "filterTagCommand": {
+    "message": "Nach Tag #$1 filtern"
+  },
+  "categoryDescription": {
+    "message": "Kategorie: $1"
+  },
+  "tagsDescription": {
+    "message": "Tags: $1"
+  },
+  "more": {
+    "message": "Mehr"
+  },
+  "all": {
+    "message": "Alle"
+  },
+  "import": {
+    "message": "Importieren"
+  },
+  "expiresAt": {
+    "message": "Läuft $1 ab ($2)"
+  },
+  "detailNone": {
+    "message": "Keine"
+  },
+  "detailExpires": {
+    "message": "Läuft ab"
+  },
+  "detailDefaultExpiry": {
+    "message": "aus Ihrer Standard-Aufbewahrung"
+  },
+  "detailSaved": {
+    "message": "Gespeichert"
+  },
+  "detailLastCopied": {
+    "message": "Zuletzt kopiert"
+  },
+  "detailNeverCopied": {
+    "message": "Nie aus Copyhold kopiert"
+  },
+  "timesCopied_one": {
+    "message": "$1-mal"
+  },
+  "timesCopied_other": {
+    "message": "$1-mal"
+  },
+  "detailLength": {
+    "message": "Länge"
+  },
+  "detailSize": {
+    "message": "Größe"
+  },
+  "detailTemplate": {
+    "message": "Füllt beim Kopieren Platzhalter aus"
+  },
+  "detailSource": {
+    "message": "Gespeichert von"
+  },
+  "detailVisibility": {
+    "message": "Angezeigt als"
+  },
+  "rulePatternTooLong": {
+    "message": "Verwenden Sie ein Muster mit höchstens 200 Zeichen."
+  },
+  "exportProtect": {
+    "message": "Sicherung mit einer Passphrase schützen"
+  },
+  "exportPassphraseHint": {
+    "message": "Sie brauchen sie zum Importieren der Sicherung. Sie lässt sich nicht wiederherstellen."
+  },
+  "exportUnprotected": {
+    "message": "Ungeschützt exportieren"
+  },
+  "encryptingBackup": {
+    "message": "Sicherung wird verschlüsselt…"
+  },
+  "exportStartedProtected": {
+    "message": "Export gestartet. Die Sicherung ist mit Ihrer Passphrase geschützt."
+  },
+  "importPassphraseTitle": {
+    "message": "Passphrase der Sicherung eingeben"
+  },
+  "importPassphraseHint": {
+    "message": "Diese Sicherung ist mit einer Passphrase geschützt."
+  },
+  "errorBackupPassphrase": {
+    "message": "Diese Passphrase öffnet diese Sicherung nicht."
+  },
+  "type": {
+    "message": "Typ"
+  },
+  "type_text": {
+    "message": "Text"
+  },
+  "type_link": {
+    "message": "Links"
+  },
+  "type_email": {
+    "message": "E-Mails"
+  },
+  "type_code": {
+    "message": "Code"
+  },
+  "type_color": {
+    "message": "Farben"
+  },
+  "type_image": {
+    "message": "Bilder"
+  },
+  "pasteIntoPageSetting": {
+    "message": "Beim Auswählen eines Clips in die Seite einfügen"
+  },
+  "pasteIntoPageHint": {
+    "message": "Fügt den Clip in das Textfeld ein, in dem Sie getippt haben, und kopiert ihn auch. Auf Seiten, die Copyhold nicht erreicht, wird nur kopiert."
+  },
+  "pastedIntoPage": {
+    "message": "In die Seite eingefügt."
+  },
+  "copiedPlain": {
+    "message": "Ohne Formatierung kopiert."
+  },
+  "trash": {
+    "message": "Papierkorb"
+  },
+  "trashHint": {
+    "message": "Gelöschte Clips bleiben 30 Tage hier und werden dann endgültig entfernt."
+  },
+  "emptyTrash": {
+    "message": "Papierkorb leeren"
+  },
+  "trashEmpty": {
+    "message": "Der Papierkorb ist leer."
+  },
+  "deletedAgo": {
+    "message": "Gelöscht $1"
+  },
+  "restore": {
+    "message": "Wiederherstellen"
+  },
+  "restored": {
+    "message": "Wiederhergestellt."
+  },
+  "deleteForever": {
+    "message": "Endgültig löschen"
+  },
+  "emptyTrashTitle_one": {
+    "message": "$1 Clip endgültig löschen?"
+  },
+  "emptyTrashTitle_other": {
+    "message": "$1 Clips endgültig löschen?"
+  },
+  "emptyTrashMessage": {
+    "message": "Clips im Papierkorb werden endgültig entfernt. Das lässt sich nicht rückgängig machen."
+  },
+  "combine": {
+    "message": "Zusammenfügen"
+  },
+  "combineClips": {
+    "message": "Clips zusammenfügen"
+  },
+  "combineSeparator": {
+    "message": "Zwischen Clips einfügen"
+  },
+  "separatorLine": {
+    "message": "Zeilenumbruch"
+  },
+  "separatorBlank": {
+    "message": "Leerzeile"
+  },
+  "separatorComma": {
+    "message": "Komma"
+  },
+  "separatorSpace": {
+    "message": "Leerzeichen"
+  },
+  "combineRemove": {
+    "message": "Ursprüngliche Clips in den Papierkorb verschieben"
+  },
+  "combineSkipsImages_one": {
+    "message": "$1 Bild-Clip wird ausgelassen; nur Text lässt sich zusammenfügen."
+  },
+  "combineSkipsImages_other": {
+    "message": "$1 Bild-Clips werden ausgelassen; nur Text lässt sich zusammenfügen."
+  },
+  "combinedTitle": {
+    "message": "Aus $1 Clips zusammengefügt"
+  },
+  "combined_one": {
+    "message": "$1 Clip zusammengefügt."
+  },
+  "combined_other": {
+    "message": "$1 Clips zusammengefügt."
+  },
+  "copyPlainMenu": {
+    "message": "Ohne Formatierung kopieren"
+  },
+  "detailFormatting": {
+    "message": "Formatierung"
+  },
+  "detailFormattingKept": {
+    "message": "Erhalten; wird mit Formatierung kopiert"
+  },
+  "abbreviation": {
+    "message": "Kürzel"
+  },
+  "openInSidePanel": {
+    "message": "In der Seitenleiste öffnen"
+  },
+  "abbreviationHint": {
+    "message": "Tippen Sie es in ein beliebiges Textfeld, um diesen Clip dort einzufügen. Schalten Sie das Erweitern von Textbausteinen in den Einstellungen ein."
+  },
+  "abbreviationTaken": {
+    "message": "Ein anderer Clip hat dieses Kürzel bereits; nur einer davon wird erweitert."
+  },
+  "abbreviationLabel": {
+    "message": "Kürzel $1"
+  },
+  "expandAbbreviationsSetting": {
+    "message": "Kürzel von Textbausteinen beim Tippen erweitern"
+  },
+  "expandAbbreviationsHint": {
+    "message": "Wenn Sie das Kürzel eines Clips, etwa ;adr, auf einer Webseite tippen, wird dort der Clip eingefügt. Der Browser fragt, ob Copyhold Seiten lesen und ändern darf; es achtet beim Tippen nur auf Ihre Kürzel."
+  },
+  "expandNeedsAccess": {
+    "message": "Das Erweitern von Textbausteinen braucht Zugriff auf die Seiten, auf denen Sie tippen."
+  },
+  "expandOn": {
+    "message": "Das Erweitern von Textbausteinen ist an."
+  },
+  "expandOff": {
+    "message": "Das Erweitern von Textbausteinen ist aus."
+  },
+  "keyboardShortcuts": {
+    "message": "Tastenkombinationen"
+  },
+  "gotIt": {
+    "message": "Verstanden"
+  },
+  "shortcutsList": {
+    "message": "Überall"
+  },
+  "shortcutOpen": {
+    "message": "Copyhold öffnen"
+  },
+  "shortcutSave": {
+    "message": "Zwischenablage speichern, ohne Copyhold zu öffnen"
+  },
+  "shortcutChoose": {
+    "message": "Clip wählen"
+  },
+  "shortcutEnter": {
+    "message": "Gewählten Clip in die Seite einfügen oder kopieren"
+  },
+  "shortcutMenu": {
+    "message": "Aktionen für den gewählten Clip"
+  },
+  "shortcutSlots": {
+    "message": "Nummerierten Clip kopieren; angeheftete zuerst"
+  },
+  "shortcutPalette": {
+    "message": "Beliebigen Befehl, Kategorie oder Tag finden"
+  },
+  "shortcutSelect": {
+    "message": "Mehrere Clips auswählen"
+  },
+  "shortcutEscape": {
+    "message": "Geöffnetes schließen, dann das Fenster"
+  },
+  "shortcutHelp": {
+    "message": "Diese Tastenkombinationen anzeigen"
+  },
+  "shortcutsMenu": {
+    "message": "Im Aktionsmenü eines Clips"
+  },
+  "shortcutMenuCopy": {
+    "message": "Vorschau, Kopieren als, ohne Formatierung kopieren, Link öffnen, Quellseite öffnen"
+  },
+  "shortcutMenuEdit": {
+    "message": "Maskieren, anheften, bearbeiten, auswählen, löschen"
+  },
+  "shortcutsEditor": {
+    "message": "Im Editor"
+  },
+  "shortcutEditorDone": {
+    "message": "Schließen; Änderungen sind bereits gespeichert"
+  },
+  "shortcutsSearch": {
+    "message": "In der Suche"
+  },
+  "shortcutSearchLabels": {
+    "message": "Clips mit einem Tag, einer Kategorie oder Unterkategorie"
+  },
+  "shortcutSearchType": {
+    "message": "Nur Links, Bilder, Code, Text, E-Mails oder Farben"
+  },
+  "shortcutSearchIs": {
+    "message": "Angeheftete, Vorlagen, ablaufende, maskierte, verborgene, formatierte Clips oder Textbausteine"
+  },
+  "shortcutSearchDates": {
+    "message": "Vor oder nach einem Datum gespeicherte Clips"
+  },
+  "tipNew": {
+    "message": "Neu: Drücken Sie $1 auf einer beliebigen Webseite, um Ihre Clips zu durchsuchen und einen einzufügen, klicken Sie mit der rechten Maustaste in ein Textfeld für „Aus Copyhold einfügen“, und sammeln Sie Kopien zum Einfügen in Reihenfolge über das Menü ⋯. Drücken Sie ? für alle Tastenkombinationen."
+  },
+  "autoSaveActiveLastSaved": {
+    "message": "Kopierter Text wird automatisch gespeichert. Zuletzt gespeichert $1."
+  },
+  "commandPasteMenu": {
+    "message": "Einfügemenü auf der Seite öffnen"
+  },
+  "commandPasteNext": {
+    "message": "Nächsten Clip der Einfügeliste einfügen"
+  },
+  "menuPasteFromCopyhold": {
+    "message": "Aus Copyhold einfügen"
+  },
+  "menuPasteNext": {
+    "message": "Nächsten aus der Liste einfügen ($1 wartend)"
+  },
+  "menuUnlockToPaste": {
+    "message": "Copyhold öffnen und entsperren, um Clips zu sehen"
+  },
+  "menuNoClips": {
+    "message": "Noch keine Clips"
+  },
+  "menuSearchClips": {
+    "message": "Alle Clips durchsuchen…"
+  },
+  "pasteMenuSearch": {
+    "message": "Clips durchsuchen"
+  },
+  "pasteMenuEmpty": {
+    "message": "Keine passenden Clips."
+  },
+  "pasteMenuLocked": {
+    "message": "Copyhold ist gesperrt. Öffnen und entsperren Sie es, um Ihre Clips zu sehen."
+  },
+  "pasteMenuCopyOnly": {
+    "message": "Kein Textfeld ausgewählt, daher wird ein gewählter Clip kopiert."
+  },
+  "pinnedShort": {
+    "message": "Angeheftet"
+  },
+  "errorLockedPaste": {
+    "message": "Copyhold ist gesperrt. Öffnen und entsperren Sie es, um einzufügen."
+  },
+  "errorNoTextField": {
+    "message": "Klicken Sie zuerst in ein Textfeld und versuchen Sie es dann erneut."
+  },
+  "errorPasteMenuPage": {
+    "message": "Copyhold kann sein Einfügemenü auf dieser Seite nicht öffnen."
+  },
+  "queueEmpty": {
+    "message": "Die Einfügeliste ist leer."
+  },
+  "queueFinished": {
+    "message": "Der letzte Clip der Liste wurde eingefügt."
+  },
+  "badgeQueueTitle": {
+    "message": "Copyhold: $1 in der Einfügeliste"
+  },
+  "mergeSimilarSetting": {
+    "message": "Kopien, die sich nur in Leerzeichen oder Groß-/Kleinschreibung unterscheiden, als einen Clip behandeln"
+  },
+  "mergeSimilarHint": {
+    "message": "Die neueste Kopie ersetzt die ältere und behält deren Kategorie und Tags. Angeheftete Clips, Textbausteine und Vorlagen werden nie geändert."
+  },
+  "syncHeading": {
+    "message": "Synchronisierung"
+  },
+  "syncSetting": {
+    "message": "Angeheftete Clips und Textbausteine zwischen Computern synchronisieren"
+  },
+  "syncHint": {
+    "message": "Nutzt die Synchronisierung Ihres Browsers; schalten Sie sie daher in Copyhold auf jedem Computer ein. Maskierte, ablaufende und Bild-Clips bleiben auf diesem Computer, und die Synchronisierung pausiert, solange die Sperre mit Passphrase an ist."
+  },
+  "syncOn": {
+    "message": "Die Synchronisierung ist an. Schalten Sie sie auch in Copyhold auf Ihren anderen Computern ein."
+  },
+  "syncOff": {
+    "message": "Die Synchronisierung ist aus. Bereits geteilte Clips bleiben auf Ihren anderen Computern."
+  },
+  "syncPausedLocked": {
+    "message": "Pausiert, solange die Sperre mit Passphrase an ist."
+  },
+  "syncStarting": {
+    "message": "Wird synchronisiert…"
+  },
+  "syncError": {
+    "message": "Die letzte Synchronisierung wurde nicht abgeschlossen. Copyhold versucht es in einer Minute erneut."
+  },
+  "syncCount_one": {
+    "message": "$1 Clip geteilt."
+  },
+  "syncCount_other": {
+    "message": "$1 Clips geteilt."
+  },
+  "syncSkipped_one": {
+    "message": "$1 passte nicht in den Synchronisierungsspeicher des Browsers."
+  },
+  "syncSkipped_other": {
+    "message": "$1 passten nicht in den Synchronisierungsspeicher des Browsers."
+  },
+  "syncLast": {
+    "message": "Zuletzt synchronisiert $1."
+  },
+  "removeDuplicates_one": {
+    "message": "$1 Duplikat entfernen"
+  },
+  "removeDuplicates_other": {
+    "message": "$1 Duplikate entfernen"
+  },
+  "duplicatesRemoved_one": {
+    "message": "$1 Duplikat in den Papierkorb verschoben."
+  },
+  "duplicatesRemoved_other": {
+    "message": "$1 Duplikate in den Papierkorb verschoben."
+  },
+  "deleteLargeImages_one": {
+    "message": "$1 Bild über 1 MB löschen"
+  },
+  "deleteLargeImages_other": {
+    "message": "$1 Bilder über 1 MB löschen"
+  },
+  "oldClipsLabel": {
+    "message": "Clips, nicht verwendet seit"
+  },
+  "age3Months": {
+    "message": "3 Monaten"
+  },
+  "age6Months": {
+    "message": "6 Monaten"
+  },
+  "age1Year": {
+    "message": "1 Jahr"
+  },
+  "trashOldClips_one": {
+    "message": "$1 in den Papierkorb"
+  },
+  "trashOldClips_other": {
+    "message": "$1 in den Papierkorb"
+  },
+  "noOldClips": {
+    "message": "Nichts zu verschieben"
+  },
+  "oldClipsTrashed_one": {
+    "message": "$1 alter Clip in den Papierkorb verschoben."
+  },
+  "oldClipsTrashed_other": {
+    "message": "$1 alte Clips in den Papierkorb verschoben."
+  },
+  "cleanupHint": {
+    "message": "Duplikate und alte Clips kommen in den Papierkorb; angeheftete Clips, Textbausteine und Vorlagen bleiben. Das Löschen von Bildern gibt sofort Platz frei."
+  },
+  "queueStopCollecting": {
+    "message": "Sammeln beenden"
+  },
+  "queueClear": {
+    "message": "Liste leeren"
+  },
+  "queueAdd": {
+    "message": "Einreihen"
+  },
+  "queueAddMenu": {
+    "message": "Zur Einfügeliste hinzufügen"
+  },
+  "queueCollectMenu": {
+    "message": "Kopien zum Einfügen in Reihenfolge sammeln"
+  },
+  "queueCount_one": {
+    "message": "Einfügeliste: $1 Clip."
+  },
+  "queueCount_other": {
+    "message": "Einfügeliste: $1 Clips."
+  },
+  "queueEmptyCollecting": {
+    "message": "Einfügeliste: leer."
+  },
+  "queueNext": {
+    "message": "Als Nächstes: $1. $2 fügt ihn ein."
+  },
+  "queueCollecting": {
+    "message": "Neue Kopien kommen in die Liste."
+  },
+  "queuedClips_one": {
+    "message": "$1 Clip zur Einfügeliste hinzugefügt. $2 fügt den nächsten ein."
+  },
+  "queuedClips_other": {
+    "message": "$1 Clips zur Einfügeliste hinzugefügt. $2 fügt den nächsten ein."
+  },
+  "queueCollectOn": {
+    "message": "Kopien kommen jetzt in die Einfügeliste. $1 fügt sie der Reihe nach ein."
+  },
+  "queueCollectOff": {
+    "message": "Kopien werden nicht mehr gesammelt."
+  },
+  "queueCleared": {
+    "message": "Einfügeliste geleert."
+  },
+  "pasteNextUnset": {
+    "message": "Die Tastenkombination „Nächsten einfügen“"
+  },
+  "shortcutPasteMenu": {
+    "message": "Einfügemenü auf einer Webseite öffnen"
+  },
+  "shortcutPasteNext": {
+    "message": "Nächsten Clip der Einfügeliste einfügen"
+  },
+  "shortcutMenuQueue": {
+    "message": "Clip zur Einfügeliste hinzufügen"
+  }
+}

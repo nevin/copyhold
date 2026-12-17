@@ -37,7 +37,7 @@ npm run package
 
 The build creates `dist/chromium` for Chrome and Edge and `dist/firefox` for Firefox. Packaging also writes:
 
-- `dist/copyhold-<version>-chromium.zip` and `dist/copyhold-<version>-firefox.zip` for store submission, with `manifest.json` at the root.
+- `dist/copyhold-<version>-chromium.zip`, `dist/copyhold-<version>-edge.zip` (the same package, named for Edge Add-ons), and `dist/copyhold-<version>-firefox.zip` for store submission, with `manifest.json` at the root.
 - `dist/copyhold-chromium.zip`, which unzips to a `copyhold` folder, for GitHub releases.
 
 The version comes from `src/manifest.json`. To build or package one target, append `-- chromium` or `-- firefox` to either command.
@@ -108,11 +108,27 @@ Select **Filter** next to **All clips** and **Pinned** to filter by a category o
 
 In the popup, choosing a clip (Enter, a click, or Alt+number) puts it into the text field you were typing in, and copies it too. Turn off **Paste into the page when you choose a clip** in **Settings and backups** to copy only. On pages extensions can't reach, such as browser settings, Copyhold copies.
 
+In any web page, press **Alt+Shift+V** (**Option+Shift+V** on macOS) while typing in a text field to open the **paste menu** right there: type to search your clips, use **Up** and **Down**, and press **Enter** to paste at the caret, or **Escape** to close it. With no text field selected, choosing a clip copies it. Right-click a text field for **Paste from Copyhold**, with your pinned clips, your five most recent, and **Search all clips…**.
+
+The **paste queue** pastes clips one after another, for filling in forms. Select clips and choose **Queue**, or choose **Add to paste queue** (**Q**) in a clip's menu, then press **Alt+Shift+N** in each field in turn to paste the next one. Choose **Collect copies to paste in order** in the **⋯** menu to add everything you copy to the queue while you gather it. The bar above the list shows what pastes next, and the toolbar badge shows how many are waiting. Change these shortcuts at `chrome://extensions/shortcuts`.
+
 **Open in side panel** in the **⋯** menu keeps Copyhold beside the page (the sidebar in Firefox). Drag any clip into a text field or app; images drag as files.
 
 Give a clip an **Abbreviation** in the editor, such as `;addr`, and turn on **Expand snippet abbreviations as you type** in **Settings and backups**. Chrome asks to let Copyhold read and change pages; then typing the abbreviation in a web page replaces it with the clip. Make abbreviations distinctive, for example starting with `;`.
 
 Pinned clips keep **Alt+1** to **Alt+9** in the order you pinned them, whatever the sort or search; remaining numbers go to the first clips shown.
+
+### Duplicates, clean-up, and sync
+
+Copying text that differs from a saved clip only in spacing or capitals updates that clip instead of adding another; it keeps its category and tags. Pinned clips, snippets, and templates are never changed this way. Turn this off in **Settings and backups**.
+
+**Storage** in **Settings and backups** shows how much space clips use, with one-click clean-ups: **Remove duplicates** and **Move old clips to the Trash** (not used for 3 months, 6 months, or a year) move clips to the Trash, and **Delete images over 1 MB** and **Delete image clips** free space at once. Pinned clips, snippets, and templates are never cleaned up.
+
+Turn on **Sync pinned clips and snippets between computers** in **Settings and backups** on each computer to share them through the browser's own sync. The newest edit wins, and unpinning or deleting a clip on one computer does the same on the others. Masked, expiring, and image clips stay put, and sync pauses while the passphrase lock is on. Browser sync holds about 100 KB, so very long clips may not fit; Settings says how many were shared.
+
+### Languages
+
+Copyhold follows the browser's language: English, Spanish, French, German, Portuguese (Brazil), and Hindi. Translations live in `src/_locales/<language>/messages.json`; anything missing falls back to English.
 
 ### Search and the Trash
 

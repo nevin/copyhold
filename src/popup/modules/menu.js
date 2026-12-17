@@ -5,6 +5,7 @@ import { copyEntry, deleteEntry, openClipPreview, openLink, openSource, toggleMa
 import { byId, icon, textLine } from "./dom.js";
 import { openEditor } from "./editor.js";
 import { clipItem, clipName, search } from "./list.js";
+import { queueClips } from "./queue-bar.js";
 import { startSelection } from "./selection.js";
 import { state } from "./state.js";
 
@@ -50,6 +51,7 @@ function menuActions(entry) {
   actions.push(
     { icon: visible ? "eyeOff" : "eye", label: visible ? t("mask") : t("show"), key: t("menuKeyMask"), action: () => toggleMask(entry) },
     { icon: "pin", label: entry.pinned ? t("unpin") : t("pin"), key: t("menuKeyPin"), action: () => togglePin(entry) },
+    ...(text ? [{ icon: "queue", label: t("queueAddMenu"), key: t("menuKeyQueue"), action: () => queueClips([entry]) }] : []),
     { icon: "edit", label: t("edit"), key: t("menuKeyEdit"), action: () => openEditor(entry) },
     { icon: "select", label: t("select"), key: t("menuKeySelect"), action: () => startSelection(entry.id) },
     { icon: "delete", label: t("delete"), key: t("menuKeyDelete"), action: () => deleteEntry(entry), danger: true },

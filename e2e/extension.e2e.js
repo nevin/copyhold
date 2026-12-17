@@ -9,6 +9,7 @@ import { after, before, test } from "node:test";
 import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer";
 import { insertIntoFocusedField } from "../src/lib/paste.js";
+import { openPasteMenu } from "../src/lib/paste-menu.js";
 
 const extensionPath = fileURLToPath(new URL("../dist/chromium", import.meta.url));
 let browser;
@@ -650,6 +651,145 @@ test("typing a snippet abbreviation in a page expands it", async () => {
   await page.bringToFront();
 });
 
+test("the paste menu over a page searches clips and pastes the chosen one", async () => {
+  const other = await browser.newPage();
+  await other.setContent('<input id="field" value="Ship to: ">');
+  // The menu asks Copyhold for clips; here a stand-in answers, as the background would.
+  await other.evaluate(() => {
+    globalThis.picked = [];
+    globalThis.chrome = { runtime: { sendMessage: async (message) => {
+      if (message.token !== "token") return { expired: true };
+      if (message.type === "copyhold-paste-search") {
+        const clips = [{ id: "a", label: "Office address", detail: "Pinned" }, { id: "b", label: "Home address", detail: "2d" }];
+        return { items: clips.filter((clip) => clip.label.toLowerCase().includes(message.query.toLowerCase())) };
+      }
+      globalThis.picked.push(message.id);
+      return { text: message.id === "b" ? "1 Home Lane" : "221B Baker Street" };
+    } } };
+  });
+  await other.focus("#field");
+  await other.evaluate(() => document.querySelector("#field").setSelectionRange(9, 9));
+  assert.equal(await other.evaluate(openPasteMenu, "token", { title: "Copyhold", search: "Search clips", empty: "None", locked: "Locked", copyOnly: "Copy", close: "Close" }, false), true);
+  // The menu's contents are in a closed shadow root, out of the page's reach.
+  assert.equal(await other.$eval("#copyhold-paste-menu", (host) => host.shadowRoot), null);
+  await other.keyboard.type("home");
+  await wait(150);
+  await other.keyboard.press("Enter");
+  await other.waitForFunction(() => document.querySelector("#field").value === "Ship to: 1 Home Lane");
+  assert.equal(await other.evaluate(() => document.activeElement.id), "field");
+  assert.deepEqual(await other.evaluate(() => globalThis.picked), ["b"]);
+  assert.equal(await other.$("#copyhold-paste-menu"), null);
+  // Escape closes it without pasting.
+  await other.evaluate(openPasteMenu, "token", { title: "Copyhold", search: "Search", empty: "None", locked: "Locked", copyOnly: "Copy", close: "Close" }, false);
+  await other.keyboard.press("Escape");
+  assert.equal(await other.$("#copyhold-paste-menu"), null);
+  assert.equal(await other.$eval("#field", (field) => field.value), "Ship to: 1 Home Lane");
+  await other.close();
+  await page.bringToFront();
+});
+
+test("Copyhold answers the paste menu only with a token for that tab", async () => {
+  await openPopup();
+  const answers = await page.evaluate(async () => {
+    const tabId = (await chrome.tabs.getCurrent()).id;
+    await chrome.storage.session.set({ copyholdPasteMenus: { good: { tabId, expires: Date.now() + 60_000 }, other: { tabId: tabId + 1000, expires: Date.now() + 60_000 } } });
+    const search = (token, query) => chrome.runtime.sendMessage({ type: "copyhold-paste-search", token, query });
+    const found = await search("good", "first clip");
+    const pick = (token) => chrome.runtime.sendMessage({ type: "copyhold-paste-pick", token, id: found.items[0]?.id });
+    return {
+      labels: found.items.map((item) => item.label),
+      wrongTab: await search("other", ""),
+      unknown: await search("made-up", ""),
+      picked: await pick("good"),
+      // A token works for one paste.
+      again: await pick("good"),
+    };
+  });
+  assert.equal(answers.labels[0], "first clip");
+  assert.deepEqual(answers.wrongTab, { expired: true });
+  assert.deepEqual(answers.unknown, { expired: true });
+  assert.deepEqual(answers.picked, { text: "first clip" });
+  assert.deepEqual(answers.again, {});
+});
+
+test("selected clips join the paste queue, and copies can be collected", async () => {
+  await openPopup();
+  assert.equal(await page.$eval("#queue-bar", (bar) => bar.hidden), true);
+  await page.click(".clip:nth-of-type(1) .preview", { modifiers: ["Shift"] }).catch(() => {});
+  await page.evaluate(() => document.querySelector("#select-all").click());
+  await page.waitForSelector("#bulk-actions:not([hidden])");
+  await page.click("#queue-selected");
+  await page.waitForSelector("#queue-bar:not([hidden])");
+  assert.match(await text("#queue-summary"), /^Paste queue: \d+ clips\. Next: .+ pastes it\.$/);
+  const queued = await page.evaluate(async () => (await (await import("/lib/queue.js")).getQueue()).length);
+  assert.ok(queued > 1);
+  await page.click("#queue-clear");
+  await page.waitForSelector("#queue-bar[hidden]", { hidden: true });
+  await chooseFromMenu("queue-collect");
+  await page.waitForFunction(() => document.querySelector("#queue-summary").textContent.includes("New copies join the queue"));
+  assert.equal(await page.$eval("#queue-collect", (item) => item.getAttribute("aria-checked")), "true");
+  await saveClipboard("collected copy");
+  // Save clipboard is a manual save, so it doesn't join; only automatic copies do.
+  assert.equal(await page.evaluate(async () => (await (await import("/lib/queue.js")).getQueue()).length), 0);
+  await page.click("#queue-stop");
+  await page.waitForFunction(() => document.querySelector("#queue-bar").hidden);
+});
+
+test("Settings merges similar copies and cleans up duplicates and old clips", async () => {
+  await page.evaluate(async () => {
+    const store = await import("/lib/store.js");
+    const { createEntry } = await import("/lib/entries.js");
+    const old = new Date(Date.now() - 400 * 86_400_000).toISOString();
+    await store.add([
+      createEntry({ text: "Duplicate Me" }),
+      createEntry({ text: "duplicate  me", createdAt: old }),
+      createEntry({ text: "very old note", createdAt: old }),
+    ]);
+  });
+  await openPopup();
+  await chooseFromMenu("open-settings");
+  assert.equal(await page.$eval("#merge-similar", (input) => input.checked), true);
+  await page.waitForSelector("#remove-duplicates:not([hidden])");
+  assert.equal(await text("#remove-duplicates"), "Remove 1 duplicate");
+  await page.$eval("#remove-duplicates", (button) => button.click());
+  await page.waitForFunction(async () => !(await (await import("/lib/store.js")).list()).some((clip) => clip.text === "duplicate  me"));
+  await page.waitForFunction(() => /^Move 1 to the Trash$/.test(document.querySelector("#trash-old-clips").textContent));
+  await page.$eval("#trash-old-clips", (button) => button.click());
+  await page.waitForFunction(async () => !(await (await import("/lib/store.js")).list()).some((clip) => clip.text === "very old note"));
+  assert.ok((await page.evaluate(async () => (await (await import("/lib/store.js")).listTrash()).map((clip) => clip.text))).includes("very old note"));
+  await page.click("#close-settings");
+});
+
+test("sync shares pinned clips and applies changes from other computers", async () => {
+  await openPopup();
+  await chooseFromMenu("open-settings");
+  await page.$eval("#sync-clips", (input) => input.click());
+  await page.click("#close-settings");
+  const pinnedId = await page.evaluate(async () => {
+    const store = await import("/lib/store.js");
+    const clip = (await store.list()).find((entry) => entry.text === "second clip");
+    await store.update(clip.id, { pinned: true });
+    new BroadcastChannel("copyhold-entries").postMessage("updated");
+    return clip.id;
+  });
+  await page.waitForFunction(async (id) => (await chrome.storage.sync.get(`clip.${id}`))[`clip.${id}`]?.text === "second clip", { timeout: 15_000 }, pinnedId);
+  // A clip pinned on another computer arrives here, then its deletion there moves it to the Trash.
+  const now = new Date().toISOString();
+  await page.evaluate((now) => chrome.storage.sync.set({ "clip.from-laptop": { text: "from the laptop", pinned: true, pinnedAt: now, createdAt: now, editedAt: now } }), now);
+  await page.waitForFunction(async () => (await (await import("/lib/store.js")).get("from-laptop"))?.text === "from the laptop", { timeout: 15_000 });
+  const later = new Date(Date.now() + 1000).toISOString();
+  await page.evaluate((later) => chrome.storage.sync.set({ "clip.from-laptop": { gone: "deleted", editedAt: later } }), later);
+  await page.waitForFunction(async () => !(await (await import("/lib/store.js")).get("from-laptop")), { timeout: 15_000 });
+  // Unpinning here tells other computers.
+  await page.evaluate(async (id) => {
+    await (await import("/lib/store.js")).update(id, { pinned: false });
+    new BroadcastChannel("copyhold-entries").postMessage("updated");
+  }, pinnedId);
+  await page.waitForFunction(async (id) => (await chrome.storage.sync.get(`clip.${id}`))[`clip.${id}`]?.gone === "unsynced", { timeout: 15_000 }, pinnedId);
+  await page.evaluate(async () => (await import("/lib/settings.js")).updateSettings({ syncClips: false }));
+  await page.evaluate(() => chrome.storage.sync.clear());
+});
+
 test("the side panel view stays open, and ? shows the keyboard shortcuts", async () => {
   const panel = await browser.newPage();
   await panel.goto(`${origin}/popup/popup.html?view=panel`);
@@ -670,7 +810,7 @@ test("the what's-new tip can be dismissed for good", async () => {
   await openPopup();
   await page.waitForSelector("#tip-bar:not([hidden])");
   await page.click("#dismiss-tip");
-  await page.waitForFunction(async () => (await (await import("/lib/settings.js")).getSettings()).tipsSeen === "1.4");
+  await page.waitForFunction(async () => (await (await import("/lib/settings.js")).getSettings()).tipsSeen === "1.5");
   await openPopup();
   await wait(300);
   assert.equal(await page.$eval("#tip-bar", (tip) => tip.hidden), true);

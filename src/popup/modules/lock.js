@@ -205,7 +205,7 @@ lockForm.addEventListener("submit", (event) => {
         // Hold the clipboard lock so no clip is captured unencrypted while the history is rewritten.
         await withClipboardLock(() => store.rewriteAll(async (record) => {
           if (record.sealed) return record;
-          const { hash, ...entry } = record;
+          const { hash, similar, ...entry } = record;
           return seal(entry, lock);
         }, { lock, sealedSettings, rules: undefined, categoryColors: undefined, fingerprint: undefined, skipClipboard: true }));
         lockRecord = lock;
@@ -243,6 +243,7 @@ byId("lock-remove").addEventListener("click", () => run(async () => {
     if (rulesPending && rules.length && entry.kind !== "image") Object.assign(entry, applyRules(entry, rules));
     delete entry.matched;
     entry.hash ??= await store.contentDigest(entry);
+    if (entry.kind !== "image") entry.similar ??= await store.similarDigest(entry.text);
     return entry;
   }, { lock: undefined, sealedSettings: undefined, rules, categoryColors, fingerprint: undefined, skipClipboard: true }));
   lockRecord = undefined;

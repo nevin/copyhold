@@ -12,7 +12,7 @@ export function orderKey(entry) {
 function openDatabase() {
   database ??= new Promise((resolve, reject) => {
     // The database keeps its pre-rename name; renaming it would orphan existing clips.
-    const request = indexedDB.open("clipfile", 6);
+    const request = indexedDB.open("clipfile", 7);
     request.onupgradeneeded = ({ oldVersion }) => {
       if (oldVersion < 1) request.result.createObjectStore("entries", { keyPath: "id" });
       if (oldVersion < 2) request.result.createObjectStore("clipboard");
@@ -38,6 +38,8 @@ function openDatabase() {
         // Snippet abbreviations are looked up without loading every clip.
         entries.createIndex("abbreviation", "abbreviation");
       }
+      // Finds a clip that differs only in spacing or capitals; filled in by backfillHashes.
+      if (oldVersion < 7) entries.createIndex("similar", "similar");
     };
     request.onsuccess = () => {
       const db = request.result;
@@ -89,6 +91,15 @@ export async function contentDigest(content) {
   // Hash UTF-16 code units to distinguish all JavaScript strings.
   const text = content.text ?? "";
   return sha256(Uint16Array.from({ length: text.length }, (_, index) => text.charCodeAt(index)));
+}
+
+/** Text as compared for similar clips: spacing and capitals don't matter. */
+export function similarText(text) {
+  return text.normalize("NFKC").trim().replace(/\s+/g, " ").toLocaleLowerCase();
+}
+
+export async function similarDigest(text) {
+  return `sim:${await contentDigest({ text: similarText(text) })}`;
 }
 
 export function list() {
@@ -198,9 +209,11 @@ async function prepare(entry, lock) {
   const record = { ...entry, order: orderKey(entry) };
   if (lock) {
     delete record.hash;
+    delete record.similar;
     return seal(record, lock);
   }
   record.hash ??= await contentDigest(record);
+  if (record.kind !== "image") record.similar ??= await similarDigest(record.text);
   return record;
 }
 
@@ -231,15 +244,29 @@ export async function findByHash(hash) {
   return matches.find((entry) => !isExpired(entry));
 }
 
+// Returns an unexpired clip whose text differs only in spacing or capitals. Locked clips have no digest.
+export async function findSimilar(digest) {
+  const matches = await transact("readonly", (store) => store.index("similar").getAll(digest));
+  return matches.find((entry) => !isExpired(entry));
+}
+
+// The fields sync shares; changing one records when, so the newest edit wins between computers.
+const editedFields = ["text", "title", "description", "category", "subcategory", "tags", "abbreviation", "template", "pinned"];
+
 export async function update(id, changes) {
   const contentChanged = sealedFields.some((field) => field in changes);
   let sealedChanges;
   let hash;
+  let similar;
   if (contentChanged) {
     const lock = await getLock();
     if (lock) sealedChanges = await seal({ ...changes }, lock);
-    else if ("text" in changes) hash = await contentDigest({ text: changes.text });
+    else if ("text" in changes) {
+      hash = await contentDigest({ text: changes.text });
+      similar = await similarDigest(changes.text);
+    }
   }
+  const edited = editedFields.some((field) => field in changes);
   const entry = await transact("readwrite", (store) => {
     const request = store.get(id);
     request.onsuccess = () => {
@@ -248,8 +275,11 @@ export async function update(id, changes) {
       const next = { ...request.result, ...(sealedChanges ?? changes), revision: (request.result.revision ?? 0) + 1 };
       if (sealedChanges) next.sealed = { ...request.result.sealed, ...sealedChanges.sealed };
       if (hash) next.hash = hash;
+      if (similar && next.kind !== "image") next.similar = similar;
+      // Sync passes the time of the edit it applies, so the clip doesn't look newly edited here.
+      if (edited && !("editedAt" in changes)) next.editedAt = new Date().toISOString();
       // Pinning records when, so pinned clips keep stable Alt+number slots.
-      if (changes.pinned === true && !request.result.pinned) next.pinnedAt = new Date().toISOString();
+      if (changes.pinned === true && !request.result.pinned && !changes.pinnedAt) next.pinnedAt = new Date().toISOString();
       if (changes.pinned === false) delete next.pinnedAt;
       // An empty abbreviation is removed, so it isn't indexed.
       if ("abbreviation" in changes && !changes.abbreviation) delete next.abbreviation;
@@ -362,22 +392,53 @@ export function get(id) {
   return transact("readonly", (store) => store.get(id));
 }
 
-// Clips saved before version 1.2 have no hash; this adds one so duplicates can be found.
+// Clips saved before version 1.2 have no hash, and before 1.5 no similar-text digest; this adds them so
+// duplicates can be found.
 export async function backfillHashes() {
   const missing = (await transact("readonly", (store) => store.getAll()))
-    .filter((entry) => !entry.hash && !entry.sealed);
+    .filter((entry) => !entry.sealed && (!entry.hash || (entry.kind !== "image" && !entry.similar)));
   if (!missing.length) return 0;
-  const hashes = new Map();
-  for (const entry of missing) hashes.set(entry.id, await contentDigest(entry));
+  const digests = new Map();
+  for (const entry of missing) {
+    digests.set(entry.id, {
+      hash: entry.hash ?? await contentDigest(entry),
+      ...(entry.kind === "image" ? {} : { similar: await similarDigest(entry.text) }),
+    });
+  }
   await transact("readwrite", (store) => {
-    for (const [id, hash] of hashes) {
+    for (const [id, digest] of digests) {
       const request = store.get(id);
       request.onsuccess = () => {
-        if (request.result && !request.result.hash && !request.result.sealed) store.put({ ...request.result, hash });
+        if (request.result && !request.result.sealed) store.put({ ...request.result, ...digest });
       };
     }
   });
-  return hashes.size;
+  return digests.size;
+}
+
+/** Pinned clips and clips with an abbreviation, read from indexes rather than the whole history. */
+export async function listSyncable() {
+  const found = new Map();
+  await transact("readonly", (store) => {
+    const pinned = store.index("order").getAll(IDBKeyRange.lowerBound("1:"));
+    pinned.onsuccess = () => { for (const entry of pinned.result) found.set(entry.id, entry); };
+    const abbreviated = store.index("abbreviation").getAll();
+    abbreviated.onsuccess = () => { for (const entry of abbreviated.result) found.set(entry.id, entry); };
+  });
+  return [...found.values()].filter((entry) => !isExpired(entry));
+}
+
+/** Adds clips with the ids they already have, such as clips from another computer. Skips ids in use. */
+export async function addWithIds(entries) {
+  const lock = await getLock();
+  const records = [];
+  for (const entry of entries) records.push(await prepare(entry, lock));
+  return transact("readwrite", (store) => {
+    for (const record of records) {
+      const existing = store.getKey(record.id);
+      existing.onsuccess = () => { if (existing.result === undefined) store.add(record); };
+    }
+  });
 }
 
 /**

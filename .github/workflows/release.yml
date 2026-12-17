@@ -33,6 +33,7 @@ jobs:
           gh release create "$GITHUB_REF_NAME" \
             dist/copyhold-chromium.zip \
             "dist/copyhold-$version-chromium.zip" \
+            "dist/copyhold-$version-edge.zip" \
             "dist/copyhold-$version-firefox.zip" \
             --title "Copyhold $version" \
             --notes "${notes:-See the changelog.}"

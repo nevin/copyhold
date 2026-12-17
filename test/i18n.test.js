@@ -29,3 +29,18 @@ test("message names are unique ignoring case, as Chrome requires", () => {
   const names = Object.keys(messages).map((name) => name.toLowerCase());
   assert.equal(new Set(names).size, names.length);
 });
+
+test("every translation matches the English messages and placeholders", async () => {
+  const { readdir } = await import("node:fs/promises");
+  const locales = (await readdir(new URL("../src/_locales", import.meta.url))).filter((name) => name !== "en");
+  assert.ok(locales.length >= 5);
+  const placeholders = (text) => [...new Set(text.match(/\$\d/g) ?? [])].sort().join();
+  for (const locale of locales) {
+    const translated = JSON.parse(await readFile(new URL(`../src/_locales/${locale}/messages.json`, import.meta.url), "utf8"));
+    for (const [key, { message }] of Object.entries(translated)) {
+      assert.ok(messages[key], `${locale}: ${key} is not an English message`);
+      assert.equal(placeholders(message), placeholders(messages[key].message), `${locale}: ${key} placeholders`);
+      assert.ok(message.trim(), `${locale}: ${key} is empty`);
+    }
+  }
+});

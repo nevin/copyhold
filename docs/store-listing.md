@@ -7,7 +7,7 @@ Text to paste into the Chrome Web Store developer dashboard, Microsoft Edge Add-
 - **Name:** Copyhold
 - **Summary (132 characters max):** Save, organize, and reuse text and images from your clipboard.
 - **Category:** Productivity → Tools (Chrome); Productivity (Firefox)
-- **Language:** English
+- **Languages:** English, Spanish, French, German, Portuguese (Brazil), and Hindi. The store picks the extension's name and summary in the browser's language from `_locales`.
 
 ## Detailed description
 
@@ -23,7 +23,13 @@ Text to paste into the Chrome Web Store developer dashboard, Microsoft Edge Add-
 >
 > **Organize it.** Give clips colour-coded categories, subcategories, and tags, organize many at once, and let rules sort new clips for you. Filter by any of them, sort by most used, or type #tag in search. Edits save as you type.
 >
-> **Straight into the page.** Choose a clip and it goes into the field you were typing in. Keep Copyhold in the side panel and drag clips anywhere, or type an abbreviation like ;addr to expand a snippet.
+> **Straight into the page.** Choose a clip and it goes into the field you were typing in. Press Alt+Shift+V in any text field to search your clips right there, or right-click it for Paste from Copyhold. Keep Copyhold in the side panel and drag clips anywhere, or type an abbreviation like ;addr to expand a snippet.
+>
+> **Paste in order.** Queue clips, or collect copies as you make them, then press Alt+Shift+N to paste each one in turn into a form.
+>
+> **On all your computers.** Turn on sync to share pinned clips and snippets through your browser's own sync.
+>
+> **Tidy by itself.** Copies that differ only in spaces or capitals count as one clip, and Settings removes duplicates, old clips, and large images in one click.
 >
 > **Find it fast.** Search ranks the best matches first and forgives typos, with filters for links, code, images, and more. Deleted clips wait 30 days in the Trash.
 >
@@ -52,18 +58,18 @@ Text to paste into the Chrome Web Store developer dashboard, Microsoft Edge Add-
 | `clipboardRead` | Reads plain text from the clipboard when the user selects Save clipboard, and, only if the user turns on automatic saving, about once a second in the background to save newly copied text. |
 | `clipboardWrite` | Copies a saved clip back to the clipboard when the user selects it. |
 | `alarms` | Deletes clips whose expiry date has passed and trims the history to the user's chosen size about once a minute, ends a 15-minute pause of automatic saving, and locks the optional passphrase lock again after the user's chosen time. |
-| `activeTab` | When the user opens Copyhold and chooses a clip, pastes it into the text field they were typing in on that tab. No access to any page until the user opens Copyhold, and only to that tab. |
-| `scripting` | Inserts the chosen clip at the caret in the active tab (with `activeTab`), and, only if the user turns on snippet expansion and grants site access, registers the script that expands their abbreviations. |
+| `activeTab` | Pastes a clip into the text field the user was typing in, on that tab only, after the user acts: choosing a clip in the popup, pressing the paste menu (Alt+Shift+V) or Paste next (Alt+Shift+N) shortcut, or choosing Paste from Copyhold in the right-click menu. No access to any page until then. |
+| `scripting` | Inserts the chosen clip at the caret and shows the paste menu in the active tab (with `activeTab`), and, only if the user turns on snippet expansion and grants site access, registers the script that expands their abbreviations. |
 | `sidePanel` | Opens Copyhold in the side panel when the user chooses Open in side panel. |
 | Optional host access `<all_urls>` | Requested only when the user turns on snippet expansion, to watch for their abbreviations as they type in web pages. Never requested at install; removed when turned off. |
-| `contextMenus` | Adds a "Save selection to Copyhold" item when the user right-clicks selected text. Only the selected text is received, and only when the user chooses the item. |
+| `contextMenus` | Adds "Save selection to Copyhold" when the user right-clicks selected text, and "Paste from Copyhold", listing pinned and recent clips, when they right-click a text field. Only the selected text is received, and only when the user chooses the item. |
 | `idle` | Stops the background clipboard monitor while the screen is locked, and restarts it on unlock. Also locks the optional passphrase lock when the computer locks. Only the active, idle, or locked state is read. |
 | `offscreen` | Reads the clipboard from an offscreen document, because a service worker cannot access the clipboard. The document is created only while automatic saving is on and not paused, or for a moment when the user presses the Save clipboard keyboard shortcut. |
-| `storage` | Holds the unlocked encryption key in session storage, which stays in memory and is cleared when the browser closes, while the user's optional passphrase lock is unlocked. No other data is stored there. |
+| `storage` | Holds the unlocked encryption key in session storage, which stays in memory and is cleared when the browser closes, while the user's optional passphrase lock is unlocked, along with one-time tokens for an open paste menu. Only if the user turns on sync, puts their pinned clips and snippets in the browser's sync storage so their other computers get them; the browser's own sync carries them, and Copyhold makes no network requests. |
 
 **Remote code:** No, I am not using remote code. All JavaScript is included in the package.
 
-**Data usage:** Copyhold stores clipboard text the user saves, but only locally in the browser profile; nothing is transmitted off the device. Check the dashboard's current definition of "collect". If it covers data stored only on the device, declare **Website content** or **Personally identifiable information** as appropriate, since copied text can include either. If it covers only data sent off the device, declare nothing.
+**Data usage:** Copyhold stores clipboard text the user saves, but only locally in the browser profile; Copyhold transmits nothing off the device. If the user turns on the optional sync, pinned clips and snippets go into `chrome.storage.sync`, which the browser's own sync carries to the user's other devices; the developer never receives them. Check the dashboard's current definition of "collect". If it covers data stored only on the device, declare **Website content** or **Personally identifiable information** as appropriate, since copied text can include either. If it covers only data sent off the device, declare nothing.
 
 Certify all three statements:
 - I do not sell or transfer user data to third parties, outside of the approved use cases.
@@ -74,13 +80,22 @@ Certify all three statements:
 
 ## Microsoft Edge Add-ons
 
-Edge uses the same package as Chrome: upload `copyhold-<version>-chromium.zip` in [Partner Center](https://partner.microsoft.com/dashboard/microsoftedge/overview).
+Upload `copyhold-<version>-edge.zip` in [Partner Center](https://partner.microsoft.com/dashboard/microsoftedge/overview). It's the same package as Chrome's, named for Edge, and each GitHub release includes it.
+
+1. In Partner Center, choose **Create new extension** and upload the zip. Later versions go to the same extension with **Update**.
+2. **Availability:** Public, in all markets.
+3. **Properties:** the category, privacy policy URL, website, and support address below. Copyhold has no age-restricted content and makes no network requests.
+4. **Store listings:** add English, then each language Copyhold is translated into (Spanish, French, German, Portuguese (Brazil), and Hindi) if you translate the description too; otherwise English is shown everywhere.
+5. **Submit**, with the certification notes below.
+
+Edge reads the same permissions as Chrome; the justifications in the Chrome table apply word for word.
 
 - **Category:** Productivity
+- **Search terms (up to 7):** clipboard, clipboard manager, clipboard history, copy paste, snippets, text expander, paste
 - **Description, summary, and privacy answers:** reuse the Chrome text above. Partner Center asks for a short description (up to 250 characters) and a description; the summary and detailed description fit.
 - **Privacy policy URL** and **Website:** as in the Package section below.
 - **Store listing images:** the same screenshots (1280×800) and the small promo tile (440×280). Edge also accepts an optional 1400×560 tile.
-- **Notes for certification:** "Copyhold is a local clipboard manager. It makes no network requests. Automatic capture is off until the user turns it on from the popup; Save clipboard and the Alt+Shift+S shortcut work without it."
+- **Notes for certification:** "Copyhold is a local clipboard manager. It makes no network requests of its own; the optional sync of pinned clips uses the browser's built-in sync storage. Automatic capture is off until the user turns it on from the popup; Save clipboard and the Alt+Shift+S shortcut work without it. To try the paste menu, click in any text field and press Alt+Shift+V."
 - Edge reviews usually take a few business days. Updates are uploaded the same way, with a higher `version`.
 
 ## Firefox Add-ons notes

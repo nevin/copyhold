@@ -34,6 +34,8 @@ export const state = {
   /** Category, subcategory, and tags chosen in the filter panel. @type {import("../../lib/organize.js").Filter} */
   filter: emptyFilter(),
   saveShortcut: "",
+  pasteMenuShortcut: "",
+  pasteNextShortcut: "",
 };
 
 export const changes = new BroadcastChannel("copyhold-entries");

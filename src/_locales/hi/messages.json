@@ -1,0 +1,1751 @@
+{
+  "extDescription": {
+    "message": "अपने क्लिपबोर्ड का टेक्स्ट और इमेज सहेजें, व्यवस्थित करें और दोबारा इस्तेमाल करें।"
+  },
+  "commandSaveClipboard": {
+    "message": "क्लिपबोर्ड को Copyhold में सहेजें"
+  },
+  "newClip": {
+    "message": "नई क्लिप"
+  },
+  "openInNewTab": {
+    "message": "नए टैब में खोलें"
+  },
+  "lockCopyhold": {
+    "message": "Copyhold लॉक करें"
+  },
+  "settingsAndBackups": {
+    "message": "सेटिंग और बैकअप"
+  },
+  "automaticallySaveCopiedText": {
+    "message": "कॉपी किया गया टेक्स्ट अपने-आप सहेजें"
+  },
+  "passphrase": {
+    "message": "पासफ़्रेज़"
+  },
+  "savedClips": {
+    "message": "सहेजी गई क्लिप"
+  },
+  "searchClips": {
+    "message": "क्लिप खोजें"
+  },
+  "clearSearch": {
+    "message": "खोज साफ़ करें"
+  },
+  "hideClipPreviews": {
+    "message": "क्लिप प्रीव्यू छिपाएँ"
+  },
+  "selectClips": {
+    "message": "क्लिप चुनें"
+  },
+  "selectAllShown": {
+    "message": "दिखाई गई सभी चुनें"
+  },
+  "deleteSelectedClips": {
+    "message": "चुनी गई क्लिप मिटाएँ"
+  },
+  "quickExpiry": {
+    "message": "जल्दी समाप्ति"
+  },
+  "previewInClipList": {
+    "message": "सूची में प्रीव्यू"
+  },
+  "clipText": {
+    "message": "क्लिप का टेक्स्ट"
+  },
+  "saveClipboard": {
+    "message": "क्लिपबोर्ड सहेजें"
+  },
+  "done": {
+    "message": "हो गया"
+  },
+  "appearance": {
+    "message": "रूप"
+  },
+  "light": {
+    "message": "हल्का"
+  },
+  "dark": {
+    "message": "गहरा"
+  },
+  "system": {
+    "message": "सिस्टम"
+  },
+  "listDensity": {
+    "message": "सूची का घनत्व"
+  },
+  "comfortable": {
+    "message": "आरामदायक"
+  },
+  "compact": {
+    "message": "सघन"
+  },
+  "savesTextInThisBrowser": {
+    "message": "इस ब्राउज़र प्रोफ़ाइल में टेक्स्ट सहेजता है, तब भी जब Copyhold की विंडो बंद हो।"
+  },
+  "theFullTabViewStays": {
+    "message": "पूरे टैब वाला व्यू खुला रहता है।"
+  },
+  "passwordsKeysAndCardNumbers": {
+    "message": "पासवर्ड, कुंजियाँ और कार्ड नंबर"
+  },
+  "saveThemMasked": {
+    "message": "मास्क करके सहेजें"
+  },
+  "donTSaveThemAutomatically": {
+    "message": "अपने-आप न सहेजें"
+  },
+  "saveThemLikeOtherText": {
+    "message": "दूसरे टेक्स्ट की तरह सहेजें"
+  },
+  "copyholdRecognizesCommonSecretsOn": {
+    "message": "Copyhold इसी डिवाइस पर आम गोपनीय जानकारी पहचानता है। कुछ छूट सकती है, इसलिए दूसरी संवेदनशील क्लिप खुद मास्क करें।"
+  },
+  "usesMoreMemoryAndBattery": {
+    "message": "ज़्यादा मेमोरी और बैटरी लगती है। क्लिपबोर्ड में टेक्स्ट न हो, तो \"क्लिपबोर्ड सहेजें\" इमेज सहेजता है।"
+  },
+  "defaultClipRetention": {
+    "message": "डिफ़ॉल्ट रखने की अवधि"
+  },
+  "keepUntilDeleted": {
+    "message": "मिटाने तक रखें"
+  },
+  "1Day": {
+    "message": "1 दिन"
+  },
+  "7Days": {
+    "message": "7 दिन"
+  },
+  "30Days": {
+    "message": "30 दिन"
+  },
+  "90Days": {
+    "message": "90 दिन"
+  },
+  "appliesToNewUnpinnedClips": {
+    "message": "नई, बिना पिन वाली क्लिप पर लागू होता है। पिन करने से डिफ़ॉल्ट समाप्ति हट जाती है। आपकी खुद तय की गई तारीखें लागू रहती हैं।"
+  },
+  "historySize": {
+    "message": "इतिहास का आकार"
+  },
+  "keepAllClips": {
+    "message": "सभी क्लिप रखें"
+  },
+  "last100Clips": {
+    "message": "आखिरी 100 क्लिप"
+  },
+  "last500Clips": {
+    "message": "आखिरी 500 क्लिप"
+  },
+  "last1000Clips": {
+    "message": "आखिरी 1,000 क्लिप"
+  },
+  "last5000Clips": {
+    "message": "आखिरी 5,000 क्लिप"
+  },
+  "whenTheHistoryIsFull": {
+    "message": "इतिहास भर जाने पर, सबसे लंबे समय से इस्तेमाल न हुई क्लिप मिटा दी जाती हैं। पिन की गई क्लिप हमेशा रखी जाती हैं।"
+  },
+  "passphraseLock": {
+    "message": "पासफ़्रेज़ लॉक"
+  },
+  "lockAgainAfter": {
+    "message": "फिर से लॉक करें"
+  },
+  "5MinutesWithoutUse": {
+    "message": "5 मिनट इस्तेमाल न होने पर"
+  },
+  "15MinutesWithoutUse": {
+    "message": "15 मिनट इस्तेमाल न होने पर"
+  },
+  "1HourWithoutUse": {
+    "message": "1 घंटा इस्तेमाल न होने पर"
+  },
+  "theBrowserCloses": {
+    "message": "ब्राउज़र बंद होने पर"
+  },
+  "setUpLock": {
+    "message": "लॉक सेट करें"
+  },
+  "changePassphrase": {
+    "message": "पासफ़्रेज़ बदलें"
+  },
+  "turnOffLock": {
+    "message": "लॉक बंद करें"
+  },
+  "importBackup": {
+    "message": "बैकअप इंपोर्ट करें"
+  },
+  "exportBackup": {
+    "message": "बैकअप एक्सपोर्ट करें"
+  },
+  "retryCapture": {
+    "message": "कैप्चर फिर से आज़माएँ"
+  },
+  "pause": {
+    "message": "रोकें"
+  },
+  "saveCopiedTextAutomatically": {
+    "message": "कॉपी किया गया टेक्स्ट अपने-आप सहेजें?"
+  },
+  "copyholdCanSaveTextYou": {
+    "message": "Copyhold इस ब्राउज़र में कहीं भी कॉपी किया गया टेक्स्ट सहेज सकता है, तब भी जब यह विंडो बंद हो। पासवर्ड, कुंजी या कार्ड नंबर जैसा दिखने वाला टेक्स्ट मास्क किया जाता है। क्लिप इसी डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं।"
+  },
+  "youCanPauseOrTurn": {
+    "message": "आप इसे कभी भी रोक या बंद कर सकते हैं।"
+  },
+  "turnOn": {
+    "message": "चालू करें"
+  },
+  "notNow": {
+    "message": "अभी नहीं"
+  },
+  "copyholdIsLocked": {
+    "message": "Copyhold लॉक है"
+  },
+  "enterYourPassphraseToSee": {
+    "message": "अपनी क्लिप देखने के लिए पासफ़्रेज़ डालें। लॉक रहते हुए भी Copyhold सहेजता रहता है।"
+  },
+  "unlock": {
+    "message": "अनलॉक करें"
+  },
+  "forgotYourPassphrase": {
+    "message": "पासफ़्रेज़ भूल गए?"
+  },
+  "copy": {
+    "message": "कॉपी करें"
+  },
+  "selectAllShownClips": {
+    "message": "दिखाई गई सभी क्लिप चुनें"
+  },
+  "filterSavedClips": {
+    "message": "सहेजी गई क्लिप फ़िल्टर करें"
+  },
+  "allClips": {
+    "message": "सभी"
+  },
+  "pinned": {
+    "message": "पिन की गई"
+  },
+  "pin": {
+    "message": "पिन करें"
+  },
+  "recent": {
+    "message": "हाल की"
+  },
+  "noSavedClips": {
+    "message": "कोई सहेजी गई क्लिप नहीं"
+  },
+  "showAllClips": {
+    "message": "सभी क्लिप दिखाएँ"
+  },
+  "undo": {
+    "message": "पहले जैसा करें"
+  },
+  "clipboardText": {
+    "message": "क्लिपबोर्ड का टेक्स्ट"
+  },
+  "optional": {
+    "message": "वैकल्पिक"
+  },
+  "deleteAutomatically": {
+    "message": "अपने-आप मिटाएँ"
+  },
+  "1Hour": {
+    "message": "1 घंटा"
+  },
+  "1Week": {
+    "message": "1 हफ़्ता"
+  },
+  "never": {
+    "message": "कभी नहीं"
+  },
+  "usesLocalTimeNewClips": {
+    "message": "स्थानीय समय इस्तेमाल होता है। बिना तारीख वाली नई क्लिप आपकी डिफ़ॉल्ट अवधि मानती हैं।"
+  },
+  "clipPreview": {
+    "message": "क्लिप प्रीव्यू"
+  },
+  "show": {
+    "message": "दिखाएँ"
+  },
+  "mask": {
+    "message": "मास्क करें"
+  },
+  "hide": {
+    "message": "छिपाएँ"
+  },
+  "showsTheClipText": {
+    "message": "क्लिप का टेक्स्ट दिखाता है।"
+  },
+  "showsUpToThreeCharacters": {
+    "message": "तीन अक्षर तक दिखाता है, फिर **।"
+  },
+  "showsOnlyHiddenAndThe": {
+    "message": "सिर्फ़ \"छिपी हुई\" और टेक्स्ट की लंबाई दिखाता है।"
+  },
+  "copyAndExportAlwaysUse": {
+    "message": "कॉपी और एक्सपोर्ट हमेशा मूल टेक्स्ट इस्तेमाल करते हैं।"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "reveal": {
+    "message": "दिखाएँ"
+  },
+  "close": {
+    "message": "बंद करें"
+  },
+  "setUpAPassphraseLock": {
+    "message": "पासफ़्रेज़ लॉक सेट करें"
+  },
+  "atLeast8CharactersA": {
+    "message": "कम से कम 8 अक्षर। कुछ बेमेल शब्द याद रखने में आसान और अंदाज़ा लगाने में मुश्किल होते हैं।"
+  },
+  "confirmPassphrase": {
+    "message": "पासफ़्रेज़ की पुष्टि करें"
+  },
+  "turnOnLock": {
+    "message": "लॉक चालू करें"
+  },
+  "closeThePopupAfterCopying": {
+    "message": "कॉपी करने के बाद विंडो बंद करें"
+  },
+  "automaticallySaveCopiedImages": {
+    "message": "कॉपी की गई इमेज अपने-आप सहेजें"
+  },
+  "allShown": {
+    "message": "दिखाई गई सभी"
+  },
+  "delete": {
+    "message": "मिटाएँ"
+  },
+  "title": {
+    "message": "शीर्षक"
+  },
+  "description": {
+    "message": "विवरण"
+  },
+  "expiryAndPrivacy": {
+    "message": "समाप्ति और निजता"
+  },
+  "errorInvalidJson": {
+    "message": "इस फ़ाइल में मान्य JSON नहीं है।"
+  },
+  "errorNotBackup": {
+    "message": "Copyhold का JSON बैकअप चुनें।"
+  },
+  "errorInvalidEntry": {
+    "message": "प्रविष्टि $1 अमान्य है। कोई प्रविष्टि इंपोर्ट नहीं हुई।"
+  },
+  "errorImageTooLarge": {
+    "message": "यह इमेज सहेजने के लिए बहुत बड़ी है।"
+  },
+  "saveExisting": {
+    "message": "पहले से सहेजी गई है। सबसे ऊपर ले आए।"
+  },
+  "saveMasked": {
+    "message": "सहेजा और मास्क किया, क्योंकि यह $1 जैसा दिखता है।"
+  },
+  "saveDone": {
+    "message": "सहेजा गया।"
+  },
+  "errorReadClipboard": {
+    "message": "क्लिपबोर्ड पढ़ा नहीं जा सका।"
+  },
+  "clipboardEmpty": {
+    "message": "क्लिपबोर्ड खाली है।"
+  },
+  "errorWriteClipboard": {
+    "message": "क्लिपबोर्ड में लिखा नहीं जा सका।"
+  },
+  "errorRecordClipboard": {
+    "message": "कॉपी हो गया, पर अपने-आप कैप्चर क्लिपबोर्ड का बदलाव दर्ज नहीं कर सका।"
+  },
+  "sensitive_privateKey": {
+    "message": "निजी कुंजी"
+  },
+  "sensitive_apiKey": {
+    "message": "API कुंजी"
+  },
+  "sensitive_accessToken": {
+    "message": "ऐक्सेस टोकन"
+  },
+  "sensitive_cardNumber": {
+    "message": "कार्ड नंबर"
+  },
+  "sensitive_password": {
+    "message": "पासवर्ड"
+  },
+  "errorPassphrase": {
+    "message": "यह पासफ़्रेज़ सही नहीं है।"
+  },
+  "errorClipRemoved": {
+    "message": "यह क्लिप किसी दूसरे व्यू में हटा दी गई।"
+  },
+  "hiddenPreview_one": {
+    "message": "छिपी हुई · $1 अक्षर"
+  },
+  "hiddenPreview_other": {
+    "message": "छिपी हुई · $1 अक्षर"
+  },
+  "spacesOnly": {
+    "message": "(सिर्फ़ स्पेस)"
+  },
+  "ageNow": {
+    "message": "अभी"
+  },
+  "ageMinutes": {
+    "message": "$1 मि"
+  },
+  "ageHours": {
+    "message": "$1 घं"
+  },
+  "ageDays": {
+    "message": "$1 दि"
+  },
+  "ageWeeks": {
+    "message": "$1 ह"
+  },
+  "justNow": {
+    "message": "अभी-अभी"
+  },
+  "inUnderAMinute": {
+    "message": "एक मिनट से कम में"
+  },
+  "menuSaveSelection": {
+    "message": "चुना हुआ टेक्स्ट Copyhold में सहेजें"
+  },
+  "errorSaveSelection": {
+    "message": "चुना हुआ टेक्स्ट सहेजा नहीं जा सका।"
+  },
+  "errorSaveClipboard": {
+    "message": "क्लिपबोर्ड सहेजा नहीं जा सका।"
+  },
+  "errorUpdateCapture": {
+    "message": "अपने-आप कैप्चर अपडेट नहीं हो सका।"
+  },
+  "clipExpired": {
+    "message": "इस क्लिप की समय-सीमा खत्म हो गई है।"
+  },
+  "errorLastUsed": {
+    "message": "कॉपी हो गया, पर आखिरी इस्तेमाल का समय सहेजा नहीं जा सका।"
+  },
+  "clipUnpinned": {
+    "message": "क्लिप अनपिन की गई।"
+  },
+  "clipPinned": {
+    "message": "क्लिप पिन की गई।"
+  },
+  "clipMasked": {
+    "message": "क्लिप मास्क की गई।"
+  },
+  "clipShown": {
+    "message": "क्लिप दिखाई गई।"
+  },
+  "hiddenImage": {
+    "message": "छिपी हुई इमेज · $1 × $2"
+  },
+  "conceal": {
+    "message": "छिपाएँ"
+  },
+  "autoSaveOff": {
+    "message": "ऑटो-सेव बंद"
+  },
+  "autoSavePaused": {
+    "message": "ऑटो-सेव रुका हुआ"
+  },
+  "autoSaveOn": {
+    "message": "ऑटो-सेव चालू"
+  },
+  "autoSaveIssue": {
+    "message": "ऑटो-सेव पर ध्यान देने की ज़रूरत है"
+  },
+  "autoSavePausedUntil": {
+    "message": "ऑटो-सेव $1 तक रुका हुआ"
+  },
+  "autoSaveActive": {
+    "message": "कॉपी किया गया टेक्स्ट अपने-आप सहेजा जा रहा है"
+  },
+  "captureIssue": {
+    "message": "कैप्चर पर ध्यान देने की ज़रूरत है"
+  },
+  "resume": {
+    "message": "फिर शुरू करें"
+  },
+  "resumeTitle": {
+    "message": "ऑटो-सेव फिर शुरू करें"
+  },
+  "pauseTitle": {
+    "message": "ऑटो-सेव 15 मिनट के लिए रोकें"
+  },
+  "retryTitle": {
+    "message": "कैप्चर शायद उपलब्ध नहीं है। अपने-आप कैप्चर फिर से शुरू करें।"
+  },
+  "errorReachMonitor": {
+    "message": "क्लिपबोर्ड मॉनिटर तक नहीं पहुँचा जा सका।"
+  },
+  "captureOn": {
+    "message": "अपने-आप कैप्चर चालू है।"
+  },
+  "captureOff": {
+    "message": "अपने-आप कैप्चर बंद है।"
+  },
+  "skippedLarge": {
+    "message": "आपने जो बहुत बड़ा कुछ कॉपी किया, उसे Copyhold ने अपने-आप नहीं सहेजा। उसे रखने के लिए \"क्लिपबोर्ड सहेजें\" चुनें।"
+  },
+  "importHintTab": {
+    "message": "आप इस पेज पर बैकअप फ़ाइल छोड़ भी सकते हैं।"
+  },
+  "importHintPopup": {
+    "message": "इंपोर्ट, Copyhold को एक टैब में खोलता है ताकि फ़ाइल चुनने वाला खुला रहे।"
+  },
+  "imported_one": {
+    "message": "$1 क्लिप इंपोर्ट हुई।"
+  },
+  "imported_other": {
+    "message": "$1 क्लिप इंपोर्ट हुईं।"
+  },
+  "exportTitle": {
+    "message": "क्लिप एक्सपोर्ट करें"
+  },
+  "exportMessage": {
+    "message": "बैकअप में सभी सहेजी गई क्लिप बिना एन्क्रिप्शन के होती हैं, मास्क की गई, छिपी हुई और लॉक की गई क्लिप भी। इसे सुरक्षित जगह रखें।"
+  },
+  "export": {
+    "message": "एक्सपोर्ट करें"
+  },
+  "exportStarted": {
+    "message": "एक्सपोर्ट शुरू हुआ।"
+  },
+  "importPrompt": {
+    "message": "Copyhold बैकअप चुनने के लिए \"बैकअप इंपोर्ट करें\" चुनें।"
+  },
+  "somethingWentWrong": {
+    "message": "कुछ गड़बड़ हो गई।"
+  },
+  "image": {
+    "message": "इमेज"
+  },
+  "editorEmptyPreview": {
+    "message": "प्रीव्यू देखने के लिए टेक्स्ट लिखें।"
+  },
+  "noExpiry": {
+    "message": "कोई समाप्ति नहीं"
+  },
+  "expiresIn": {
+    "message": "समाप्ति $1"
+  },
+  "expiryInPast": {
+    "message": "समाप्ति बीत चुकी है"
+  },
+  "visibilityShown": {
+    "message": "दिखाई गई"
+  },
+  "visibilityMasked": {
+    "message": "मास्क की गई"
+  },
+  "visibilityHidden": {
+    "message": "छिपी हुई"
+  },
+  "editImageClip": {
+    "message": "इमेज क्लिप बदलें"
+  },
+  "editClip": {
+    "message": "क्लिप बदलें"
+  },
+  "errorExpiryPast": {
+    "message": "भविष्य की समाप्ति तारीख और समय चुनें।"
+  },
+  "errorSaveClip": {
+    "message": "क्लिप सहेजी नहीं जा सकी।"
+  },
+  "clipUpdated": {
+    "message": "क्लिप अपडेट हुई।"
+  },
+  "clipAdded": {
+    "message": "क्लिप जोड़ी गई।"
+  },
+  "lockSummaryOn": {
+    "message": "चालू। क्लिप का टेक्स्ट और इमेज आपके पासफ़्रेज़ से एन्क्रिप्ट हैं।"
+  },
+  "lockSummaryOff": {
+    "message": "बंद। क्लिप इस ब्राउज़र प्रोफ़ाइल में बिना एन्क्रिप्शन के रखी जाती हैं।"
+  },
+  "unlocking": {
+    "message": "अनलॉक हो रहा है…"
+  },
+  "forgotTitle": {
+    "message": "सभी क्लिप मिटाएँ और लॉक हटाएँ?"
+  },
+  "forgotMessage": {
+    "message": "पासफ़्रेज़ के बिना लॉक की गई क्लिप कोई डिक्रिप्ट नहीं कर सकता, Copyhold भी नहीं। इससे सभी क्लिप मिट जाती हैं ताकि आप नए सिरे से शुरू कर सकें। इसे पहले जैसा नहीं किया जा सकता।"
+  },
+  "deleteAllClips": {
+    "message": "सभी क्लिप मिटाएँ"
+  },
+  "forgotDone": {
+    "message": "सभी क्लिप मिट गईं। लॉक बंद है।"
+  },
+  "lockSetupTitle": {
+    "message": "पासफ़्रेज़ लॉक सेट करें"
+  },
+  "lockSetupMessage": {
+    "message": "Copyhold हर क्लिप का टेक्स्ट और इमेज एन्क्रिप्ट करता है। लॉक रहते हुए भी सहेजना चलता रहता है। पासफ़्रेज़ भूल गए, तो आपकी क्लिप वापस नहीं मिल सकतीं।"
+  },
+  "lockChangeMessage": {
+    "message": "आपकी क्लिप उसी कुंजी से एन्क्रिप्ट रहती हैं; सिर्फ़ उसे अनलॉक करने वाला पासफ़्रेज़ बदलता है।"
+  },
+  "passphraseTooShort": {
+    "message": "कम से कम 8 अक्षर इस्तेमाल करें।"
+  },
+  "passphraseMismatch": {
+    "message": "पासफ़्रेज़ मेल नहीं खाते।"
+  },
+  "encrypting": {
+    "message": "आपकी क्लिप एन्क्रिप्ट हो रही हैं…"
+  },
+  "saving": {
+    "message": "सहेजा जा रहा है…"
+  },
+  "lockOn": {
+    "message": "लॉक चालू है। आपकी क्लिप एन्क्रिप्ट हैं।"
+  },
+  "passphraseChanged": {
+    "message": "पासफ़्रेज़ बदल गया।"
+  },
+  "errorSaveLock": {
+    "message": "लॉक सहेजा नहीं जा सका।"
+  },
+  "lockRemoveTitle": {
+    "message": "लॉक बंद करें?"
+  },
+  "lockRemoveMessage": {
+    "message": "Copyhold हर क्लिप डिक्रिप्ट करके इस ब्राउज़र प्रोफ़ाइल में बिना एन्क्रिप्शन के रखेगा।"
+  },
+  "decrypting": {
+    "message": "आपकी क्लिप डिक्रिप्ट हो रही हैं…"
+  },
+  "lockOff": {
+    "message": "लॉक बंद है।"
+  },
+  "preview": {
+    "message": "प्रीव्यू"
+  },
+  "openLink": {
+    "message": "लिंक खोलें"
+  },
+  "unpin": {
+    "message": "अनपिन करें"
+  },
+  "edit": {
+    "message": "बदलें"
+  },
+  "select": {
+    "message": "चुनें"
+  },
+  "actionsFor": {
+    "message": "$1 के लिए कार्रवाइयाँ"
+  },
+  "copiedClips_one": {
+    "message": "$1 क्लिप कॉपी हुई।"
+  },
+  "copiedClips_other": {
+    "message": "$1 क्लिप कॉपी हुईं।"
+  },
+  "copiedLines_one": {
+    "message": "$1 क्लिप कॉपी हुई, हर लाइन में एक।"
+  },
+  "copiedLines_other": {
+    "message": "$1 क्लिप कॉपी हुईं, हर लाइन में एक।"
+  },
+  "imagesOneAtATime": {
+    "message": "इमेज एक बार में एक ही कॉपी हो सकती है।"
+  },
+  "pinnedClips_one": {
+    "message": "$1 क्लिप पिन हुई।"
+  },
+  "pinnedClips_other": {
+    "message": "$1 क्लिप पिन हुईं।"
+  },
+  "unpinnedClips_one": {
+    "message": "$1 क्लिप अनपिन हुई।"
+  },
+  "unpinnedClips_other": {
+    "message": "$1 क्लिप अनपिन हुईं।"
+  },
+  "deleteClipsTitle_one": {
+    "message": "$1 क्लिप मिटाएँ?"
+  },
+  "deleteClipsTitle_other": {
+    "message": "$1 क्लिप मिटाएँ?"
+  },
+  "deleteSelectedMessage": {
+    "message": "चुनी गई क्लिप हमेशा के लिए हटा दी जाएँगी।"
+  },
+  "deletionUndone": {
+    "message": "मिटाना वापस लिया गया।"
+  },
+  "expiredNotRestored": {
+    "message": "समाप्त हो चुकी क्लिप वापस नहीं लाई जा सकीं।"
+  },
+  "clipsDeleted_one": {
+    "message": "क्लिप ट्रैश में भेजी गई"
+  },
+  "clipsDeleted_other": {
+    "message": "$1 क्लिप ट्रैश में भेजी गईं"
+  },
+  "untitledClip": {
+    "message": "बिना शीर्षक की क्लिप"
+  },
+  "copiedToClipboard": {
+    "message": "क्लिपबोर्ड पर कॉपी हुआ"
+  },
+  "copiedAnnouncement": {
+    "message": "क्लिपबोर्ड पर कॉपी हुआ।"
+  },
+  "imageLabel": {
+    "message": "$1 × $2 इमेज"
+  },
+  "characters_one": {
+    "message": "$1 अक्षर"
+  },
+  "characters_other": {
+    "message": "$1 अक्षर"
+  },
+  "imageShort": {
+    "message": "इमेज"
+  },
+  "metaCopied": {
+    "message": "कॉपी $1"
+  },
+  "metaSaved": {
+    "message": "सहेजा $1"
+  },
+  "metaExpires": {
+    "message": "समाप्ति $1"
+  },
+  "maskedAutomatically": {
+    "message": "अपने-आप मास्क हुई: $1 जैसी दिखती है"
+  },
+  "moreActions": {
+    "message": "और कार्रवाइयाँ"
+  },
+  "tryDifferentSearchOrAll": {
+    "message": "कोई दूसरी खोज आज़माएँ या सभी क्लिप दिखाएँ।"
+  },
+  "tryDifferentSearch": {
+    "message": "कोई दूसरी खोज आज़माएँ।"
+  },
+  "searchLimitations": {
+    "message": "मास्क की गई, छिपी हुई और इमेज क्लिप शीर्षक, विवरण, श्रेणी और टैग से खोजी जाती हैं। खोज सीमित करने के लिए #टैग, cat:, type:link, is:pinned, before: या after: लिखें।"
+  },
+  "noMatchingClips": {
+    "message": "कोई मिलती-जुलती क्लिप नहीं"
+  },
+  "noPinnedClips": {
+    "message": "कोई पिन की गई क्लिप नहीं"
+  },
+  "noPinnedHint": {
+    "message": "किसी क्लिप को यहाँ रखने के लिए उसके \"और कार्रवाइयाँ\" मेन्यू से \"पिन करें\" चुनें।"
+  },
+  "emptyAutoHint": {
+    "message": "आप जो टेक्स्ट कॉपी करते हैं, वह यहाँ अपने-आप सहेजा जाता है।"
+  },
+  "emptyManualHint": {
+    "message": "कुछ टेक्स्ट कॉपी करें, फिर \"क्लिपबोर्ड सहेजें\" चुनें। अपने-आप सहेजना सेटिंग में चालू किया जा सकता है।"
+  },
+  "emptyOpenShortcut": {
+    "message": "$1 से कभी भी Copyhold खोलें।"
+  },
+  "emptySaveShortcut": {
+    "message": "$1 से Copyhold खोले बिना क्लिपबोर्ड सहेजें।"
+  },
+  "emptyPrivacy": {
+    "message": "क्लिप इसी ब्राउज़र प्रोफ़ाइल में रहती हैं और कहीं नहीं भेजी जातीं।"
+  },
+  "welcome": {
+    "message": "Copyhold में आपका स्वागत है"
+  },
+  "selectedCount": {
+    "message": "$1 चुनी गईं"
+  },
+  "searchHintSelect": {
+    "message": "क्लिप चुनने के लिए ऊपर और नीचे तीर इस्तेमाल करें। Enter उसे चुनता या हटाता है।"
+  },
+  "searchHintCopy": {
+    "message": "क्लिप चुनने के लिए ऊपर और नीचे तीर इस्तेमाल करें। Enter उसे कॉपी करता है। Shift+Enter और कार्रवाइयाँ खोलता है।"
+  },
+  "showMore": {
+    "message": "$2 में से $1 और दिखाएँ"
+  },
+  "clipCount_one": {
+    "message": "$1 क्लिप"
+  },
+  "clipCount_other": {
+    "message": "$1 क्लिप"
+  },
+  "clipCountFiltered": {
+    "message": "$2 में से $1 क्लिप"
+  },
+  "clipsFound": {
+    "message": "$1 मिलीं।"
+  },
+  "clipsShown": {
+    "message": "$1 दिखाई गईं।"
+  },
+  "showClipPreviews": {
+    "message": "क्लिप प्रीव्यू दिखाएँ"
+  },
+  "clipPreviewsHidden": {
+    "message": "क्लिप प्रीव्यू छिपे।"
+  },
+  "clipPreviewsShown": {
+    "message": "क्लिप प्रीव्यू दिखे।"
+  },
+  "trimTitle_one": {
+    "message": "$1 पुरानी क्लिप मिटाएँ?"
+  },
+  "trimTitle_other": {
+    "message": "$1 पुरानी क्लिप मिटाएँ?"
+  },
+  "trimMessage": {
+    "message": "आखिरी $1 क्लिप रखने से अभी सबसे लंबे समय से इस्तेमाल न हुई, बिना पिन वाली क्लिप मिट जाएँगी। पिन की गई क्लिप रखी जाती हैं। इसे पहले जैसा नहीं किया जा सकता।"
+  },
+  "deleteClips": {
+    "message": "क्लिप मिटाएँ"
+  },
+  "trimmed_one": {
+    "message": "$1 पुरानी क्लिप मिटाई गई।"
+  },
+  "trimmed_other": {
+    "message": "$1 पुरानी क्लिप मिटाई गईं।"
+  },
+  "historySaved": {
+    "message": "इतिहास का आकार सहेजा गया।"
+  },
+  "category": {
+    "message": "श्रेणी"
+  },
+  "subcategory": {
+    "message": "उप-श्रेणी"
+  },
+  "tags": {
+    "message": "टैग"
+  },
+  "addTag": {
+    "message": "टैग जोड़ें"
+  },
+  "tagHint": {
+    "message": "टैग जोड़ने के लिए Enter या कॉमा दबाएँ।"
+  },
+  "filter": {
+    "message": "फ़िल्टर"
+  },
+  "activeFilters": {
+    "message": "सक्रिय फ़िल्टर"
+  },
+  "filterClips": {
+    "message": "क्लिप फ़िल्टर करें"
+  },
+  "autoSaveHint": {
+    "message": "बदलाव अपने-आप सहेजे जाते हैं। बंद करने के लिए $1।"
+  },
+  "unsavedChanges": {
+    "message": "बदला जा रहा है…"
+  },
+  "savedState": {
+    "message": "सहेजा गया"
+  },
+  "removeTag": {
+    "message": "टैग $1 हटाएँ"
+  },
+  "filterByTag": {
+    "message": "$1 टैग वाली क्लिप दिखाएँ"
+  },
+  "filterEmptyHint": {
+    "message": "चुने गए फ़िल्टर से कोई क्लिप मेल नहीं खाती।"
+  },
+  "allCategories": {
+    "message": "सभी श्रेणियाँ"
+  },
+  "noCategoriesYet": {
+    "message": "अभी कोई श्रेणी नहीं। एडिटर में किसी क्लिप को श्रेणी दें।"
+  },
+  "tagsAllMatch": {
+    "message": "टैग (क्लिप में सभी होने चाहिए)"
+  },
+  "noTagsYet": {
+    "message": "अभी कोई टैग नहीं। एडिटर में किसी क्लिप में टैग जोड़ें।"
+  },
+  "clearFilters": {
+    "message": "फ़िल्टर हटाएँ"
+  },
+  "removeFilter": {
+    "message": "फ़िल्टर $1 हटाएँ"
+  },
+  "categoriesAndTags": {
+    "message": "श्रेणियाँ और टैग"
+  },
+  "manageHint": {
+    "message": "सभी क्लिप में नाम बदलें, मिलाएँ या मिटाएँ।"
+  },
+  "manageCategoriesAndTags": {
+    "message": "श्रेणियाँ और टैग प्रबंधित करें"
+  },
+  "manageDialogHint": {
+    "message": "पहले से मौजूद नाम रखने पर दोनों मिल जाते हैं। मिटाने से यह क्लिप से हट जाता है; क्लिप बनी रहती हैं।"
+  },
+  "categories": {
+    "message": "श्रेणियाँ"
+  },
+  "renamedInClips_one": {
+    "message": "$1 क्लिप में नाम बदला।"
+  },
+  "renamedInClips_other": {
+    "message": "$1 क्लिप में नाम बदला।"
+  },
+  "removedFromClips_one": {
+    "message": "$1 क्लिप से हटाया।"
+  },
+  "removedFromClips_other": {
+    "message": "$1 क्लिप से हटाया।"
+  },
+  "renameItem": {
+    "message": "$1 का नाम बदलें"
+  },
+  "save": {
+    "message": "सहेजें"
+  },
+  "rename": {
+    "message": "नाम बदलें"
+  },
+  "deleteCategoryTitle": {
+    "message": "श्रेणी $1 मिटाएँ?"
+  },
+  "deleteCategoryMessage_one": {
+    "message": "$1 क्लिप से यह श्रेणी और उसकी उप-श्रेणी हट जाएगी। क्लिप नहीं मिटेगी।"
+  },
+  "deleteCategoryMessage_other": {
+    "message": "$1 क्लिप से यह श्रेणी और उनकी उप-श्रेणियाँ हट जाएँगी। क्लिप नहीं मिटेंगी।"
+  },
+  "deleteSubcategoryTitle": {
+    "message": "उप-श्रेणी $1 मिटाएँ?"
+  },
+  "deleteSubcategoryMessage_one": {
+    "message": "$1 क्लिप की श्रेणी बनी रहेगी, पर यह उप-श्रेणी हट जाएगी।"
+  },
+  "deleteSubcategoryMessage_other": {
+    "message": "$1 क्लिप की श्रेणी बनी रहेगी, पर यह उप-श्रेणी हट जाएगी।"
+  },
+  "deleteTagTitle": {
+    "message": "टैग $1 मिटाएँ?"
+  },
+  "deleteTagMessage_one": {
+    "message": "टैग $1 क्लिप से हटेगा। क्लिप नहीं मिटेगी।"
+  },
+  "deleteTagMessage_other": {
+    "message": "टैग $1 क्लिप से हटेगा। क्लिप नहीं मिटेंगी।"
+  },
+  "expandPinned": {
+    "message": "पिन की गई क्लिप दिखाएँ"
+  },
+  "collapsePinned": {
+    "message": "पिन की गई क्लिप छिपाएँ"
+  },
+  "sortClips": {
+    "message": "क्लिप क्रम से लगाएँ"
+  },
+  "sortRecent": {
+    "message": "हाल की"
+  },
+  "sortUsed": {
+    "message": "सबसे ज़्यादा इस्तेमाल"
+  },
+  "sortOldest": {
+    "message": "सबसे पुरानी"
+  },
+  "sortName": {
+    "message": "A–Z"
+  },
+  "organize": {
+    "message": "व्यवस्थित करें"
+  },
+  "organizeClips": {
+    "message": "क्लिप व्यवस्थित करें"
+  },
+  "organizeCount_one": {
+    "message": "$1 क्लिप व्यवस्थित करें"
+  },
+  "organizeCount_other": {
+    "message": "$1 क्लिप व्यवस्थित करें"
+  },
+  "organizeHint": {
+    "message": "खाली फ़ील्ड हर क्लिप को जैसा है वैसा छोड़ देते हैं।"
+  },
+  "removeCategory": {
+    "message": "श्रेणी हटाएँ"
+  },
+  "addTags": {
+    "message": "टैग जोड़ें"
+  },
+  "removeTags": {
+    "message": "टैग हटाएँ"
+  },
+  "tagsPlaceholder": {
+    "message": "काम, ज़रूरी"
+  },
+  "apply": {
+    "message": "लागू करें"
+  },
+  "organizeNothing": {
+    "message": "बदलने के लिए कोई श्रेणी या टैग चुनें।"
+  },
+  "organized_one": {
+    "message": "$1 क्लिप व्यवस्थित हुई।"
+  },
+  "organized_other": {
+    "message": "$1 क्लिप व्यवस्थित हुईं।"
+  },
+  "templateLabel": {
+    "message": "टेम्प्लेट"
+  },
+  "templateHint": {
+    "message": "कॉपी करने पर {date}, {isodate}, {time}, {datetime}, {weekday} और {clipboard} भरता है।"
+  },
+  "autoTagRules": {
+    "message": "ऑटो-टैग नियम"
+  },
+  "rulesHint": {
+    "message": "जब Copyhold नया टेक्स्ट सहेजता है, तो मेल खाने वाले नियम श्रेणी न होने पर अपनी श्रेणी देते हैं और अपने टैग जोड़ते हैं।"
+  },
+  "newRule": {
+    "message": "नया नियम"
+  },
+  "editRule": {
+    "message": "नियम बदलें"
+  },
+  "ruleWhen": {
+    "message": "जब टेक्स्ट"
+  },
+  "ruleContains": {
+    "message": "में यह हो"
+  },
+  "ruleDomain": {
+    "message": "इस साइट का लिंक हो"
+  },
+  "rulePattern": {
+    "message": "इस पैटर्न से मेल खाए"
+  },
+  "ruleValue": {
+    "message": "शब्द, साइट या पैटर्न"
+  },
+  "setCategory": {
+    "message": "श्रेणी तय करें"
+  },
+  "cancelEdit": {
+    "message": "बदलाव रद्द करें"
+  },
+  "addRule": {
+    "message": "नियम जोड़ें"
+  },
+  "saveRule": {
+    "message": "नियम सहेजें"
+  },
+  "applyRulesToExisting": {
+    "message": "मौजूदा क्लिप पर लागू करें"
+  },
+  "noRulesYet": {
+    "message": "अभी कोई नियम नहीं। नीचे एक जोड़ें।"
+  },
+  "deleteRuleTitle": {
+    "message": "यह नियम मिटाएँ?"
+  },
+  "ruleSaved": {
+    "message": "नियम सहेजा गया। यह अब से सहेजी जाने वाली क्लिप पर लागू होगा।"
+  },
+  "rulesApplied_one": {
+    "message": "नियमों ने $1 क्लिप अपडेट की।"
+  },
+  "rulesApplied_other": {
+    "message": "नियमों ने $1 क्लिप अपडेट कीं।"
+  },
+  "ruleSummary_contains": {
+    "message": "टेक्स्ट में \"$1\" है"
+  },
+  "ruleSummary_domain": {
+    "message": "$1 का लिंक"
+  },
+  "ruleSummary_pattern": {
+    "message": "/$1/ से मेल"
+  },
+  "ruleNeedsValue": {
+    "message": "खोजने के लिए शब्द, साइट या पैटर्न लिखें।"
+  },
+  "ruleBadPattern": {
+    "message": "यह पैटर्न मान्य रेगुलर एक्सप्रेशन नहीं है।"
+  },
+  "ruleNeedsAction": {
+    "message": "कोई श्रेणी या कम से कम एक टैग चुनें।"
+  },
+  "storage": {
+    "message": "स्टोरेज"
+  },
+  "imageCount_one": {
+    "message": "$1 इमेज"
+  },
+  "imageCount_other": {
+    "message": "$1 इमेज"
+  },
+  "storageUsage": {
+    "message": "$2 में से $1 इस्तेमाल हुआ"
+  },
+  "deleteImageClips": {
+    "message": "इमेज क्लिप मिटाएँ"
+  },
+  "deleteImageCount_one": {
+    "message": "$1 इमेज क्लिप मिटाएँ"
+  },
+  "deleteImageCount_other": {
+    "message": "सभी $1 इमेज क्लिप मिटाएँ"
+  },
+  "deleteImagesTitle_one": {
+    "message": "$1 इमेज क्लिप मिटाएँ?"
+  },
+  "deleteImagesTitle_other": {
+    "message": "$1 इमेज क्लिप मिटाएँ?"
+  },
+  "deleteImagesMessage": {
+    "message": "इससे लगभग $1 खाली होगा। आप तुरंत बाद इसे पहले जैसा कर सकते हैं।"
+  },
+  "storageAlmostFull": {
+    "message": "Copyhold का स्टोरेज लगभग भर गया है। इमेज क्लिप मिटाएँ या सेटिंग में इतिहास का आकार घटाएँ।"
+  },
+  "chooseColor": {
+    "message": "$1 का रंग"
+  },
+  "noColor": {
+    "message": "कोई रंग नहीं"
+  },
+  "color_purple": {
+    "message": "बैंगनी"
+  },
+  "color_blue": {
+    "message": "नीला"
+  },
+  "color_teal": {
+    "message": "हरा-नीला"
+  },
+  "color_green": {
+    "message": "हरा"
+  },
+  "color_amber": {
+    "message": "एम्बर"
+  },
+  "color_orange": {
+    "message": "नारंगी"
+  },
+  "color_red": {
+    "message": "लाल"
+  },
+  "color_pink": {
+    "message": "गुलाबी"
+  },
+  "color_gray": {
+    "message": "स्लेटी"
+  },
+  "copyAs": {
+    "message": "इस तरह कॉपी करें…"
+  },
+  "openSource": {
+    "message": "स्रोत पेज खोलें"
+  },
+  "back": {
+    "message": "वापस"
+  },
+  "copiedAs": {
+    "message": "$1 के रूप में कॉपी हुआ।"
+  },
+  "fromSite": {
+    "message": "$1 से"
+  },
+  "transform_trim": {
+    "message": "फ़ालतू स्पेस हटाकर"
+  },
+  "transform_singleLine": {
+    "message": "एक लाइन में"
+  },
+  "transform_upper": {
+    "message": "बड़े अक्षर (UPPERCASE)"
+  },
+  "transform_lower": {
+    "message": "छोटे अक्षर (lowercase)"
+  },
+  "transform_title": {
+    "message": "हर शब्द बड़े अक्षर से (Title Case)"
+  },
+  "transform_jsonPretty": {
+    "message": "फ़ॉर्मैट किया JSON"
+  },
+  "transform_jsonMinify": {
+    "message": "सघन JSON"
+  },
+  "transform_urlEncode": {
+    "message": "URL-एन्कोड किया"
+  },
+  "transform_urlDecode": {
+    "message": "URL-डिकोड किया"
+  },
+  "commands": {
+    "message": "कमांड"
+  },
+  "paletteHint": {
+    "message": "कोई कमांड, श्रेणी या टैग लिखें"
+  },
+  "paletteActions": {
+    "message": "कार्रवाई"
+  },
+  "paletteView": {
+    "message": "व्यू"
+  },
+  "paletteFilter": {
+    "message": "फ़िल्टर"
+  },
+  "noCommands": {
+    "message": "कोई मिलती-जुलती कमांड नहीं"
+  },
+  "selectClipsCommand": {
+    "message": "क्लिप चुनें"
+  },
+  "turnOnAutoSave": {
+    "message": "अपने-आप सहेजना चालू करें"
+  },
+  "turnOffAutoSave": {
+    "message": "अपने-आप सहेजना बंद करें"
+  },
+  "showPinnedOnly": {
+    "message": "सिर्फ़ पिन की गई क्लिप दिखाएँ"
+  },
+  "densityCommand": {
+    "message": "घनत्व: $1"
+  },
+  "themeCommand": {
+    "message": "थीम: $1"
+  },
+  "sortCommand": {
+    "message": "$1 के क्रम में"
+  },
+  "filterCategoryCommand": {
+    "message": "श्रेणी $1 से फ़िल्टर करें"
+  },
+  "filterTagCommand": {
+    "message": "टैग #$1 से फ़िल्टर करें"
+  },
+  "categoryDescription": {
+    "message": "श्रेणी: $1"
+  },
+  "tagsDescription": {
+    "message": "टैग: $1"
+  },
+  "more": {
+    "message": "और"
+  },
+  "all": {
+    "message": "सभी"
+  },
+  "import": {
+    "message": "इंपोर्ट करें"
+  },
+  "expiresAt": {
+    "message": "समाप्ति $1 ($2)"
+  },
+  "detailNone": {
+    "message": "कोई नहीं"
+  },
+  "detailExpires": {
+    "message": "समाप्ति"
+  },
+  "detailDefaultExpiry": {
+    "message": "आपकी डिफ़ॉल्ट अवधि से"
+  },
+  "detailSaved": {
+    "message": "सहेजी गई"
+  },
+  "detailLastCopied": {
+    "message": "आखिरी बार कॉपी"
+  },
+  "detailNeverCopied": {
+    "message": "Copyhold से कभी कॉपी नहीं हुई"
+  },
+  "timesCopied_one": {
+    "message": "$1 बार"
+  },
+  "timesCopied_other": {
+    "message": "$1 बार"
+  },
+  "detailLength": {
+    "message": "लंबाई"
+  },
+  "detailSize": {
+    "message": "आकार"
+  },
+  "detailTemplate": {
+    "message": "कॉपी करने पर प्लेसहोल्डर भरती है"
+  },
+  "detailSource": {
+    "message": "यहाँ से सहेजी गई"
+  },
+  "detailVisibility": {
+    "message": "इस तरह दिखती है"
+  },
+  "rulePatternTooLong": {
+    "message": "200 या कम अक्षरों का पैटर्न इस्तेमाल करें।"
+  },
+  "exportProtect": {
+    "message": "बैकअप को पासफ़्रेज़ से सुरक्षित करें"
+  },
+  "exportPassphraseHint": {
+    "message": "बैकअप इंपोर्ट करने के लिए इसकी ज़रूरत होगी। इसे वापस नहीं पाया जा सकता।"
+  },
+  "exportUnprotected": {
+    "message": "बिना सुरक्षा के एक्सपोर्ट करें"
+  },
+  "encryptingBackup": {
+    "message": "बैकअप एन्क्रिप्ट हो रहा है…"
+  },
+  "exportStartedProtected": {
+    "message": "एक्सपोर्ट शुरू हुआ। बैकअप आपके पासफ़्रेज़ से सुरक्षित है।"
+  },
+  "importPassphraseTitle": {
+    "message": "बैकअप का पासफ़्रेज़ डालें"
+  },
+  "importPassphraseHint": {
+    "message": "यह बैकअप पासफ़्रेज़ से सुरक्षित है।"
+  },
+  "errorBackupPassphrase": {
+    "message": "यह पासफ़्रेज़ इस बैकअप को नहीं खोलता।"
+  },
+  "type": {
+    "message": "प्रकार"
+  },
+  "type_text": {
+    "message": "टेक्स्ट"
+  },
+  "type_link": {
+    "message": "लिंक"
+  },
+  "type_email": {
+    "message": "ईमेल"
+  },
+  "type_code": {
+    "message": "कोड"
+  },
+  "type_color": {
+    "message": "रंग"
+  },
+  "type_image": {
+    "message": "इमेज"
+  },
+  "pasteIntoPageSetting": {
+    "message": "क्लिप चुनने पर पेज में पेस्ट करें"
+  },
+  "pasteIntoPageHint": {
+    "message": "क्लिप को उस टेक्स्ट फ़ील्ड में डालता है जिसमें आप लिख रहे थे, और कॉपी भी करता है। जिन पेजों तक Copyhold नहीं पहुँच सकता, वहाँ सिर्फ़ कॉपी करता है।"
+  },
+  "pastedIntoPage": {
+    "message": "पेज में पेस्ट हुआ।"
+  },
+  "copiedPlain": {
+    "message": "बिना फ़ॉर्मैटिंग के कॉपी हुआ।"
+  },
+  "trash": {
+    "message": "ट्रैश"
+  },
+  "trashHint": {
+    "message": "मिटाई गई क्लिप यहाँ 30 दिन रहती हैं, फिर हमेशा के लिए हटा दी जाती हैं।"
+  },
+  "emptyTrash": {
+    "message": "ट्रैश खाली करें"
+  },
+  "trashEmpty": {
+    "message": "ट्रैश खाली है।"
+  },
+  "deletedAgo": {
+    "message": "मिटाई गई $1"
+  },
+  "restore": {
+    "message": "वापस लाएँ"
+  },
+  "restored": {
+    "message": "वापस लाई गई।"
+  },
+  "deleteForever": {
+    "message": "हमेशा के लिए मिटाएँ"
+  },
+  "emptyTrashTitle_one": {
+    "message": "$1 क्लिप हमेशा के लिए मिटाएँ?"
+  },
+  "emptyTrashTitle_other": {
+    "message": "$1 क्लिप हमेशा के लिए मिटाएँ?"
+  },
+  "emptyTrashMessage": {
+    "message": "ट्रैश की क्लिप हमेशा के लिए हटा दी जाएँगी। इसे पहले जैसा नहीं किया जा सकता।"
+  },
+  "combine": {
+    "message": "जोड़ें"
+  },
+  "combineClips": {
+    "message": "क्लिप जोड़ें"
+  },
+  "combineSeparator": {
+    "message": "क्लिप के बीच में रखें"
+  },
+  "separatorLine": {
+    "message": "नई लाइन"
+  },
+  "separatorBlank": {
+    "message": "खाली लाइन"
+  },
+  "separatorComma": {
+    "message": "कॉमा"
+  },
+  "separatorSpace": {
+    "message": "स्पेस"
+  },
+  "combineRemove": {
+    "message": "मूल क्लिप ट्रैश में भेजें"
+  },
+  "combineSkipsImages_one": {
+    "message": "$1 इमेज क्लिप छोड़ी गई; सिर्फ़ टेक्स्ट जोड़ा जा सकता है।"
+  },
+  "combineSkipsImages_other": {
+    "message": "$1 इमेज क्लिप छोड़ी गईं; सिर्फ़ टेक्स्ट जोड़ा जा सकता है।"
+  },
+  "combinedTitle": {
+    "message": "$1 क्लिप से जोड़ी गई"
+  },
+  "combined_one": {
+    "message": "$1 क्लिप जोड़ी गई।"
+  },
+  "combined_other": {
+    "message": "$1 क्लिप जोड़ी गईं।"
+  },
+  "copyPlainMenu": {
+    "message": "बिना फ़ॉर्मैटिंग के कॉपी करें"
+  },
+  "detailFormatting": {
+    "message": "फ़ॉर्मैटिंग"
+  },
+  "detailFormattingKept": {
+    "message": "रखी गई; फ़ॉर्मैटिंग के साथ कॉपी होती है"
+  },
+  "abbreviation": {
+    "message": "संक्षेप"
+  },
+  "openInSidePanel": {
+    "message": "साइड पैनल में खोलें"
+  },
+  "abbreviationHint": {
+    "message": "इस क्लिप को कहीं डालने के लिए इसे किसी भी टेक्स्ट फ़ील्ड में लिखें। सेटिंग में स्निपेट विस्तार चालू करें।"
+  },
+  "abbreviationTaken": {
+    "message": "किसी दूसरी क्लिप का यही संक्षेप है; इनमें से सिर्फ़ एक का विस्तार होगा।"
+  },
+  "abbreviationLabel": {
+    "message": "संक्षेप $1"
+  },
+  "expandAbbreviationsSetting": {
+    "message": "लिखते समय स्निपेट के संक्षेप का विस्तार करें"
+  },
+  "expandAbbreviationsHint": {
+    "message": "किसी वेब पेज में क्लिप का संक्षेप, जैसे ;addr, लिखने पर वहाँ क्लिप आ जाती है। ब्राउज़र, Copyhold को पेज पढ़ने और बदलने की अनुमति माँगता है; यह लिखते समय सिर्फ़ आपके संक्षेप देखता है।"
+  },
+  "expandNeedsAccess": {
+    "message": "स्निपेट विस्तार के लिए उन पेजों का ऐक्सेस चाहिए जिनमें आप लिखते हैं।"
+  },
+  "expandOn": {
+    "message": "स्निपेट विस्तार चालू है।"
+  },
+  "expandOff": {
+    "message": "स्निपेट विस्तार बंद है।"
+  },
+  "keyboardShortcuts": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "gotIt": {
+    "message": "समझ गया"
+  },
+  "shortcutsList": {
+    "message": "कहीं भी"
+  },
+  "shortcutOpen": {
+    "message": "Copyhold खोलें"
+  },
+  "shortcutSave": {
+    "message": "Copyhold खोले बिना क्लिपबोर्ड सहेजें"
+  },
+  "shortcutChoose": {
+    "message": "क्लिप चुनें"
+  },
+  "shortcutEnter": {
+    "message": "चुनी गई क्लिप पेज में पेस्ट करें या कॉपी करें"
+  },
+  "shortcutMenu": {
+    "message": "चुनी गई क्लिप के लिए कार्रवाइयाँ"
+  },
+  "shortcutSlots": {
+    "message": "नंबर वाली क्लिप कॉपी करें; पिन की गई पहले आती हैं"
+  },
+  "shortcutPalette": {
+    "message": "कोई भी कमांड, श्रेणी या टैग ढूँढें"
+  },
+  "shortcutSelect": {
+    "message": "कई क्लिप चुनें"
+  },
+  "shortcutEscape": {
+    "message": "जो खुला है वह बंद करें, फिर विंडो"
+  },
+  "shortcutHelp": {
+    "message": "ये शॉर्टकट दिखाएँ"
+  },
+  "shortcutsMenu": {
+    "message": "क्लिप के कार्रवाई मेन्यू में"
+  },
+  "shortcutMenuCopy": {
+    "message": "प्रीव्यू, इस तरह कॉपी करें, बिना फ़ॉर्मैटिंग के कॉपी करें, लिंक खोलें, स्रोत पेज खोलें"
+  },
+  "shortcutMenuEdit": {
+    "message": "मास्क करें, पिन करें, बदलें, चुनें, मिटाएँ"
+  },
+  "shortcutsEditor": {
+    "message": "एडिटर में"
+  },
+  "shortcutEditorDone": {
+    "message": "बंद करें; बदलाव पहले से सहेजे गए हैं"
+  },
+  "shortcutsSearch": {
+    "message": "खोज में"
+  },
+  "shortcutSearchLabels": {
+    "message": "किसी टैग, श्रेणी या उप-श्रेणी वाली क्लिप"
+  },
+  "shortcutSearchType": {
+    "message": "सिर्फ़ लिंक, इमेज, कोड, टेक्स्ट, ईमेल या रंग"
+  },
+  "shortcutSearchIs": {
+    "message": "पिन की गई, टेम्प्लेट, समाप्त होने वाली, मास्क की गई, छिपी हुई, फ़ॉर्मैट की गई या स्निपेट क्लिप"
+  },
+  "shortcutSearchDates": {
+    "message": "किसी तारीख से पहले या बाद सहेजी गई क्लिप"
+  },
+  "tipNew": {
+    "message": "नया: किसी भी वेब पेज में $1 दबाकर अपनी क्लिप खोजें और एक पेस्ट करें, टेक्स्ट फ़ील्ड पर राइट-क्लिक करके \"Copyhold से पेस्ट करें\" चुनें, और ⋯ मेन्यू से कॉपी इकट्ठा करके क्रम से पेस्ट करें। सभी शॉर्टकट के लिए ? दबाएँ।"
+  },
+  "autoSaveActiveLastSaved": {
+    "message": "कॉपी किया गया टेक्स्ट अपने-आप सहेजा जा रहा है। आखिरी बार $1 सहेजा।"
+  },
+  "commandPasteMenu": {
+    "message": "पेज में पेस्ट मेन्यू खोलें"
+  },
+  "commandPasteNext": {
+    "message": "पेस्ट कतार की अगली क्लिप पेस्ट करें"
+  },
+  "menuPasteFromCopyhold": {
+    "message": "Copyhold से पेस्ट करें"
+  },
+  "menuPasteNext": {
+    "message": "कतार की अगली पेस्ट करें ($1 बाकी)"
+  },
+  "menuUnlockToPaste": {
+    "message": "क्लिप देखने के लिए Copyhold खोलकर अनलॉक करें"
+  },
+  "menuNoClips": {
+    "message": "अभी कोई क्लिप नहीं"
+  },
+  "menuSearchClips": {
+    "message": "सभी क्लिप खोजें…"
+  },
+  "pasteMenuSearch": {
+    "message": "क्लिप खोजें"
+  },
+  "pasteMenuEmpty": {
+    "message": "कोई क्लिप मेल नहीं खाती।"
+  },
+  "pasteMenuLocked": {
+    "message": "Copyhold लॉक है। अपनी क्लिप देखने के लिए इसे खोलकर अनलॉक करें।"
+  },
+  "pasteMenuCopyOnly": {
+    "message": "कोई टेक्स्ट फ़ील्ड नहीं चुना गया है, इसलिए क्लिप चुनने पर वह कॉपी होगी।"
+  },
+  "pinnedShort": {
+    "message": "पिन की गई"
+  },
+  "errorLockedPaste": {
+    "message": "Copyhold लॉक है। पेस्ट करने के लिए इसे खोलकर अनलॉक करें।"
+  },
+  "errorNoTextField": {
+    "message": "पहले किसी टेक्स्ट फ़ील्ड में क्लिक करें, फिर दोबारा कोशिश करें।"
+  },
+  "errorPasteMenuPage": {
+    "message": "Copyhold इस पेज पर अपना पेस्ट मेन्यू नहीं खोल सकता।"
+  },
+  "queueEmpty": {
+    "message": "पेस्ट कतार खाली है।"
+  },
+  "queueFinished": {
+    "message": "कतार की आखिरी क्लिप पेस्ट हो गई।"
+  },
+  "badgeQueueTitle": {
+    "message": "Copyhold: पेस्ट कतार में $1"
+  },
+  "mergeSimilarSetting": {
+    "message": "सिर्फ़ स्पेस या बड़े-छोटे अक्षरों में अलग कॉपी को एक ही क्लिप मानें"
+  },
+  "mergeSimilarHint": {
+    "message": "सबसे नई कॉपी पुरानी की जगह लेती है और उसकी श्रेणी और टैग रखती है। पिन की गई क्लिप, स्निपेट और टेम्प्लेट कभी नहीं बदलते।"
+  },
+  "syncHeading": {
+    "message": "सिंक"
+  },
+  "syncSetting": {
+    "message": "पिन की गई क्लिप और स्निपेट कंप्यूटरों के बीच सिंक करें"
+  },
+  "syncHint": {
+    "message": "आपके ब्राउज़र का सिंक इस्तेमाल होता है, इसलिए इसे हर कंप्यूटर पर Copyhold में चालू करें। मास्क की गई, समाप्त होने वाली और इमेज क्लिप इसी कंप्यूटर पर रहती हैं, और पासफ़्रेज़ लॉक चालू रहने तक सिंक रुका रहता है।"
+  },
+  "syncOn": {
+    "message": "सिंक चालू है। इसे अपने दूसरे कंप्यूटरों पर भी Copyhold में चालू करें।"
+  },
+  "syncOff": {
+    "message": "सिंक बंद है। पहले से शेयर की गई क्लिप आपके दूसरे कंप्यूटरों पर बनी रहती हैं।"
+  },
+  "syncPausedLocked": {
+    "message": "पासफ़्रेज़ लॉक चालू रहने तक रुका हुआ।"
+  },
+  "syncStarting": {
+    "message": "सिंक हो रहा है…"
+  },
+  "syncError": {
+    "message": "पिछला सिंक पूरा नहीं हुआ। Copyhold एक मिनट में फिर कोशिश करेगा।"
+  },
+  "syncCount_one": {
+    "message": "$1 क्लिप शेयर हुई।"
+  },
+  "syncCount_other": {
+    "message": "$1 क्लिप शेयर हुईं।"
+  },
+  "syncSkipped_one": {
+    "message": "$1 ब्राउज़र की सिंक जगह में नहीं समाई।"
+  },
+  "syncSkipped_other": {
+    "message": "$1 ब्राउज़र की सिंक जगह में नहीं समाईं।"
+  },
+  "syncLast": {
+    "message": "आखिरी सिंक $1।"
+  },
+  "removeDuplicates_one": {
+    "message": "$1 डुप्लिकेट हटाएँ"
+  },
+  "removeDuplicates_other": {
+    "message": "$1 डुप्लिकेट हटाएँ"
+  },
+  "duplicatesRemoved_one": {
+    "message": "$1 डुप्लिकेट ट्रैश में भेजी गई।"
+  },
+  "duplicatesRemoved_other": {
+    "message": "$1 डुप्लिकेट ट्रैश में भेजी गईं।"
+  },
+  "deleteLargeImages_one": {
+    "message": "1 MB से बड़ी $1 इमेज मिटाएँ"
+  },
+  "deleteLargeImages_other": {
+    "message": "1 MB से बड़ी $1 इमेज मिटाएँ"
+  },
+  "oldClipsLabel": {
+    "message": "इतने समय से इस्तेमाल न हुई क्लिप"
+  },
+  "age3Months": {
+    "message": "3 महीने"
+  },
+  "age6Months": {
+    "message": "6 महीने"
+  },
+  "age1Year": {
+    "message": "1 साल"
+  },
+  "trashOldClips_one": {
+    "message": "$1 ट्रैश में भेजें"
+  },
+  "trashOldClips_other": {
+    "message": "$1 ट्रैश में भेजें"
+  },
+  "noOldClips": {
+    "message": "भेजने को कुछ नहीं"
+  },
+  "oldClipsTrashed_one": {
+    "message": "$1 पुरानी क्लिप ट्रैश में भेजी गई।"
+  },
+  "oldClipsTrashed_other": {
+    "message": "$1 पुरानी क्लिप ट्रैश में भेजी गईं।"
+  },
+  "cleanupHint": {
+    "message": "डुप्लिकेट और पुरानी क्लिप ट्रैश में जाती हैं; पिन की गई क्लिप, स्निपेट और टेम्प्लेट रखे जाते हैं। इमेज मिटाने से तुरंत जगह खाली होती है।"
+  },
+  "queueStopCollecting": {
+    "message": "इकट्ठा करना बंद करें"
+  },
+  "queueClear": {
+    "message": "कतार साफ़ करें"
+  },
+  "queueAdd": {
+    "message": "कतार में"
+  },
+  "queueAddMenu": {
+    "message": "पेस्ट कतार में जोड़ें"
+  },
+  "queueCollectMenu": {
+    "message": "क्रम से पेस्ट करने के लिए कॉपी इकट्ठा करें"
+  },
+  "queueCount_one": {
+    "message": "पेस्ट कतार: $1 क्लिप।"
+  },
+  "queueCount_other": {
+    "message": "पेस्ट कतार: $1 क्लिप।"
+  },
+  "queueEmptyCollecting": {
+    "message": "पेस्ट कतार: खाली।"
+  },
+  "queueNext": {
+    "message": "अगली: $1। $2 से पेस्ट होगी।"
+  },
+  "queueCollecting": {
+    "message": "नई कॉपी कतार में जुड़ती हैं।"
+  },
+  "queuedClips_one": {
+    "message": "$1 क्लिप पेस्ट कतार में जोड़ी गई। $2 अगली पेस्ट करता है।"
+  },
+  "queuedClips_other": {
+    "message": "$1 क्लिप पेस्ट कतार में जोड़ी गईं। $2 अगली पेस्ट करता है।"
+  },
+  "queueCollectOn": {
+    "message": "अब कॉपी पेस्ट कतार में जुड़ती हैं। $1 उन्हें क्रम से पेस्ट करता है।"
+  },
+  "queueCollectOff": {
+    "message": "कॉपी इकट्ठा करना बंद हुआ।"
+  },
+  "queueCleared": {
+    "message": "पेस्ट कतार साफ़ हुई।"
+  },
+  "pasteNextUnset": {
+    "message": "\"अगली पेस्ट करें\" शॉर्टकट"
+  },
+  "shortcutPasteMenu": {
+    "message": "वेब पेज में पेस्ट मेन्यू खोलें"
+  },
+  "shortcutPasteNext": {
+    "message": "पेस्ट कतार की अगली क्लिप पेस्ट करें"
+  },
+  "shortcutMenuQueue": {
+    "message": "क्लिप को पेस्ट कतार में जोड़ें"
+  }
+}

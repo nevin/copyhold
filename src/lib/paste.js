@@ -6,6 +6,8 @@
  * @param {string} text
  */
 export function insertIntoFocusedField(text) {
+  // A frame without focus may still remember a field; only the frame being typed in pastes.
+  if (!document.hasFocus()) return false;
   const element = document.activeElement;
   if (!element || element === document.body || element.tagName === "IFRAME" || element.tagName === "FRAME") return false;
   const textTypes = ["text", "search", "email", "url", "tel", "password", ""];
@@ -30,11 +32,12 @@ export function insertIntoFocusedField(text) {
  * so it returns false on pages extensions can't reach, such as browser settings and stores.
  * @param {number} tabId
  * @param {string} text
+ * @param {number} [frameId] The frame to paste into, such as the one a context menu opened in; every frame if left out.
  */
-export async function pasteIntoTab(tabId, text) {
+export async function pasteIntoTab(tabId, text, frameId) {
   try {
     const results = await chrome.scripting.executeScript({
-      target: { tabId, allFrames: true },
+      target: frameId === undefined ? { tabId, allFrames: true } : { tabId, frameIds: [frameId] },
       func: insertIntoFocusedField,
       args: [text],
     });

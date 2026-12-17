@@ -445,6 +445,8 @@ export function updateEmptyState() {
 globalThis.chrome?.commands?.getAll?.().then((commands) => {
   state.openShortcut = commands.find(({ name }) => name === "_execute_action")?.shortcut ?? "";
   state.saveShortcut = commands.find(({ name }) => name === "save-clipboard")?.shortcut ?? "";
+  state.pasteMenuShortcut = commands.find(({ name }) => name === "paste-menu")?.shortcut ?? "";
+  state.pasteNextShortcut = commands.find(({ name }) => name === "paste-next")?.shortcut ?? "";
   updateEmptyState();
 }).catch(() => {});
 
@@ -471,7 +473,7 @@ export function updateItemStates() {
   selectVisible.checked = count > 0 && count === shownClips.length;
   selectVisible.indeterminate = count > 0 && count < shownClips.length;
   selectVisible.disabled = shownClips.length === 0;
-  for (const id of ["delete-selected", "copy-selected", "pin-selected", "organize-selected", "combine-selected"]) byId(id).disabled = count === 0;
+  for (const id of ["delete-selected", "copy-selected", "pin-selected", "organize-selected", "combine-selected", "queue-selected"]) byId(id).disabled = count === 0;
   byId("pin-selected").textContent = count && state.clips.filter((clip) => selectedIds.has(clip.id)).every((clip) => clip.pinned)
     ? t("unpin") : t("pin");
   updateSearchHint();

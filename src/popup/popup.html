@@ -70,6 +70,13 @@
             </div>
             <div>
               <label class="capture-setting">
+                <input id="merge-similar" type="checkbox" disabled aria-describedby="merge-similar-hint">
+                <span data-i18n="mergeSimilarSetting">Treat copies that differ only in spaces or capitals as one clip</span>
+              </label>
+              <p id="merge-similar-hint" class="hint" data-i18n="mergeSimilarHint">The newest copy replaces the older one and keeps its category and tags. Pinned clips, snippets, and templates are never changed.</p>
+            </div>
+            <div>
+              <label class="capture-setting">
                 <input id="expand-abbreviations" type="checkbox" aria-describedby="expand-abbreviations-hint">
                 <span data-i18n="expandAbbreviationsSetting">Expand snippet abbreviations as you type</span>
               </label>
@@ -122,11 +129,34 @@
                 <button id="manage-rules" class="secondary" type="button" data-i18n="autoTagRules">Auto-tag rules</button>
               </div>
             </div>
+            <fieldset class="sync-setting">
+              <legend data-i18n="syncHeading">Sync</legend>
+              <label class="capture-setting">
+                <input id="sync-clips" type="checkbox" disabled aria-describedby="sync-hint sync-status">
+                <span data-i18n="syncSetting">Sync pinned clips and snippets between computers</span>
+              </label>
+              <p id="sync-hint" class="hint" data-i18n="syncHint">Uses your browser's sync, so turn this on in Copyhold on each computer. Masked, expiring, and image clips stay on this computer, and sync pauses while the passphrase lock is on.</p>
+              <p id="sync-status" class="hint" role="status"></p>
+            </fieldset>
             <div class="storage-setting">
               <p class="setting-label" data-i18n="storage">Storage</p>
               <div class="storage-bar" aria-hidden="true"><span id="storage-fill"></span></div>
               <p id="storage-summary" class="hint"></p>
-              <button id="delete-images" class="secondary" type="button" hidden data-i18n="deleteImageClips">Delete image clips</button>
+              <div class="cleanup-actions">
+                <button id="remove-duplicates" class="secondary" type="button" hidden></button>
+                <button id="delete-large-images" class="secondary" type="button" hidden></button>
+                <button id="delete-images" class="secondary" type="button" hidden data-i18n="deleteImageClips">Delete image clips</button>
+              </div>
+              <div class="cleanup-old">
+                <label for="old-clips-age" data-i18n="oldClipsLabel">Clips not used for</label>
+                <select id="old-clips-age">
+                  <option value="90" data-i18n="age3Months">3 months</option>
+                  <option value="180" data-i18n="age6Months">6 months</option>
+                  <option value="365" selected data-i18n="age1Year">1 year</option>
+                </select>
+                <button id="trash-old-clips" class="secondary" type="button" disabled data-i18n="noOldClips">None to move</button>
+              </div>
+              <p class="hint" data-i18n="cleanupHint">Duplicates and old clips go to the Trash; pinned clips, snippets, and templates are kept. Deleting images frees space at once.</p>
             </div>
             <fieldset class="lock-setting">
               <legend data-i18n="passphraseLock">Passphrase lock</legend>
@@ -168,6 +198,10 @@
       <button id="hide-previews" class="menu-item" type="button" role="menuitemcheckbox" aria-checked="false">
         <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3l18 18M10 6.2c.6-.1 1.3-.2 2-.2 6.4 0 10 6 10 6a16 16 0 0 1-3 3.4M6.2 7.8A17 17 0 0 0 2 12s3.6 6 10 6c1.5 0 2.9-.3 4.1-.9M10 10a3 3 0 0 0 4 4"/></svg>
         <span data-i18n="hideClipPreviews">Hide clip previews</span>
+      </button>
+      <button id="queue-collect" class="menu-item" type="button" role="menuitemcheckbox" aria-checked="false">
+        <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h12M4 12h12M4 18h8M18 15v6m-3-3 3 3 3-3"/></svg>
+        <span data-i18n="queueCollectMenu">Collect copies to paste in order</span>
       </button>
       <button id="capture-pause" class="menu-item" type="button" role="menuitem" hidden>
         <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6v12M15 6v12"/></svg>
@@ -262,11 +296,18 @@
         <button id="pin-selected" class="secondary selection-control" type="button" disabled data-i18n="pin">Pin</button>
         <button id="organize-selected" class="secondary selection-control" type="button" disabled data-i18n="organize">Organize</button>
         <button id="combine-selected" class="secondary selection-control" type="button" disabled data-i18n="combine">Combine</button>
+        <button id="queue-selected" class="secondary selection-control" type="button" disabled data-i18n="queueAdd">Queue</button>
         <button id="delete-selected" class="secondary selection-control" type="button" aria-label="Delete selected clips" title="Delete selected clips" disabled data-i18n-aria-label="deleteSelectedClips" data-i18n-title="deleteSelectedClips">
           <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"/></svg>
           <span data-i18n="delete">Delete</span>
         </button>
         <button id="finish-selection" class="quiet selection-control" type="button" data-i18n="done">Done</button>
+      </div>
+      <div id="queue-bar" class="queue-bar" hidden>
+        <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h12M4 12h12M4 18h8M18 15v6m-3-3 3 3 3-3"/></svg>
+        <p id="queue-summary" role="status"></p>
+        <button id="queue-stop" class="quiet" type="button" hidden data-i18n="queueStopCollecting">Stop collecting</button>
+        <button id="queue-clear" class="quiet" type="button" data-i18n="queueClear">Clear queue</button>
       </div>
       <p id="search-status" class="sr-only" role="status" aria-atomic="true"></p>
       <p id="status" role="status" aria-atomic="true"></p>

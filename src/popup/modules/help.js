@@ -8,7 +8,7 @@ import { state } from "./state.js";
 
 const dialog = byId("shortcuts-dialog");
 // Shown once after updating to the version that brought these features.
-const tipVersion = "1.4";
+const tipVersion = "1.5";
 
 function keys(...names) {
   const term = document.createElement("dt");
@@ -26,6 +26,8 @@ function render() {
     ["section", t("shortcutsList")],
     [[state.openShortcut || `${alt}+Shift+Y`], t("shortcutOpen")],
     [[state.saveShortcut || `${alt}+Shift+S`], t("shortcutSave")],
+    [[state.pasteMenuShortcut || `${alt}+Shift+V`], t("shortcutPasteMenu")],
+    [[state.pasteNextShortcut || `${alt}+Shift+N`], t("shortcutPasteNext")],
     [["↑", "↓"], t("shortcutChoose")],
     [["Enter"], t("shortcutEnter")],
     [["Shift+Enter"], t("shortcutMenu")],
@@ -37,6 +39,7 @@ function render() {
     ["section", t("shortcutsMenu")],
     [["V", "C", "F", "O", "G"], t("shortcutMenuCopy")],
     [["M", "P", "E", "S", "D"], t("shortcutMenuEdit")],
+    [["Q"], t("shortcutMenuQueue")],
     ["section", t("shortcutsEditor")],
     [[`${mod}+Enter`], t("shortcutEditorDone")],
     ["section", t("shortcutsSearch")],
@@ -70,7 +73,7 @@ document.addEventListener("keydown", (event) => {
 run(async () => {
   const { tipsSeen } = await getSettings();
   if (tipsSeen === tipVersion) return;
-  byId("tip-text").textContent = t("tipNew", isMac ? "⌘K" : "Ctrl+K");
+  byId("tip-text").textContent = t("tipNew", state.pasteMenuShortcut || (isMac ? "⌥⇧V" : "Alt+Shift+V"));
   byId("tip-bar").hidden = false;
 });
 byId("dismiss-tip").addEventListener("click", () => run(async () => {

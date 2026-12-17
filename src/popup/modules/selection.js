@@ -7,6 +7,7 @@ import { openOrganize } from "./bulk.js";
 import { byId, run, status } from "./dom.js";
 import { refresh, search, updateItemStates } from "./list.js";
 import { menuIsOpen } from "./menu.js";
+import { queueClips } from "./queue-bar.js";
 import { state } from "./state.js";
 import { offerUndo } from "./undo.js";
 import { t, tn } from "../../lib/i18n.js";
@@ -75,6 +76,10 @@ byId("pin-selected").addEventListener("click", () => run(async () => {
 }));
 
 byId("organize-selected").addEventListener("click", () => openOrganize(selectedEntries()));
+byId("queue-selected").addEventListener("click", () => {
+  queueClips(selectedEntries().filter((clip) => !isExpired(clip)));
+  endSelection();
+});
 
 // Combine joins the selected text clips, in list order, into one new clip.
 const combineDialog = byId("combine-dialog");

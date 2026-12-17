@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from "node:fs/promises";
+import { copyFile, cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -61,6 +61,12 @@ async function build() {
         zipFolder(output, join(staging, archive), ["."]);
         await rename(join(staging, archive), join(dist, archive));
         console.log(`Packaged dist/${archive}`);
+        if (browser === "chromium") {
+          // Edge Add-ons takes the Chromium package as it is; a copy named for Edge makes the upload clear.
+          const edge = `copyhold-${manifest.version}-edge.zip`;
+          await copyFile(join(dist, archive), join(dist, edge));
+          console.log(`Packaged dist/${edge}`);
+        }
       }
       if (zip && browser === "chromium") {
         // The GitHub download unzips to a copyhold folder, ready for Load unpacked.
